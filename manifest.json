@@ -1,0 +1,838 @@
+{
+ "name": "jjk-domain-assets",
+ "version": "0.1.0-draft",
+ "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
+ "count": 83,
+ "items": [
+  {
+   "id": "clans.gojo",
+   "path": "clans/gojo.webp",
+   "kind": "clan",
+   "w": 1020,
+   "h": 1360,
+   "kb": 381,
+   "use": "御三家家门 3:4",
+   "candidate": "C-GOJO_b"
+  },
+  {
+   "id": "clans.kamo",
+   "path": "clans/kamo.webp",
+   "kind": "clan",
+   "w": 1020,
+   "h": 1360,
+   "kb": 239,
+   "use": "御三家家门 3:4",
+   "candidate": "C-KAMO_a"
+  },
+  {
+   "id": "clans.zenin",
+   "path": "clans/zenin.webp",
+   "kind": "clan",
+   "w": 1020,
+   "h": 1360,
+   "kb": 260,
+   "use": "御三家家门 3:4",
+   "candidate": "C-ZEN_a"
+  },
+  {
+   "id": "domains.d02_mandala",
+   "path": "domains/d02_mandala.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 313,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D02_a"
+  },
+  {
+   "id": "domains.d03_tribunal",
+   "path": "domains/d03_tribunal.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 238,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D03_a"
+  },
+  {
+   "id": "domains.d04_night_parade",
+   "path": "domains/d04_night_parade.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 407,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D04_a"
+  },
+  {
+   "id": "domains.d05_star_void",
+   "path": "domains/d05_star_void.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 313,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D05_a"
+  },
+  {
+   "id": "domains.d06_thousand_hands",
+   "path": "domains/d06_thousand_hands.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 334,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D06_b"
+  },
+  {
+   "id": "domains.d07_iron_caldera",
+   "path": "domains/d07_iron_caldera.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 401,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D07_a"
+  },
+  {
+   "id": "domains.d08_flower_field",
+   "path": "domains/d08_flower_field.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 436,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D08_b"
+  },
+  {
+   "id": "domains.d09_false_paradise",
+   "path": "domains/d09_false_paradise.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 316,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D09_b"
+  },
+  {
+   "id": "domains.d10_shadow_garden",
+   "path": "domains/d10_shadow_garden.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 250,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D10_a"
+  },
+  {
+   "id": "domains.d11_blade_forest",
+   "path": "domains/d11_blade_forest.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 388,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D11_a"
+  },
+  {
+   "id": "domains.d12_graveyard",
+   "path": "domains/d12_graveyard.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 334,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D12_a"
+  },
+  {
+   "id": "eras.e2.hero",
+   "path": "eras/e2/hero.webp",
+   "kind": "hero",
+   "w": 2048,
+   "h": 1152,
+   "kb": 428,
+   "use": "时代主视觉 16:9，右侧约 40% 为安静区",
+   "candidate": "H-E2_a"
+  },
+  {
+   "id": "eras.e3.hero",
+   "path": "eras/e3/hero.webp",
+   "kind": "hero",
+   "w": 2048,
+   "h": 1152,
+   "kb": 392,
+   "use": "时代主视觉 16:9，右侧约 40% 为安静区",
+   "candidate": "H-E3_b"
+  },
+  {
+   "id": "eras.e4.hero",
+   "path": "eras/e4/hero.webp",
+   "kind": "hero",
+   "w": 2048,
+   "h": 1152,
+   "kb": 398,
+   "use": "时代主视觉 16:9，右侧约 40% 为安静区",
+   "candidate": "H-E4_a"
+  },
+  {
+   "id": "eras.e6.hero",
+   "path": "eras/e6/hero.webp",
+   "kind": "hero",
+   "w": 2048,
+   "h": 1152,
+   "kb": 230,
+   "use": "时代主视觉 16:9，右侧约 40% 为安静区",
+   "candidate": "H-E6_a"
+  },
+  {
+   "id": "sites.e1_fujiwara",
+   "path": "sites/e1_fujiwara.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 163,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e1_fujiwara_a"
+  },
+  {
+   "id": "sites.e1_hakata",
+   "path": "sites/e1_hakata.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 157,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e1_hakata_a"
+  },
+  {
+   "id": "sites.e1_kurama",
+   "path": "sites/e1_kurama.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 192,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e1_kurama_a"
+  },
+  {
+   "id": "sites.e1_onmyo",
+   "path": "sites/e1_onmyo.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 130,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e1_onmyo_a"
+  },
+  {
+   "id": "sites.e1_rashomon",
+   "path": "sites/e1_rashomon.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 173,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e1_rashomon_a"
+  },
+  {
+   "id": "sites.e1_suzaku",
+   "path": "sites/e1_suzaku.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 172,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e1_suzaku_a"
+  },
+  {
+   "id": "sites.e2_edo",
+   "path": "sites/e2_edo.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 174,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e2_edo_a"
+  },
+  {
+   "id": "sites.e2_hakone",
+   "path": "sites/e2_hakone.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 180,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e2_hakone_b"
+  },
+  {
+   "id": "sites.e2_kyoto_clans",
+   "path": "sites/e2_kyoto_clans.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 166,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e2_kyoto_clans_a"
+  },
+  {
+   "id": "sites.e2_nagasaki",
+   "path": "sites/e2_nagasaki.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 164,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e2_nagasaki_a"
+  },
+  {
+   "id": "sites.e2_sendai",
+   "path": "sites/e2_sendai.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 192,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e2_sendai_b"
+  },
+  {
+   "id": "sites.e6_kyoto_koshen",
+   "path": "sites/e6_kyoto_koshen.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 122,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e6_kyoto_koshen_a"
+  },
+  {
+   "id": "sites.e6_sakurajima",
+   "path": "sites/e6_sakurajima.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 168,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e6_sakurajima_a"
+  },
+  {
+   "id": "sites.e6_sendai",
+   "path": "sites/e6_sendai.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 153,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e6_sendai_a"
+  },
+  {
+   "id": "sites.e6_tengen",
+   "path": "sites/e6_tengen.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 155,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e6_tengen_a"
+  },
+  {
+   "id": "sites.e6_tokyo1",
+   "path": "sites/e6_tokyo1.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 128,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e6_tokyo1_b"
+  },
+  {
+   "id": "sites.e6_tokyo2",
+   "path": "sites/e6_tokyo2.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 176,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "e6_tokyo2_a"
+  },
+  {
+   "id": "sites.full.e1_fujiwara",
+   "path": "sites/full/e1_fujiwara.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 326,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e1_fujiwara_a"
+  },
+  {
+   "id": "sites.full.e1_hakata",
+   "path": "sites/full/e1_hakata.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 310,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e1_hakata_a"
+  },
+  {
+   "id": "sites.full.e1_kurama",
+   "path": "sites/full/e1_kurama.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 378,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e1_kurama_a"
+  },
+  {
+   "id": "sites.full.e1_onmyo",
+   "path": "sites/full/e1_onmyo.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 253,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e1_onmyo_a"
+  },
+  {
+   "id": "sites.full.e1_rashomon",
+   "path": "sites/full/e1_rashomon.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 344,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e1_rashomon_a"
+  },
+  {
+   "id": "sites.full.e1_suzaku",
+   "path": "sites/full/e1_suzaku.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 364,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e1_suzaku_a"
+  },
+  {
+   "id": "sites.full.e2_edo",
+   "path": "sites/full/e2_edo.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 348,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e2_edo_a"
+  },
+  {
+   "id": "sites.full.e2_hakone",
+   "path": "sites/full/e2_hakone.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 359,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e2_hakone_b"
+  },
+  {
+   "id": "sites.full.e2_kyoto_clans",
+   "path": "sites/full/e2_kyoto_clans.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 344,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e2_kyoto_clans_a"
+  },
+  {
+   "id": "sites.full.e2_nagasaki",
+   "path": "sites/full/e2_nagasaki.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 324,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e2_nagasaki_a"
+  },
+  {
+   "id": "sites.full.e2_sendai",
+   "path": "sites/full/e2_sendai.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 379,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e2_sendai_b"
+  },
+  {
+   "id": "sites.full.e6_kyoto_koshen",
+   "path": "sites/full/e6_kyoto_koshen.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 237,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e6_kyoto_koshen_a"
+  },
+  {
+   "id": "sites.full.e6_sakurajima",
+   "path": "sites/full/e6_sakurajima.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 344,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e6_sakurajima_a"
+  },
+  {
+   "id": "sites.full.e6_sendai",
+   "path": "sites/full/e6_sendai.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 291,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e6_sendai_a"
+  },
+  {
+   "id": "sites.full.e6_tengen",
+   "path": "sites/full/e6_tengen.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 321,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e6_tengen_a"
+  },
+  {
+   "id": "sites.full.e6_tokyo1",
+   "path": "sites/full/e6_tokyo1.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 250,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e6_tokyo1_b"
+  },
+  {
+   "id": "sites.full.e6_tokyo2",
+   "path": "sites/full/e6_tokyo2.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 354,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "e6_tokyo2_a"
+  },
+  {
+   "id": "sites.full.m_hokkaido_ainu",
+   "path": "sites/full/m_hokkaido_ainu.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 340,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_hokkaido_ainu_a"
+  },
+  {
+   "id": "sites.full.m_kyoto_clans",
+   "path": "sites/full/m_kyoto_clans.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 374,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_kyoto_clans_a"
+  },
+  {
+   "id": "sites.full.m_kyoto_koshen",
+   "path": "sites/full/m_kyoto_koshen.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 348,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_kyoto_koshen_a"
+  },
+  {
+   "id": "sites.full.m_okinawa",
+   "path": "sites/full/m_okinawa.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 334,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_okinawa_a"
+  },
+  {
+   "id": "sites.full.m_shibuya",
+   "path": "sites/full/m_shibuya.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 430,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_shibuya_a"
+  },
+  {
+   "id": "sites.full.m_shinjuku",
+   "path": "sites/full/m_shinjuku.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 342,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_shinjuku_b"
+  },
+  {
+   "id": "sites.full.m_tokyo_koshen",
+   "path": "sites/full/m_tokyo_koshen.webp",
+   "kind": "site_mono_full",
+   "w": 1536,
+   "h": 1024,
+   "kb": 375,
+   "use": "地点卡大图 3:2 灰阶",
+   "candidate": "m_tokyo_koshen_b"
+  },
+  {
+   "id": "sites.m_hokkaido_ainu",
+   "path": "sites/m_hokkaido_ainu.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 173,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_hokkaido_ainu_a"
+  },
+  {
+   "id": "sites.m_kyoto_clans",
+   "path": "sites/m_kyoto_clans.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 190,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_kyoto_clans_a"
+  },
+  {
+   "id": "sites.m_kyoto_koshen",
+   "path": "sites/m_kyoto_koshen.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 170,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_kyoto_koshen_a"
+  },
+  {
+   "id": "sites.m_okinawa",
+   "path": "sites/m_okinawa.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 173,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_okinawa_a"
+  },
+  {
+   "id": "sites.m_shibuya",
+   "path": "sites/m_shibuya.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 220,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_shibuya_a"
+  },
+  {
+   "id": "sites.m_shinjuku",
+   "path": "sites/m_shinjuku.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 168,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_shinjuku_b"
+  },
+  {
+   "id": "sites.m_tokyo_koshen",
+   "path": "sites/m_tokyo_koshen.webp",
+   "kind": "site_mono",
+   "w": 1024,
+   "h": 683,
+   "kb": 189,
+   "use": "地点卡 3:2 灰阶，前端叠双色调",
+   "candidate": "m_tokyo_koshen_b"
+  },
+  {
+   "id": "special.tengen_palace",
+   "path": "special/tengen_palace.webp",
+   "kind": "special",
+   "w": 1820,
+   "h": 1024,
+   "kb": 389,
+   "use": "薨星宫主视觉 16:9",
+   "candidate": "SP-01_a"
+  },
+  {
+   "id": "transitions.tobari",
+   "path": "transitions/tobari.webp",
+   "kind": "transition",
+   "w": 2048,
+   "h": 1152,
+   "kb": 71,
+   "use": "「帐」降下过场 / 生成中遮罩",
+   "candidate": "T-01_a"
+  },
+  {
+   "id": "ui.brush.blood_thread_01",
+   "path": "ui/brush/blood_thread_01.webp",
+   "kind": "brush",
+   "w": 2048,
+   "h": 168,
+   "kb": 14,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-05_a"
+  },
+  {
+   "id": "ui.brush.blood_thread_02",
+   "path": "ui/brush/blood_thread_02.webp",
+   "kind": "brush",
+   "w": 2048,
+   "h": 189,
+   "kb": 31,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-05_b"
+  },
+  {
+   "id": "ui.brush.blood_thread_03",
+   "path": "ui/brush/blood_thread_03.webp",
+   "kind": "brush",
+   "w": 2048,
+   "h": 220,
+   "kb": 20,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-05_c"
+  },
+  {
+   "id": "ui.brush.drip_stroke_01",
+   "path": "ui/brush/drip_stroke_01.webp",
+   "kind": "brush",
+   "w": 298,
+   "h": 1980,
+   "kb": 74,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-04_a"
+  },
+  {
+   "id": "ui.brush.drip_stroke_02",
+   "path": "ui/brush/drip_stroke_02.webp",
+   "kind": "brush",
+   "w": 331,
+   "h": 1989,
+   "kb": 89,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-04_b"
+  },
+  {
+   "id": "ui.brush.drip_stroke_03",
+   "path": "ui/brush/drip_stroke_03.webp",
+   "kind": "brush",
+   "w": 248,
+   "h": 1996,
+   "kb": 83,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-04_c"
+  },
+  {
+   "id": "ui.brush.dry_stroke_01",
+   "path": "ui/brush/dry_stroke_01.webp",
+   "kind": "brush",
+   "w": 2048,
+   "h": 379,
+   "kb": 106,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-01_a"
+  },
+  {
+   "id": "ui.brush.dry_stroke_02",
+   "path": "ui/brush/dry_stroke_02.webp",
+   "kind": "brush",
+   "w": 2032,
+   "h": 347,
+   "kb": 79,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-01_b"
+  },
+  {
+   "id": "ui.brush.dry_stroke_03",
+   "path": "ui/brush/dry_stroke_03.webp",
+   "kind": "brush",
+   "w": 2047,
+   "h": 389,
+   "kb": 91,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-01_c"
+  },
+  {
+   "id": "ui.brush.enso_01",
+   "path": "ui/brush/enso_01.webp",
+   "kind": "brush",
+   "w": 886,
+   "h": 866,
+   "kb": 69,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-03_a"
+  },
+  {
+   "id": "ui.brush.enso_02",
+   "path": "ui/brush/enso_02.webp",
+   "kind": "brush",
+   "w": 1832,
+   "h": 1717,
+   "kb": 247,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-03_b"
+  },
+  {
+   "id": "ui.brush.enso_03",
+   "path": "ui/brush/enso_03.webp",
+   "kind": "brush",
+   "w": 972,
+   "h": 953,
+   "kb": 81,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-03_c"
+  },
+  {
+   "id": "ui.brush.ink_splatter_01",
+   "path": "ui/brush/ink_splatter_01.webp",
+   "kind": "brush",
+   "w": 2001,
+   "h": 1907,
+   "kb": 223,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-02_a"
+  },
+  {
+   "id": "ui.brush.ink_splatter_02",
+   "path": "ui/brush/ink_splatter_02.webp",
+   "kind": "brush",
+   "w": 982,
+   "h": 999,
+   "kb": 110,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-02_b"
+  },
+  {
+   "id": "ui.brush.ink_splatter_03",
+   "path": "ui/brush/ink_splatter_03.webp",
+   "kind": "brush",
+   "w": 2033,
+   "h": 1916,
+   "kb": 300,
+   "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
+   "candidate": "B-02_c"
+  }
+ ]
+}
