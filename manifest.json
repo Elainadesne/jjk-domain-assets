@@ -1,8 +1,8 @@
 {
  "name": "jjk-domain-assets",
- "version": "0.1.0",
+ "version": "0.1.1",
  "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
- "count": 86,
+ "count": 105,
  "items": [
   {
    "id": "clans.gojo",
@@ -863,6 +863,177 @@
    "kb": 300,
    "use": "笔触，黑色＋透明通道，前端用 CSS mask 染色",
    "candidate": "B-02_c"
+  },
+  {
+   "id": "eras.e1.thumb",
+   "path": "eras/e1/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 44,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "eras.e2.thumb",
+   "path": "eras/e2/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 46,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "eras.e3.thumb",
+   "path": "eras/e3/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 47,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "eras.e4.thumb",
+   "path": "eras/e4/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 47,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "eras.e5.thumb",
+   "path": "eras/e5/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 25,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "eras.e6.thumb",
+   "path": "eras/e6/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 20,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d01_shrine_blood",
+   "path": "domains/thumbs/d01_shrine_blood.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 19,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d02_mandala",
+   "path": "domains/thumbs/d02_mandala.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 20,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d03_tribunal",
+   "path": "domains/thumbs/d03_tribunal.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 17,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d04_night_parade",
+   "path": "domains/thumbs/d04_night_parade.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 28,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d05_star_void",
+   "path": "domains/thumbs/d05_star_void.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 20,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d06_thousand_hands",
+   "path": "domains/thumbs/d06_thousand_hands.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 24,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d07_iron_caldera",
+   "path": "domains/thumbs/d07_iron_caldera.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 26,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d08_flower_field",
+   "path": "domains/thumbs/d08_flower_field.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 29,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d09_false_paradise",
+   "path": "domains/thumbs/d09_false_paradise.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 19,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d10_shadow_garden",
+   "path": "domains/thumbs/d10_shadow_garden.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 15,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d11_blade_forest",
+   "path": "domains/thumbs/d11_blade_forest.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 27,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d12_graveyard",
+   "path": "domains/thumbs/d12_graveyard.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 18,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "fonts.fusion-pixel-12px",
+   "path": "fonts/fusion-pixel-12px/4422f6bdca.woff2",
+   "kind": "font",
+   "w": 0,
+   "h": 0,
+   "kb": 108,
+   "use": "E6 像素字体：缝合像素字体 12px proportional 简中子集（GB2312 一级字＋界面用字），OFL-1.1，见同目录 OFL.txt"
   }
  ]
 }

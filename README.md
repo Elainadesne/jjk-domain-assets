@@ -2,14 +2,14 @@
 
 《咒术回战·领域之境》酒馆角色卡的美术素材库。前端和正则通过 jsDelivr 拉取，也可以给其他卡复用。
 
-> 状态：v0.1.0，第一批已齐：6 张时代主视觉、12 张领域原型、3 张家门、薨星宫、「帐」过场、24 个地点、15 张笔触。
+> 状态：v0.1.1。v0.1.0 第一批：6 张时代主视觉、12 张领域原型、3 张家门、薨星宫、「帐」过场、24 个地点、15 张笔触；v0.1.1 补了时代与领域缩略图、E6 像素字体子集。
 
 ## 怎么引用
 
 一律钉 tag，不用 `@main`：
 
 ```
-https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@v0.1.0/eras/e2/hero.webp
+https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@v0.1.1/eras/e2/hero.webp
 ```
 
 - 带 tag 的链接会被 jsDelivr 永久缓存。分支链接只缓存 12 小时，而且内容会变。
@@ -29,6 +29,9 @@ https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@v0.1.0/eras/e2/hero.we
 | `special/tengen_palace.webp` | 薨星宫 | 1820×1024 |
 | `transitions/tobari.webp` | 「帐」降下过场 | 2048×1152 |
 | `ui/brush/*.webp` | 笔触：飞白、墨溅、圆相、垂墨、血线，每种 3 张 | 黑色加透明通道 |
+| `eras/<e1…e6>/thumb.webp` | 时代缩略图（选择卡用） | 640×360 |
+| `domains/thumbs/dNN_*.webp` | 领域缩略图 | 480×270 |
+| `fonts/fusion-pixel-12px/<哈希>.woff2` | E6 像素字体：[缝合像素字体](https://github.com/TakWolf/fusion-pixel-font) 2026.11.10 的 12px proportional 简中子集（GB2312 一级字＋界面用字） | 许可 OFL-1.1，见同目录 `OFL.txt` |
 
 完整清单（尺寸、体积、用途）见 `manifest.json`，地点 id 与卡里的 `data/eras.ts` 一致。
 
