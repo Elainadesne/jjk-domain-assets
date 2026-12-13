@@ -1,8 +1,8 @@
 {
  "name": "jjk-domain-assets",
- "version": "0.1.0-draft",
+ "version": "0.1.0",
  "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
- "count": 83,
+ "count": 86,
  "items": [
   {
    "id": "clans.gojo",
@@ -33,6 +33,16 @@
    "kb": 260,
    "use": "御三家家门 3:4",
    "candidate": "C-ZEN_a"
+  },
+  {
+   "id": "domains.d01_shrine_blood",
+   "path": "domains/d01_shrine_blood.webp",
+   "kind": "domain",
+   "w": 1507,
+   "h": 848,
+   "kb": 174,
+   "use": "领域原型 16:9，左侧三分之一为安静区",
+   "candidate": "D01_nai_v5_hd"
   },
   {
    "id": "domains.d02_mandala",
@@ -145,6 +155,16 @@
    "candidate": "D12_a"
   },
   {
+   "id": "eras.e1.hero",
+   "path": "eras/e1/hero.webp",
+   "kind": "hero",
+   "w": 1255,
+   "h": 706,
+   "kb": 192,
+   "use": "时代主视觉 16:9，右侧约 40% 为安静区",
+   "candidate": "H-E1_nai_v5_hd"
+  },
+  {
    "id": "eras.e2.hero",
    "path": "eras/e2/hero.webp",
    "kind": "hero",
@@ -173,6 +193,16 @@
    "kb": 398,
    "use": "时代主视觉 16:9，右侧约 40% 为安静区",
    "candidate": "H-E4_a"
+  },
+  {
+   "id": "eras.e5.hero",
+   "path": "eras/e5/hero.webp",
+   "kind": "hero",
+   "w": 1255,
+   "h": 706,
+   "kb": 110,
+   "use": "时代主视觉 16:9，右侧约 40% 为安静区",
+   "candidate": "H-E5_nai_v5_hd"
   },
   {
    "id": "eras.e6.hero",
