@@ -1,8 +1,8 @@
 {
  "name": "jjk-domain-assets",
- "version": "0.1.1",
+ "version": "0.2.0",
  "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
- "count": 105,
+ "count": 170,
  "items": [
   {
    "id": "clans.gojo",
@@ -33,6 +33,56 @@
    "kb": 260,
    "use": "御三家家门 3:4",
    "candidate": "C-ZEN_a"
+  },
+  {
+   "id": "constitutions.curse",
+   "path": "constitutions/curse.webp",
+   "kind": "constitution",
+   "w": 1024,
+   "h": 1024,
+   "kb": 123,
+   "use": "特殊体质 1:1 灰阶：咒灵",
+   "candidate": "curse.png"
+  },
+  {
+   "id": "constitutions.half_restriction",
+   "path": "constitutions/half_restriction.webp",
+   "kind": "constitution",
+   "w": 1024,
+   "h": 1024,
+   "kb": 34,
+   "use": "特殊体质 1:1 灰阶：半天与咒缚",
+   "candidate": "half_restriction.png"
+  },
+  {
+   "id": "constitutions.incarnate",
+   "path": "constitutions/incarnate.webp",
+   "kind": "constitution",
+   "w": 1024,
+   "h": 1024,
+   "kb": 65,
+   "use": "特殊体质 1:1 灰阶：受肉体",
+   "candidate": "incarnate.png"
+  },
+  {
+   "id": "constitutions.normal",
+   "path": "constitutions/normal.webp",
+   "kind": "constitution",
+   "w": 1024,
+   "h": 1024,
+   "kb": 51,
+   "use": "特殊体质 1:1 灰阶：常规人类术师",
+   "candidate": "normal.png"
+  },
+  {
+   "id": "constitutions.zero_ce",
+   "path": "constitutions/zero_ce.webp",
+   "kind": "constitution",
+   "w": 1024,
+   "h": 1024,
+   "kb": 195,
+   "use": "特殊体质 1:1 灰阶：完全零咒力",
+   "candidate": "zero_ce.png"
   },
   {
    "id": "domains.d01_shrine_blood",
@@ -155,6 +205,114 @@
    "candidate": "D12_a"
   },
   {
+   "id": "domains.thumbs.d01_shrine_blood",
+   "path": "domains/thumbs/d01_shrine_blood.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 19,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d02_mandala",
+   "path": "domains/thumbs/d02_mandala.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 20,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d03_tribunal",
+   "path": "domains/thumbs/d03_tribunal.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 17,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d04_night_parade",
+   "path": "domains/thumbs/d04_night_parade.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 28,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d05_star_void",
+   "path": "domains/thumbs/d05_star_void.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 20,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d06_thousand_hands",
+   "path": "domains/thumbs/d06_thousand_hands.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 24,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d07_iron_caldera",
+   "path": "domains/thumbs/d07_iron_caldera.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 26,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d08_flower_field",
+   "path": "domains/thumbs/d08_flower_field.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 29,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d09_false_paradise",
+   "path": "domains/thumbs/d09_false_paradise.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 19,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d10_shadow_garden",
+   "path": "domains/thumbs/d10_shadow_garden.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 15,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d11_blade_forest",
+   "path": "domains/thumbs/d11_blade_forest.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 27,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
+   "id": "domains.thumbs.d12_graveyard",
+   "path": "domains/thumbs/d12_graveyard.webp",
+   "kind": "domain-thumb",
+   "w": 480,
+   "h": 270,
+   "kb": 18,
+   "use": "领域原型缩略图 16:9"
+  },
+  {
    "id": "eras.e1.hero",
    "path": "eras/e1/hero.webp",
    "kind": "hero",
@@ -163,6 +321,15 @@
    "kb": 192,
    "use": "时代主视觉 16:9，右侧约 40% 为安静区",
    "candidate": "H-E1_nai_v5_hd"
+  },
+  {
+   "id": "eras.e1.thumb",
+   "path": "eras/e1/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 44,
+   "use": "时代选择卡缩略图 16:9"
   },
   {
    "id": "eras.e2.hero",
@@ -175,6 +342,15 @@
    "candidate": "H-E2_a"
   },
   {
+   "id": "eras.e2.thumb",
+   "path": "eras/e2/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 46,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
    "id": "eras.e3.hero",
    "path": "eras/e3/hero.webp",
    "kind": "hero",
@@ -183,6 +359,15 @@
    "kb": 392,
    "use": "时代主视觉 16:9，右侧约 40% 为安静区",
    "candidate": "H-E3_b"
+  },
+  {
+   "id": "eras.e3.thumb",
+   "path": "eras/e3/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 47,
+   "use": "时代选择卡缩略图 16:9"
   },
   {
    "id": "eras.e4.hero",
@@ -195,6 +380,15 @@
    "candidate": "H-E4_a"
   },
   {
+   "id": "eras.e4.thumb",
+   "path": "eras/e4/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 47,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
    "id": "eras.e5.hero",
    "path": "eras/e5/hero.webp",
    "kind": "hero",
@@ -205,6 +399,15 @@
    "candidate": "H-E5_nai_v5_hd"
   },
   {
+   "id": "eras.e5.thumb",
+   "path": "eras/e5/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 25,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
    "id": "eras.e6.hero",
    "path": "eras/e6/hero.webp",
    "kind": "hero",
@@ -213,6 +416,214 @@
    "kb": 230,
    "use": "时代主视觉 16:9，右侧约 40% 为安静区",
    "candidate": "H-E6_a"
+  },
+  {
+   "id": "eras.e6.thumb",
+   "path": "eras/e6/thumb.webp",
+   "kind": "era-thumb",
+   "w": 640,
+   "h": 360,
+   "kb": 20,
+   "use": "时代选择卡缩略图 16:9"
+  },
+  {
+   "id": "fonts.fusion-pixel-12px",
+   "path": "fonts/fusion-pixel-12px/4422f6bdca.woff2",
+   "kind": "font",
+   "w": 0,
+   "h": 0,
+   "kb": 108,
+   "use": "E6 像素字体：缝合像素字体 12px proportional 简中子集（GB2312 一级字＋界面用字），OFL-1.1，见同目录 OFL.txt"
+  },
+  {
+   "id": "fx.fx_barrier_shatter",
+   "path": "fx/fx_barrier_shatter.webp",
+   "kind": "fx",
+   "w": 1920,
+   "h": 1080,
+   "kb": 122,
+   "use": "术式特效 16:9 纯黑底彩色，前端滤色叠加：结界碎裂",
+   "candidate": "fx_barrier_shatter.png"
+  },
+  {
+   "id": "fx.fx_black_flash",
+   "path": "fx/fx_black_flash.webp",
+   "kind": "fx",
+   "w": 1920,
+   "h": 1080,
+   "kb": 205,
+   "use": "术式特效 16:9 纯黑底彩色，前端滤色叠加：黑闪：红黑闪电",
+   "candidate": "fx_black_flash.png"
+  },
+  {
+   "id": "fx.fx_cursed_energy",
+   "path": "fx/fx_cursed_energy.webp",
+   "kind": "fx",
+   "w": 1920,
+   "h": 1080,
+   "kb": 132,
+   "use": "术式特效 16:9 纯黑底彩色，前端滤色叠加：咒力外放",
+   "candidate": "fx_cursed_energy.png"
+  },
+  {
+   "id": "fx.fx_domain_converge",
+   "path": "fx/fx_domain_converge.webp",
+   "kind": "fx",
+   "w": 1920,
+   "h": 1080,
+   "kb": 247,
+   "use": "术式特效 16:9 纯黑底彩色，前端滤色叠加：领域展开的收束光",
+   "candidate": "fx_domain_converge.png"
+  },
+  {
+   "id": "fx.fx_reverse_cursed",
+   "path": "fx/fx_reverse_cursed.webp",
+   "kind": "fx",
+   "w": 1920,
+   "h": 1080,
+   "kb": 55,
+   "use": "术式特效 16:9 纯黑底彩色，前端滤色叠加：反转术式治愈光",
+   "candidate": "fx_reverse_cursed.png"
+  },
+  {
+   "id": "player.sil_clan",
+   "path": "player/sil_clan.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 61,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：和服外罩羽织，御三家子弟",
+   "candidate": "sil_clan.png"
+  },
+  {
+   "id": "player.sil_curser",
+   "path": "player/sil_curser.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 63,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：宽袖僧袍，诅咒师",
+   "candidate": "sil_curser.png"
+  },
+  {
+   "id": "player.sil_edo",
+   "path": "player/sil_edo.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 103,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：浪人打扮，斗笠（E2）",
+   "candidate": "sil_edo.png"
+  },
+  {
+   "id": "player.sil_free",
+   "path": "player/sil_free.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 60,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：便服长风衣，独立术师",
+   "candidate": "sil_free.png"
+  },
+  {
+   "id": "player.sil_heian",
+   "path": "player/sil_heian.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 69,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：狩衣乌帽子（E1 阴阳寮）",
+   "candidate": "sil_heian.png"
+  },
+  {
+   "id": "player.sil_koshen_f",
+   "path": "player/sil_koshen_f.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 51,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：高专制服，女，侧身半身",
+   "candidate": "sil_koshen_f.png"
+  },
+  {
+   "id": "player.sil_koshen_m",
+   "path": "player/sil_koshen_m.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 66,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：高专立领制服，男，侧身半身",
+   "candidate": "sil_koshen_m.png"
+  },
+  {
+   "id": "player.sil_swimmer",
+   "path": "player/sil_swimmer.webp",
+   "kind": "silhouette",
+   "w": 1024,
+   "h": 1365,
+   "kb": 123,
+   "use": "主角剪影 3:4，黑底灰阶线稿，前端滤色叠时代色：破损外套与绷带（E6 泳者）",
+   "candidate": "sil_swimmer.png"
+  },
+  {
+   "id": "schools.barrier",
+   "path": "schools/barrier.webp",
+   "kind": "school",
+   "w": 1536,
+   "h": 1024,
+   "kb": 83,
+   "use": "修炼方向 3:2 灰阶，意象在右半、左侧压字：结界与古流阴阳术",
+   "candidate": "barrier.png"
+  },
+  {
+   "id": "schools.innate",
+   "path": "schools/innate.webp",
+   "kind": "school",
+   "w": 1536,
+   "h": 1024,
+   "kb": 61,
+   "use": "修炼方向 3:2 灰阶，意象在右半、左侧压字：生得术式",
+   "candidate": "innate.png"
+  },
+  {
+   "id": "schools.martial",
+   "path": "schools/martial.webp",
+   "kind": "school",
+   "w": 1536,
+   "h": 1024,
+   "kb": 167,
+   "use": "修炼方向 3:2 灰阶，意象在右半、左侧压字：近战武艺与体术",
+   "candidate": "martial.png"
+  },
+  {
+   "id": "schools.overseas",
+   "path": "schools/overseas.webp",
+   "kind": "school",
+   "w": 1536,
+   "h": 1024,
+   "kb": 154,
+   "use": "修炼方向 3:2 灰阶，意象在右半、左侧压字：海外异端仪轨",
+   "candidate": "overseas.png"
+  },
+  {
+   "id": "schools.shikigami",
+   "path": "schools/shikigami.webp",
+   "kind": "school",
+   "w": 1536,
+   "h": 1024,
+   "kb": 125,
+   "use": "修炼方向 3:2 灰阶，意象在右半、左侧压字：式神与咒骸傀儡",
+   "candidate": "shikigami.png"
+  },
+  {
+   "id": "schools.vow",
+   "path": "schools/vow.webp",
+   "kind": "school",
+   "w": 1536,
+   "h": 1024,
+   "kb": 70,
+   "use": "修炼方向 3:2 灰阶，意象在右半、左侧压字：高阶束缚秘术",
+   "candidate": "vow.png"
   },
   {
    "id": "sites.e1_fujiwara",
@@ -705,6 +1116,296 @@
    "candidate": "SP-01_a"
   },
   {
+   "id": "tools.tool_ash_naginata",
+   "path": "tools/tool_ash_naginata.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 18,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_ash_naginata.png"
+  },
+  {
+   "id": "tools.tool_black_rope",
+   "path": "tools/tool_black_rope.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 101,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_black_rope.png"
+  },
+  {
+   "id": "tools.tool_bone_gauntlet",
+   "path": "tools/tool_bone_gauntlet.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 123,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_bone_gauntlet.png"
+  },
+  {
+   "id": "tools.tool_bronze_mirror",
+   "path": "tools/tool_bronze_mirror.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 138,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_bronze_mirror.png"
+  },
+  {
+   "id": "tools.tool_chain_thousand_miles",
+   "path": "tools/tool_chain_thousand_miles.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 140,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_chain_thousand_miles.png"
+  },
+  {
+   "id": "tools.tool_cloth_cleaver",
+   "path": "tools/tool_cloth_cleaver.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 51,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_cloth_cleaver.png"
+  },
+  {
+   "id": "tools.tool_cursed_matchlock",
+   "path": "tools/tool_cursed_matchlock.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 28,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_cursed_matchlock.png"
+  },
+  {
+   "id": "tools.tool_cursed_pistol",
+   "path": "tools/tool_cursed_pistol.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 50,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_cursed_pistol.png"
+  },
+  {
+   "id": "tools.tool_demon_quelling_uchigatana",
+   "path": "tools/tool_demon_quelling_uchigatana.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 45,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_demon_quelling_uchigatana.png"
+  },
+  {
+   "id": "tools.tool_dragon_bone",
+   "path": "tools/tool_dragon_bone.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 46,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_dragon_bone.png"
+  },
+  {
+   "id": "tools.tool_engraved_rifle",
+   "path": "tools/tool_engraved_rifle.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 25,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_engraved_rifle.png"
+  },
+  {
+   "id": "tools.tool_exorcism_knife",
+   "path": "tools/tool_exorcism_knife.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 35,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_exorcism_knife.png"
+  },
+  {
+   "id": "tools.tool_inscribed_aftershock",
+   "path": "tools/tool_inscribed_aftershock.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 37,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_inscribed_aftershock.png"
+  },
+  {
+   "id": "tools.tool_inscribed_threadcutter",
+   "path": "tools/tool_inscribed_threadcutter.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 44,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_inscribed_threadcutter.png"
+  },
+  {
+   "id": "tools.tool_inverted_spear",
+   "path": "tools/tool_inverted_spear.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 45,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_inverted_spear.png"
+  },
+  {
+   "id": "tools.tool_iron_rod",
+   "path": "tools/tool_iron_rod.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 42,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_iron_rod.png"
+  },
+  {
+   "id": "tools.tool_jumonji_yari",
+   "path": "tools/tool_jumonji_yari.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 25,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_jumonji_yari.png"
+  },
+  {
+   "id": "tools.tool_kamutoke",
+   "path": "tools/tool_kamutoke.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 65,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_kamutoke.png"
+  },
+  {
+   "id": "tools.tool_katana",
+   "path": "tools/tool_katana.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 31,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_katana.png"
+  },
+  {
+   "id": "tools.tool_kenukigata_tachi",
+   "path": "tools/tool_kenukigata_tachi.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 32,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_kenukigata_tachi.png"
+  },
+  {
+   "id": "tools.tool_kris",
+   "path": "tools/tool_kris.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 44,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_kris.png"
+  },
+  {
+   "id": "tools.tool_peach_bow",
+   "path": "tools/tool_peach_bow.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 36,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_peach_bow.png"
+  },
+  {
+   "id": "tools.tool_peach_sword",
+   "path": "tools/tool_peach_sword.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 45,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_peach_sword.png"
+  },
+  {
+   "id": "tools.tool_playful_cloud",
+   "path": "tools/tool_playful_cloud.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 64,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_playful_cloud.png"
+  },
+  {
+   "id": "tools.tool_silver_cross",
+   "path": "tools/tool_silver_cross.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 70,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_silver_cross.png"
+  },
+  {
+   "id": "tools.tool_slaughter_demon",
+   "path": "tools/tool_slaughter_demon.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 51,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_slaughter_demon.png"
+  },
+  {
+   "id": "tools.tool_split_soul",
+   "path": "tools/tool_split_soul.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 44,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_split_soul.png"
+  },
+  {
+   "id": "tools.tool_three_section_staff",
+   "path": "tools/tool_three_section_staff.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 65,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_three_section_staff.png"
+  },
+  {
+   "id": "tools.tool_thunderwood_staff",
+   "path": "tools/tool_thunderwood_staff.webp",
+   "kind": "tool",
+   "w": 1024,
+   "h": 1024,
+   "kb": 45,
+   "use": "咒具 1:1 灰阶＋透明通道，前端按等级染色",
+   "candidate": "tool_thunderwood_staff.png"
+  },
+  {
    "id": "transitions.tobari",
    "path": "transitions/tobari.webp",
    "kind": "transition",
@@ -865,175 +1566,124 @@
    "candidate": "B-02_c"
   },
   {
-   "id": "eras.e1.thumb",
-   "path": "eras/e1/thumb.webp",
-   "kind": "era-thumb",
-   "w": 640,
-   "h": 360,
-   "kb": 44,
-   "use": "时代选择卡缩略图 16:9"
+   "id": "yokai.y_flyhead_1",
+   "path": "yokai/y_flyhead_1.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 121,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：蝇头",
+   "candidate": "y_flyhead_1.png"
   },
   {
-   "id": "eras.e2.thumb",
-   "path": "eras/e2/thumb.webp",
-   "kind": "era-thumb",
-   "w": 640,
-   "h": 360,
-   "kb": 46,
-   "use": "时代选择卡缩略图 16:9"
+   "id": "yokai.y_flyhead_2",
+   "path": "yokai/y_flyhead_2.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 91,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：蝇头",
+   "candidate": "y_flyhead_2.png"
   },
   {
-   "id": "eras.e3.thumb",
-   "path": "eras/e3/thumb.webp",
-   "kind": "era-thumb",
-   "w": 640,
-   "h": 360,
-   "kb": 47,
-   "use": "时代选择卡缩略图 16:9"
+   "id": "yokai.y_grade1_1",
+   "path": "yokai/y_grade1_1.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 179,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：1 级",
+   "candidate": "y_grade1_1.png"
   },
   {
-   "id": "eras.e4.thumb",
-   "path": "eras/e4/thumb.webp",
-   "kind": "era-thumb",
-   "w": 640,
-   "h": 360,
-   "kb": 47,
-   "use": "时代选择卡缩略图 16:9"
+   "id": "yokai.y_grade1_2",
+   "path": "yokai/y_grade1_2.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 289,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：1 级",
+   "candidate": "y_grade1_2.png"
   },
   {
-   "id": "eras.e5.thumb",
-   "path": "eras/e5/thumb.webp",
-   "kind": "era-thumb",
-   "w": 640,
-   "h": 360,
-   "kb": 25,
-   "use": "时代选择卡缩略图 16:9"
+   "id": "yokai.y_grade2_1",
+   "path": "yokai/y_grade2_1.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 274,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：2 级",
+   "candidate": "y_grade2_1.png"
   },
   {
-   "id": "eras.e6.thumb",
-   "path": "eras/e6/thumb.webp",
-   "kind": "era-thumb",
-   "w": 640,
-   "h": 360,
-   "kb": 20,
-   "use": "时代选择卡缩略图 16:9"
+   "id": "yokai.y_grade2_2",
+   "path": "yokai/y_grade2_2.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 222,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：2 级",
+   "candidate": "y_grade2_2.png"
   },
   {
-   "id": "domains.thumbs.d01_shrine_blood",
-   "path": "domains/thumbs/d01_shrine_blood.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 19,
-   "use": "领域原型缩略图 16:9"
+   "id": "yokai.y_grade3_1",
+   "path": "yokai/y_grade3_1.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 168,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：3 级",
+   "candidate": "y_grade3_1.png"
   },
   {
-   "id": "domains.thumbs.d02_mandala",
-   "path": "domains/thumbs/d02_mandala.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 20,
-   "use": "领域原型缩略图 16:9"
+   "id": "yokai.y_grade3_2",
+   "path": "yokai/y_grade3_2.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 174,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：3 级",
+   "candidate": "y_grade3_2.png"
   },
   {
-   "id": "domains.thumbs.d03_tribunal",
-   "path": "domains/thumbs/d03_tribunal.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 17,
-   "use": "领域原型缩略图 16:9"
+   "id": "yokai.y_grade4_1",
+   "path": "yokai/y_grade4_1.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 208,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：4 级",
+   "candidate": "y_grade4_1.png"
   },
   {
-   "id": "domains.thumbs.d04_night_parade",
-   "path": "domains/thumbs/d04_night_parade.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 28,
-   "use": "领域原型缩略图 16:9"
+   "id": "yokai.y_grade4_2",
+   "path": "yokai/y_grade4_2.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 67,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：4 级",
+   "candidate": "y_grade4_2.png"
   },
   {
-   "id": "domains.thumbs.d05_star_void",
-   "path": "domains/thumbs/d05_star_void.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 20,
-   "use": "领域原型缩略图 16:9"
+   "id": "yokai.y_special_1",
+   "path": "yokai/y_special_1.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 330,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：特级",
+   "candidate": "y_special_1.png"
   },
   {
-   "id": "domains.thumbs.d06_thousand_hands",
-   "path": "domains/thumbs/d06_thousand_hands.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 24,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "domains.thumbs.d07_iron_caldera",
-   "path": "domains/thumbs/d07_iron_caldera.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 26,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "domains.thumbs.d08_flower_field",
-   "path": "domains/thumbs/d08_flower_field.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 29,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "domains.thumbs.d09_false_paradise",
-   "path": "domains/thumbs/d09_false_paradise.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 19,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "domains.thumbs.d10_shadow_garden",
-   "path": "domains/thumbs/d10_shadow_garden.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 15,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "domains.thumbs.d11_blade_forest",
-   "path": "domains/thumbs/d11_blade_forest.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 27,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "domains.thumbs.d12_graveyard",
-   "path": "domains/thumbs/d12_graveyard.webp",
-   "kind": "domain-thumb",
-   "w": 480,
-   "h": 270,
-   "kb": 18,
-   "use": "领域原型缩略图 16:9"
-  },
-  {
-   "id": "fonts.fusion-pixel-12px",
-   "path": "fonts/fusion-pixel-12px/4422f6bdca.woff2",
-   "kind": "font",
-   "w": 0,
-   "h": 0,
-   "kb": 108,
-   "use": "E6 像素字体：缝合像素字体 12px proportional 简中子集（GB2312 一级字＋界面用字），OFL-1.1，见同目录 OFL.txt"
+   "id": "yokai.y_special_2",
+   "path": "yokai/y_special_2.webp",
+   "kind": "yokai",
+   "w": 1024,
+   "h": 1365,
+   "kb": 334,
+   "use": "原创咒灵图鉴 3:4 白底灰阶：特级",
+   "candidate": "y_special_2.png"
   }
  ]
 }
