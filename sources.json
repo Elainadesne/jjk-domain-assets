@@ -1,0 +1,522 @@
+{
+ "constitutions/curse.webp": {
+  "source": "constitutions/curse.png",
+  "sha256": "982d31a604014fe26401fa30e895eb1c3c77d9631d25930ccd839296fc53e981",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1522,
+  "webp_kb": 900
+ },
+ "constitutions/half_restriction.webp": {
+  "source": "constitutions/half_restriction.png",
+  "sha256": "5413272e1a565f0bc9dfe33d7e7849e7745f082cabb5fae46e4a04aeff6ee0ae",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1001,
+  "webp_kb": 515
+ },
+ "constitutions/incarnate.webp": {
+  "source": "constitutions/incarnate.png",
+  "sha256": "7ed84b546aa4b883fe73355c6d733ad9ca21b850060a2900262d326802f1f6e1",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1264,
+  "webp_kb": 656
+ },
+ "constitutions/normal.webp": {
+  "source": "constitutions/normal.png",
+  "sha256": "67484c0456464e66a58ce7414eea471e4aba9f88a625ea1982027234ebdf317f",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1089,
+  "webp_kb": 565
+ },
+ "constitutions/zero_ce.webp": {
+  "source": "constitutions/zero_ce.png",
+  "sha256": "bb758ba3a3cae4d95e96bafcc58b41121cd6431645930600d8ed6546342f3234",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1893,
+  "webp_kb": 1056
+ },
+ "fx/fx_barrier_shatter.webp": {
+  "source": "fx/fx_barrier_shatter.png",
+  "sha256": "1754409c240b3bab9f3b9300089d9e35a650e86993adcd82f9f8bb835c269692",
+  "w": 2048,
+  "h": 1143,
+  "png_kb": 2228,
+  "webp_kb": 1476
+ },
+ "fx/fx_black_flash.webp": {
+  "source": "fx/fx_black_flash.png",
+  "sha256": "db77d4c044f6e4e910924d9b5d522b73eabadbebe124f2fcac9c98b7c0e8da73",
+  "w": 1824,
+  "h": 1024,
+  "png_kb": 1939,
+  "webp_kb": 1510
+ },
+ "fx/fx_cursed_energy.webp": {
+  "source": "fx/fx_cursed_energy.png",
+  "sha256": "f6b8e92e335c8a08870e5a0407fb524e21a7b9604479a43c6869d109269d26c4",
+  "w": 1824,
+  "h": 1024,
+  "png_kb": 1958,
+  "webp_kb": 1473
+ },
+ "fx/fx_domain_converge.webp": {
+  "source": "fx/fx_domain_converge.png",
+  "sha256": "860085c5702e0c387dc6a07cbe091b9f1641cc228e0d979cc4a21236b91f8356",
+  "w": 1824,
+  "h": 1024,
+  "png_kb": 2674,
+  "webp_kb": 1891
+ },
+ "fx/fx_reverse_cursed.webp": {
+  "source": "fx/fx_reverse_cursed.png",
+  "sha256": "2af6d5f8dd0fb7b55e3b8f39e7c6841faba9f253e9033a65e91d482a6d78b45a",
+  "w": 2048,
+  "h": 1146,
+  "png_kb": 2029,
+  "webp_kb": 1296
+ },
+ "player/sil_clan.webp": {
+  "source": "player/sil_clan.png",
+  "sha256": "17928d8794deea8d229101bdd50366ff808aa23c6961a66bd700edff3604db87",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 536,
+  "webp_kb": 315
+ },
+ "player/sil_curser.webp": {
+  "source": "player/sil_curser.png",
+  "sha256": "ad98d59e35f828dbab7d113e2661bcbe494b8176d89bf137863b76b2cbf8af44",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 674,
+  "webp_kb": 380
+ },
+ "player/sil_edo.webp": {
+  "source": "player/sil_edo.png",
+  "sha256": "531fa15397a70ece84b99f67ee2efb95a5057a387cdbd0455d3e53cb2c99c7fd",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 867,
+  "webp_kb": 520
+ },
+ "player/sil_free.webp": {
+  "source": "player/sil_free.png",
+  "sha256": "3b4e926cdb5cad327b486fecbc1d5a7ba93e585eb422366a11c3b08b34747d32",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 533,
+  "webp_kb": 283
+ },
+ "player/sil_heian.webp": {
+  "source": "player/sil_heian.png",
+  "sha256": "7afc4ee7ed6a029d2ce3bbf2bb31dff5893cdafdf501dd89614b121ecee30d6c",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 645,
+  "webp_kb": 367
+ },
+ "player/sil_koshen_f.webp": {
+  "source": "player/sil_koshen_f.png",
+  "sha256": "87d25dea56025d798bc3ce45f6b3db741ec3e31443624124c5e0638fa314f92c",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 488,
+  "webp_kb": 256
+ },
+ "player/sil_koshen_m.webp": {
+  "source": "player/sil_koshen_m.png",
+  "sha256": "556874d2d89b9952eb8e0bc3b22875fc8fbdf58f1eb160b3b960b74fcadbfd51",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 654,
+  "webp_kb": 365
+ },
+ "player/sil_swimmer.webp": {
+  "source": "player/sil_swimmer.png",
+  "sha256": "d1876b7909877ec4c624823d380da745eff20c4dbaa6d933ebf90100355a4581",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 1079,
+  "webp_kb": 650
+ },
+ "schools/barrier.webp": {
+  "source": "schools/barrier.png",
+  "sha256": "c8ba696f3fdc8ba6e1e9231a03824e0b7e234422332d43879929ed91e32b1a32",
+  "w": 1536,
+  "h": 1024,
+  "png_kb": 631,
+  "webp_kb": 400
+ },
+ "schools/innate.webp": {
+  "source": "schools/innate.png",
+  "sha256": "241d91052f781ed0af032b453d7e4f46ee65fc08e40c604f7ff0d2def2d91da0",
+  "w": 1536,
+  "h": 1024,
+  "png_kb": 606,
+  "webp_kb": 375
+ },
+ "schools/martial.webp": {
+  "source": "schools/martial.png",
+  "sha256": "8fbc36f7f1988505cb9f4fc10a1ec55972332988e897b196d9a5ff5fca5af8b4",
+  "w": 2048,
+  "h": 1365,
+  "png_kb": 2996,
+  "webp_kb": 1776
+ },
+ "schools/overseas.webp": {
+  "source": "schools/overseas.png",
+  "sha256": "7029b61721aaad4a7889bf2466ff347608d81518b90a73da9f065a6f817af4e9",
+  "w": 1536,
+  "h": 1024,
+  "png_kb": 1785,
+  "webp_kb": 1148
+ },
+ "schools/shikigami.webp": {
+  "source": "schools/shikigami.png",
+  "sha256": "697bcf9d6a0cf14c5cad0471d0578dfc2385c12e4b945b7d51c9d858fca7de4e",
+  "w": 2048,
+  "h": 1365,
+  "png_kb": 2847,
+  "webp_kb": 1705
+ },
+ "schools/vow.webp": {
+  "source": "schools/vow.png",
+  "sha256": "74b93ac44fe97205341f4e13e2876ba39a081e5ca1283e820231ee18f5d76c07",
+  "w": 1536,
+  "h": 1024,
+  "png_kb": 701,
+  "webp_kb": 428
+ },
+ "tools/tool_ash_naginata.webp": {
+  "source": "tools/tool_ash_naginata.png",
+  "sha256": "e3636edb780cef90e1188600b4377c52b28f3874aceb1ab449c43a4759e94137",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 1489,
+  "webp_kb": 792
+ },
+ "tools/tool_black_rope.webp": {
+  "source": "tools/tool_black_rope.png",
+  "sha256": "920b9a0072718f1a62ba08a263f028af00ec88dc3ec0b50c471b83151e55f7f1",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 3362,
+  "webp_kb": 2034
+ },
+ "tools/tool_bone_gauntlet.webp": {
+  "source": "tools/tool_bone_gauntlet.png",
+  "sha256": "982bc4770f96b07d98ea8d4169d49ac3fa6759969cfcbdb7019d78ffba8f3bb7",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 4019,
+  "webp_kb": 2369
+ },
+ "tools/tool_bronze_mirror.webp": {
+  "source": "tools/tool_bronze_mirror.png",
+  "sha256": "079b5392e52063f0cc1cf2228754dd7dee221ccdbdb2b2ddd2b1dab8e2da8f28",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1598,
+  "webp_kb": 811
+ },
+ "tools/tool_chain_thousand_miles.webp": {
+  "source": "tools/tool_chain_thousand_miles.png",
+  "sha256": "faa041a9e2fab55752cfc268e27fc4bc7b1e2ea2455ac9a22d2d2f23f5e90d01",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1383,
+  "webp_kb": 721
+ },
+ "tools/tool_cloth_cleaver.webp": {
+  "source": "tools/tool_cloth_cleaver.png",
+  "sha256": "e1c8df3fcb088b3df7da47a84f64af4a6dc18c9e55d644f7e5df5efc9b6e976e",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 2550,
+  "webp_kb": 1366
+ },
+ "tools/tool_cursed_matchlock.webp": {
+  "source": "tools/tool_cursed_matchlock.png",
+  "sha256": "8f182feb74ba51d526d2d3bab83db244091b722ae7ebb754853d951a5cb5d840",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 1042,
+  "webp_kb": 614
+ },
+ "tools/tool_cursed_pistol.webp": {
+  "source": "tools/tool_cursed_pistol.png",
+  "sha256": "4d2bbc3ce7d2d80b22951167e82a7068fec0e266d1c1904aba6d6a0944394539",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 503,
+  "webp_kb": 318
+ },
+ "tools/tool_demon_quelling_uchigatana.webp": {
+  "source": "tools/tool_demon_quelling_uchigatana.png",
+  "sha256": "ebc465d28a3d8588a37a56eb9f562c7959052b5c68c41bdcb8dbe4695353703e",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 926,
+  "webp_kb": 408
+ },
+ "tools/tool_dragon_bone.webp": {
+  "source": "tools/tool_dragon_bone.png",
+  "sha256": "b25e51eea414c04e201c42fec4e0fbe02f585308e616709ced640a70b50e13c1",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 2466,
+  "webp_kb": 1366
+ },
+ "tools/tool_engraved_rifle.webp": {
+  "source": "tools/tool_engraved_rifle.png",
+  "sha256": "a78238071fb3d50d1ca6e467569eceba097dd2dcf9e50256a7cf9db077dfb148",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 211,
+  "webp_kb": 214
+ },
+ "tools/tool_exorcism_knife.webp": {
+  "source": "tools/tool_exorcism_knife.png",
+  "sha256": "89c1904d31d6fdd3c96b83399a8e3d540d6a01433f1a1ee8cd945505de977a10",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 231,
+  "webp_kb": 237
+ },
+ "tools/tool_inscribed_aftershock.webp": {
+  "source": "tools/tool_inscribed_aftershock.png",
+  "sha256": "ccff41776a4e8066011cbb31e88234a49536de3b562fdad9a67c146d95a2e96b",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 896,
+  "webp_kb": 396
+ },
+ "tools/tool_inscribed_threadcutter.webp": {
+  "source": "tools/tool_inscribed_threadcutter.png",
+  "sha256": "1fa5b566139bb72811a4e697e97a148780fcb3931947f5dd715da6cc6fad06af",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 378,
+  "webp_kb": 231
+ },
+ "tools/tool_inverted_spear.webp": {
+  "source": "tools/tool_inverted_spear.png",
+  "sha256": "94fa05e241166b0728a0c7e20d6decb407890b4f31c966ed3f2a875559260a6a",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 250,
+  "webp_kb": 253
+ },
+ "tools/tool_iron_rod.webp": {
+  "source": "tools/tool_iron_rod.png",
+  "sha256": "523ec6be2b228ef6493b5c342c26e470d5a8c14e1e3e1e9238ff3c78c6a6989d",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 950,
+  "webp_kb": 436
+ },
+ "tools/tool_jumonji_yari.webp": {
+  "source": "tools/tool_jumonji_yari.png",
+  "sha256": "b318e2e94b69231fd3ec427a41003b497b740e1c5c9bf220b95308899fe34bc5",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 1123,
+  "webp_kb": 526
+ },
+ "tools/tool_kamutoke.webp": {
+  "source": "tools/tool_kamutoke.png",
+  "sha256": "b4938566f4dec656cbb1f8bdd6427ee47a251044870ad23d42bd0df47e9cce84",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 2743,
+  "webp_kb": 1509
+ },
+ "tools/tool_katana.webp": {
+  "source": "tools/tool_katana.png",
+  "sha256": "2d55033e955eab5f860e143369cddf83a21d1b58f060ce9ad71c8340a063c9d1",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 823,
+  "webp_kb": 348
+ },
+ "tools/tool_kenukigata_tachi.webp": {
+  "source": "tools/tool_kenukigata_tachi.png",
+  "sha256": "9a2016c7ae6cc717bea8b1c5430bada500bd98ded0a183d753a305f48ade0890",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 1202,
+  "webp_kb": 622
+ },
+ "tools/tool_kris.webp": {
+  "source": "tools/tool_kris.png",
+  "sha256": "0a7c21b7e5efd0819bedbb427233b12a2ea0e79d82d908a08fd9009e04f996af",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 248,
+  "webp_kb": 244
+ },
+ "tools/tool_peach_bow.webp": {
+  "source": "tools/tool_peach_bow.png",
+  "sha256": "f96afcd67c89dfe3c7924cdfed54bd965bc891c9806f1466881dd801ddc45e58",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 1097,
+  "webp_kb": 524
+ },
+ "tools/tool_peach_sword.webp": {
+  "source": "tools/tool_peach_sword.png",
+  "sha256": "12e300ef16c286bf28826912f201e60ea8566b2e686b0b9d02b311e55d6045fd",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 1735,
+  "webp_kb": 907
+ },
+ "tools/tool_playful_cloud.webp": {
+  "source": "tools/tool_playful_cloud.png",
+  "sha256": "888fb44c03ef3b3e8279253b272a84d4fb0169d51089f2871821db4723d4519a",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 288,
+  "webp_kb": 289
+ },
+ "tools/tool_silver_cross.webp": {
+  "source": "tools/tool_silver_cross.png",
+  "sha256": "68c21b9eb03c08355386ccced4e10b6e0c10326ef137f2e4d3bf7b261506c988",
+  "w": 2048,
+  "h": 2048,
+  "png_kb": 2713,
+  "webp_kb": 1564
+ },
+ "tools/tool_slaughter_demon.webp": {
+  "source": "tools/tool_slaughter_demon.png",
+  "sha256": "435ae997c6d40d68e8c8c6037c0639d2c33778a1da5fe3217e93bf13bc1f9096",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 965,
+  "webp_kb": 492
+ },
+ "tools/tool_split_soul.webp": {
+  "source": "tools/tool_split_soul.png",
+  "sha256": "4e2da14f77ebef30bdfb6620648044e0f51315fb6b70884212bb0682d3160c02",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 257,
+  "webp_kb": 256
+ },
+ "tools/tool_three_section_staff.webp": {
+  "source": "tools/tool_three_section_staff.png",
+  "sha256": "08c96f1ec554b608fe2f8e5265c33e435e95a472c57e3259b1c0df87d69b63a3",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 297,
+  "webp_kb": 315
+ },
+ "tools/tool_thunderwood_staff.webp": {
+  "source": "tools/tool_thunderwood_staff.png",
+  "sha256": "3a607896d35f80545a83485c03362255f370d2f7cb2bbb9fac740525abec2ea9",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 997,
+  "webp_kb": 464
+ },
+ "yokai/y_flyhead_1.webp": {
+  "source": "yokai/y_flyhead_1.png",
+  "sha256": "9b50b4719591983acc126feeb13aa15639cebba98856a1bc7ff3327666c70ead",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 1642,
+  "webp_kb": 891
+ },
+ "yokai/y_flyhead_2.webp": {
+  "source": "yokai/y_flyhead_2.png",
+  "sha256": "abb00b01fdf8fa222becc56bc3d935cd0044c864aad6e28e2e2b228175636cde",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 1386,
+  "webp_kb": 758
+ },
+ "yokai/y_grade1_1.webp": {
+  "source": "yokai/y_grade1_1.png",
+  "sha256": "44cc05097ca2556f43064c2c13412f5878f08d42ad1538702117e90c6ade3c82",
+  "w": 1545,
+  "h": 2048,
+  "png_kb": 3691,
+  "webp_kb": 2309
+ },
+ "yokai/y_grade1_2.webp": {
+  "source": "yokai/y_grade1_2.png",
+  "sha256": "36da87acdb03c86bbd775a0513dc4fdff844eb2372b188d2ef6313485ff89f93",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2625,
+  "webp_kb": 1573
+ },
+ "yokai/y_grade2_1.webp": {
+  "source": "yokai/y_grade2_1.png",
+  "sha256": "1e37a4b583e563ec96a4b14cfbac7a8d360b76e054fb0ddd33f60b92196ce390",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2580,
+  "webp_kb": 1534
+ },
+ "yokai/y_grade2_2.webp": {
+  "source": "yokai/y_grade2_2.png",
+  "sha256": "16511eac13923d3c934b59cd9ca232ca0009b3f74803841a3eb0aaee2f4ba81c",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2237,
+  "webp_kb": 1282
+ },
+ "yokai/y_grade3_1.webp": {
+  "source": "yokai/y_grade3_1.png",
+  "sha256": "b0b386908462cfd8ae6ce639ba115047b85a84a122aff5d4c363e7adb04c0efb",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 1921,
+  "webp_kb": 1104
+ },
+ "yokai/y_grade3_2.webp": {
+  "source": "yokai/y_grade3_2.png",
+  "sha256": "0b0c0c653f8eb1bf132e0bee84859401f638e58cbe47435d4ab046b1e3554269",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2125,
+  "webp_kb": 1206
+ },
+ "yokai/y_grade4_1.webp": {
+  "source": "yokai/y_grade4_1.png",
+  "sha256": "c82e401f12c44b6574e566bdaec1346bc5a3c22f9ff1f4eb839bf02576331a77",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2173,
+  "webp_kb": 1253
+ },
+ "yokai/y_grade4_2.webp": {
+  "source": "yokai/y_grade4_2.png",
+  "sha256": "8dc02280847620ebda6370f77965c3bab4bfa3e5f1b23a91686eed1ed93ce060",
+  "w": 1024,
+  "h": 1024,
+  "png_kb": 1155,
+  "webp_kb": 592
+ },
+ "yokai/y_special_1.webp": {
+  "source": "yokai/y_special_1.png",
+  "sha256": "99b22c145f6eeb57d50c2761b2cb13f2c60c76445676d04f18d29cfc9d888eae",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2853,
+  "webp_kb": 1610
+ },
+ "yokai/y_special_2.webp": {
+  "source": "yokai/y_special_2.png",
+  "sha256": "03f254e8a51327422251d8146fa5e64b31a49b0bf72d35f54cab4a5b42a04013",
+  "w": 1024,
+  "h": 1360,
+  "png_kb": 2832,
+  "webp_kb": 1642
+ }
+}
