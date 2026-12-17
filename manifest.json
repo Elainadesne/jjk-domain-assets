@@ -1,8 +1,8 @@
 {
  "name": "jjk-domain-assets",
- "version": "0.2.0",
+ "version": "0.2.1",
  "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
- "count": 170,
+ "count": 173,
  "items": [
   {
    "id": "clans.gojo",
@@ -1684,6 +1684,33 @@
    "kb": 334,
    "use": "原创咒灵图鉴 3:4 白底灰阶：特级",
    "candidate": "y_special_2.png"
+  },
+  {
+   "id": "domains.dx_hakari",
+   "path": "domains/dx_hakari.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 407,
+   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
+  },
+  {
+   "id": "domains.dx_yorozu",
+   "path": "domains/dx_yorozu.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 318,
+   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
+  },
+  {
+   "id": "domains.dx_kenjaku",
+   "path": "domains/dx_kenjaku.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 270,
+   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
   }
  ]
 }
