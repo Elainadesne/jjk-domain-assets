@@ -39,6 +39,30 @@
   "png_kb": 1893,
   "webp_kb": 1056
  },
+ "domains/dx_hakari.webp": {
+  "source": "domains/dx_hakari.png",
+  "sha256": "6cf32eeddd8059f0f33d2fef4f7911765eb9088aadfb09ed0079fa8261ae4b25",
+  "w": 2048,
+  "h": 1152,
+  "png_kb": 4737,
+  "webp_kb": 3758
+ },
+ "domains/dx_kenjaku.webp": {
+  "source": "domains/dx_kenjaku.png",
+  "sha256": "e19e2755bb396297bedeaf533ea5f631a48a366dddd4825ecd0f19da02958386",
+  "w": 2048,
+  "h": 1152,
+  "png_kb": 3814,
+  "webp_kb": 2753
+ },
+ "domains/dx_yorozu.webp": {
+  "source": "domains/dx_yorozu.png",
+  "sha256": "9ace36c3357c09df869f178b8f06afbeb8c4cac55be0cf2470d60898e36b81b3",
+  "w": 2048,
+  "h": 1152,
+  "png_kb": 4123,
+  "webp_kb": 2952
+ },
  "fx/fx_barrier_shatter.webp": {
   "source": "fx/fx_barrier_shatter.png",
   "sha256": "1754409c240b3bab9f3b9300089d9e35a650e86993adcd82f9f8bb835c269692",
