@@ -1,8 +1,8 @@
 {
  "name": "jjk-domain-assets",
- "version": "0.4.0",
+ "version": "0.5.0",
  "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
- "count": 195,
+ "count": 216,
  "items": [
   {
    "id": "clans.gojo",
@@ -83,6 +83,393 @@
    "kb": 195,
    "use": "特殊体质 1:1 灰阶：完全零咒力",
    "candidate": "zero_ce.png"
+  },
+  {
+   "id": "dice.medal.blackflash",
+   "path": "dice/medal/blackflash.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 28,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：黑闪"
+  },
+  {
+   "id": "dice.medal.counter",
+   "path": "dice/medal/counter.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 30,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：反制"
+  },
+  {
+   "id": "dice.medal.env_fail",
+   "path": "dice/medal/env_fail.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 24,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：改造受阻"
+  },
+  {
+   "id": "dice.medal.env_great",
+   "path": "dice/medal/env_great.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 28,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：改造大成"
+  },
+  {
+   "id": "dice.medal.env_ok",
+   "path": "dice/medal/env_ok.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 25,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：改造成功"
+  },
+  {
+   "id": "dice.medal.fumble",
+   "path": "dice/medal/fumble.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 22,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：失误"
+  },
+  {
+   "id": "dice.medal.heavy",
+   "path": "dice/medal/heavy.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 27,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：重创"
+  },
+  {
+   "id": "dice.medal.parry",
+   "path": "dice/medal/parry.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 26,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：周旋"
+  },
+  {
+   "id": "dice.medal.pierce",
+   "path": "dice/medal/pierce.webp",
+   "kind": "dice-medal",
+   "w": 320,
+   "h": 320,
+   "kb": 29,
+   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：击穿"
+  },
+  {
+   "id": "dice.stage.blackflash",
+   "path": "dice/stage/blackflash.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 276,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：黑闪"
+  },
+  {
+   "id": "dice.stage.bolt_break",
+   "path": "dice/stage/bolt_break.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 97,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：破矢逼身（远程被破招）"
+  },
+  {
+   "id": "dice.stage.bolt_hit",
+   "path": "dice/stage/bolt_hit.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 85,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：穿浪朱矢（弹道命中）"
+  },
+  {
+   "id": "dice.stage.bolt_hold",
+   "path": "dice/stage/bolt_hold.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 106,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：隔浪相持（弹道打平）"
+  },
+  {
+   "id": "dice.stage.counter",
+   "path": "dice/stage/counter.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 223,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：反制"
+  },
+  {
+   "id": "dice.stage.env_fail",
+   "path": "dice/stage/env_fail.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 123,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：改造受阻"
+  },
+  {
+   "id": "dice.stage.env_great",
+   "path": "dice/stage/env_great.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 178,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：改造大成"
+  },
+  {
+   "id": "dice.stage.env_ok",
+   "path": "dice/stage/env_ok.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 161,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：改造成功"
+  },
+  {
+   "id": "dice.stage.escape",
+   "path": "dice/stage/escape.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 76,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：烟波脱身（逃跑成功）"
+  },
+  {
+   "id": "dice.stage.field_graze",
+   "path": "dice/stage/field_graze.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 139,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：巨涛擦岸（覆域打平）"
+  },
+  {
+   "id": "dice.stage.field_hit",
+   "path": "dice/stage/field_hit.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 173,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：覆域巨涛（覆域命中）"
+  },
+  {
+   "id": "dice.stage.fumble",
+   "path": "dice/stage/fumble.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 184,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：失误"
+  },
+  {
+   "id": "dice.stage.heavy",
+   "path": "dice/stage/heavy.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 286,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：重创"
+  },
+  {
+   "id": "dice.stage.parry",
+   "path": "dice/stage/parry.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 309,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：周旋"
+  },
+  {
+   "id": "dice.stage.pierce",
+   "path": "dice/stage/pierce.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 183,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：击穿"
+  },
+  {
+   "id": "dice.stage.zero_atk",
+   "path": "dice/stage/zero_atk.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 237,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：零咒力·攻"
+  },
+  {
+   "id": "dice.stage.zero_def",
+   "path": "dice/stage/zero_def.webp",
+   "kind": "dice-stage",
+   "w": 2048,
+   "h": 512,
+   "kb": 266,
+   "use": "战斗检定帖舞台画 4:1 桌面横幅：零咒力·守"
+  },
+  {
+   "id": "dice.stage_m.blackflash",
+   "path": "dice/stage_m/blackflash.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 148,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：黑闪"
+  },
+  {
+   "id": "dice.stage_m.bolt_break",
+   "path": "dice/stage_m/bolt_break.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 70,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：破矢逼身（远程被破招）"
+  },
+  {
+   "id": "dice.stage_m.bolt_hit",
+   "path": "dice/stage_m/bolt_hit.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 45,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：穿浪朱矢（弹道命中）"
+  },
+  {
+   "id": "dice.stage_m.bolt_hold",
+   "path": "dice/stage_m/bolt_hold.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 81,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：隔浪相持（弹道打平）"
+  },
+  {
+   "id": "dice.stage_m.counter",
+   "path": "dice/stage_m/counter.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 122,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：反制"
+  },
+  {
+   "id": "dice.stage_m.env_fail",
+   "path": "dice/stage_m/env_fail.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 84,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：改造受阻"
+  },
+  {
+   "id": "dice.stage_m.env_great",
+   "path": "dice/stage_m/env_great.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 148,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：改造大成"
+  },
+  {
+   "id": "dice.stage_m.env_ok",
+   "path": "dice/stage_m/env_ok.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 117,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：改造成功"
+  },
+  {
+   "id": "dice.stage_m.escape",
+   "path": "dice/stage_m/escape.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 57,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：烟波脱身（逃跑成功）"
+  },
+  {
+   "id": "dice.stage_m.field_graze",
+   "path": "dice/stage_m/field_graze.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 114,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：巨涛擦岸（覆域打平）"
+  },
+  {
+   "id": "dice.stage_m.field_hit",
+   "path": "dice/stage_m/field_hit.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 108,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：覆域巨涛（覆域命中）"
+  },
+  {
+   "id": "dice.stage_m.fumble",
+   "path": "dice/stage_m/fumble.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 90,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：失误"
+  },
+  {
+   "id": "dice.stage_m.heavy",
+   "path": "dice/stage_m/heavy.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 184,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：重创"
+  },
+  {
+   "id": "dice.stage_m.parry",
+   "path": "dice/stage_m/parry.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 146,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：周旋"
+  },
+  {
+   "id": "dice.stage_m.pierce",
+   "path": "dice/stage_m/pierce.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 131,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：击穿"
+  },
+  {
+   "id": "dice.stage_m.zero_atk",
+   "path": "dice/stage_m/zero_atk.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 155,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：零咒力·攻"
+  },
+  {
+   "id": "dice.stage_m.zero_def",
+   "path": "dice/stage_m/zero_def.webp",
+   "kind": "dice-stage-phone",
+   "w": 960,
+   "h": 640,
+   "kb": 174,
+   "use": "战斗检定帖舞台画 3:2 手机竖排构图：零咒力·守"
   },
   {
    "id": "domains.d01_shrine_blood",
@@ -203,6 +590,33 @@
    "kb": 334,
    "use": "领域原型 16:9，左侧三分之一为安静区",
    "candidate": "D12_a"
+  },
+  {
+   "id": "domains.dx_hakari",
+   "path": "domains/dx_hakari.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 407,
+   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
+  },
+  {
+   "id": "domains.dx_kenjaku",
+   "path": "domains/dx_kenjaku.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 270,
+   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
+  },
+  {
+   "id": "domains.dx_yorozu",
+   "path": "domains/dx_yorozu.webp",
+   "kind": "domain",
+   "w": 1820,
+   "h": 1024,
+   "kb": 318,
+   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
   },
   {
    "id": "domains.thumbs.d01_shrine_blood",
@@ -1684,231 +2098,6 @@
    "kb": 334,
    "use": "原创咒灵图鉴 3:4 白底灰阶：特级",
    "candidate": "y_special_2.png"
-  },
-  {
-   "id": "domains.dx_hakari",
-   "path": "domains/dx_hakari.webp",
-   "kind": "domain",
-   "w": 1820,
-   "h": 1024,
-   "kb": 407,
-   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
-  },
-  {
-   "id": "domains.dx_yorozu",
-   "path": "domains/dx_yorozu.webp",
-   "kind": "domain",
-   "w": 1820,
-   "h": 1024,
-   "kb": 318,
-   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
-  },
-  {
-   "id": "domains.dx_kenjaku",
-   "path": "domains/dx_kenjaku.webp",
-   "kind": "domain",
-   "w": 1820,
-   "h": 1024,
-   "kb": 270,
-   "use": "原作领域专属背景 16:9，左侧三分之一为安静区"
-  },
-  {
-   "id": "dice.stage.blackflash",
-   "path": "dice/stage/blackflash.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 276,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：黑闪"
-  },
-  {
-   "id": "dice.stage.counter",
-   "path": "dice/stage/counter.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 223,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：反制"
-  },
-  {
-   "id": "dice.stage.fumble",
-   "path": "dice/stage/fumble.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 184,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：失误"
-  },
-  {
-   "id": "dice.stage.heavy",
-   "path": "dice/stage/heavy.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 286,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：重创"
-  },
-  {
-   "id": "dice.stage.parry",
-   "path": "dice/stage/parry.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 309,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：周旋"
-  },
-  {
-   "id": "dice.stage.pierce",
-   "path": "dice/stage/pierce.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 183,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：击穿"
-  },
-  {
-   "id": "dice.stage.zero_atk",
-   "path": "dice/stage/zero_atk.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 237,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：零咒力·攻"
-  },
-  {
-   "id": "dice.stage.zero_def",
-   "path": "dice/stage/zero_def.webp",
-   "kind": "dice-stage",
-   "w": 2048,
-   "h": 512,
-   "kb": 266,
-   "use": "战斗检定帖舞台画 4:1 桌面横幅：零咒力·守"
-  },
-  {
-   "id": "dice.medal.blackflash",
-   "path": "dice/medal/blackflash.webp",
-   "kind": "dice-medal",
-   "w": 320,
-   "h": 320,
-   "kb": 28,
-   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：黑闪"
-  },
-  {
-   "id": "dice.medal.counter",
-   "path": "dice/medal/counter.webp",
-   "kind": "dice-medal",
-   "w": 320,
-   "h": 320,
-   "kb": 30,
-   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：反制"
-  },
-  {
-   "id": "dice.medal.fumble",
-   "path": "dice/medal/fumble.webp",
-   "kind": "dice-medal",
-   "w": 320,
-   "h": 320,
-   "kb": 22,
-   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：失误"
-  },
-  {
-   "id": "dice.medal.heavy",
-   "path": "dice/medal/heavy.webp",
-   "kind": "dice-medal",
-   "w": 320,
-   "h": 320,
-   "kb": 27,
-   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：重创"
-  },
-  {
-   "id": "dice.medal.parry",
-   "path": "dice/medal/parry.webp",
-   "kind": "dice-medal",
-   "w": 320,
-   "h": 320,
-   "kb": 26,
-   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：周旋"
-  },
-  {
-   "id": "dice.medal.pierce",
-   "path": "dice/medal/pierce.webp",
-   "kind": "dice-medal",
-   "w": 320,
-   "h": 320,
-   "kb": 29,
-   "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：击穿"
-  },
-  {
-   "id": "dice.stage_m.blackflash",
-   "path": "dice/stage_m/blackflash.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 148,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：黑闪"
-  },
-  {
-   "id": "dice.stage_m.counter",
-   "path": "dice/stage_m/counter.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 122,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：反制"
-  },
-  {
-   "id": "dice.stage_m.fumble",
-   "path": "dice/stage_m/fumble.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 90,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：失误"
-  },
-  {
-   "id": "dice.stage_m.heavy",
-   "path": "dice/stage_m/heavy.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 184,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：重创"
-  },
-  {
-   "id": "dice.stage_m.parry",
-   "path": "dice/stage_m/parry.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 146,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：周旋"
-  },
-  {
-   "id": "dice.stage_m.pierce",
-   "path": "dice/stage_m/pierce.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 131,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：击穿"
-  },
-  {
-   "id": "dice.stage_m.zero_atk",
-   "path": "dice/stage_m/zero_atk.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 155,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：零咒力·攻"
-  },
-  {
-   "id": "dice.stage_m.zero_def",
-   "path": "dice/stage_m/zero_def.webp",
-   "kind": "dice-stage-phone",
-   "w": 960,
-   "h": 640,
-   "kb": 174,
-   "use": "战斗检定帖舞台画 3:2 手机竖排构图：零咒力·守"
   }
  ]
 }
