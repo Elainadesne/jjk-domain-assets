@@ -1,0 +1,73 @@
+{
+  "tag": "v0.6.0",
+  "entry": "entry.js",
+  "css": "opening.css",
+  "files": {
+    "119.d559199f.js": {
+      "bytes": 10446,
+      "gzip": 2779,
+      "sha256": "0e23a071152fb451"
+    },
+    "201.706bc01b.js": {
+      "bytes": 14228,
+      "gzip": 5316,
+      "sha256": "2e508b6ff4547b64"
+    },
+    "745.ae9e5c01.js": {
+      "bytes": 2699,
+      "gzip": 1066,
+      "sha256": "1bc48cf4b796717d"
+    },
+    "canon-presets.2f8ecc93.js": {
+      "bytes": 83559,
+      "gzip": 28326,
+      "sha256": "7f7b3c26c4f894ab"
+    },
+    "entry.js": {
+      "bytes": 394604,
+      "gzip": 144050,
+      "sha256": "6a88992d02e32bd5"
+    },
+    "modal-presets.a0227a3a.js": {
+      "bytes": 5384,
+      "gzip": 2209,
+      "sha256": "443936dec1d37130"
+    },
+    "opening.css": {
+      "bytes": 177950,
+      "gzip": 34480,
+      "sha256": "81a425d6b883b3ea"
+    },
+    "step-build.4a1a0056.js": {
+      "bytes": 45701,
+      "gzip": 12021,
+      "sha256": "5e3798e8c4192fca"
+    },
+    "step-confirm.a3791581.js": {
+      "bytes": 24202,
+      "gzip": 6861,
+      "sha256": "88e8ad7cfc81dba2"
+    },
+    "step-loadout.9ffd77f4.js": {
+      "bytes": 69797,
+      "gzip": 15424,
+      "sha256": "a666861153434db7"
+    },
+    "step-profile.7948061b.js": {
+      "bytes": 28681,
+      "gzip": 7956,
+      "sha256": "948deb3ace61b2e2"
+    },
+    "step-relations.0fd76059.js": {
+      "bytes": 30788,
+      "gzip": 8875,
+      "sha256": "6a63bd95f4cdfd3d"
+    },
+    "step-scenario.e562da35.js": {
+      "bytes": 28044,
+      "gzip": 7830,
+      "sha256": "e867522f7ada20a1"
+    }
+  },
+  "version": "b846046cd190f8ef"
+}
