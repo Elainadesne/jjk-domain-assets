@@ -1,5 +1,5 @@
 {
-  "tag": "v0.6.0",
+  "tag": "v0.6.1",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -24,9 +24,9 @@
       "sha256": "7f7b3c26c4f894ab"
     },
     "entry.js": {
-      "bytes": 394604,
-      "gzip": 144050,
-      "sha256": "6a88992d02e32bd5"
+      "bytes": 395474,
+      "gzip": 144336,
+      "sha256": "860536f1cb5f1a8e"
     },
     "modal-presets.a0227a3a.js": {
       "bytes": 5384,
@@ -69,5 +69,5 @@
       "sha256": "e867522f7ada20a1"
     }
   },
-  "version": "b846046cd190f8ef"
+  "version": "169dfa942894ba48"
 }
