@@ -1,5 +1,5 @@
 {
-  "tag": "v0.6.1",
+  "tag": "v0.6.2",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -24,9 +24,9 @@
       "sha256": "7f7b3c26c4f894ab"
     },
     "entry.js": {
-      "bytes": 395474,
-      "gzip": 144336,
-      "sha256": "860536f1cb5f1a8e"
+      "bytes": 412051,
+      "gzip": 148364,
+      "sha256": "16918362a1100f0e"
     },
     "modal-presets.a0227a3a.js": {
       "bytes": 5384,
@@ -43,10 +43,10 @@
       "gzip": 12021,
       "sha256": "5e3798e8c4192fca"
     },
-    "step-confirm.a3791581.js": {
-      "bytes": 24202,
-      "gzip": 6861,
-      "sha256": "88e8ad7cfc81dba2"
+    "step-confirm.12847d0e.js": {
+      "bytes": 25037,
+      "gzip": 7083,
+      "sha256": "7001503da0caff3d"
     },
     "step-loadout.9ffd77f4.js": {
       "bytes": 69797,
@@ -69,5 +69,5 @@
       "sha256": "e867522f7ada20a1"
     }
   },
-  "version": "169dfa942894ba48"
+  "version": "06f874047b8b6053"
 }
