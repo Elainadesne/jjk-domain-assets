@@ -1,6 +1,6 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
   "count": 848,
   "items": [
@@ -2221,7 +2221,7 @@
       "id": "dice.px.fighters.mechamaru_atk",
       "path": "dice/px/fighters/mechamaru_atk.webp",
       "kind": "dice_px_fighter",
-      "w": 82,
+      "w": 95,
       "h": 85,
       "kb": 3,
       "use": "像素格斗角色：与幸吉（究极机械丸）（atk）"
@@ -2230,7 +2230,7 @@
       "id": "dice.px.fighters.mechamaru_atk_n",
       "path": "dice/px/fighters/mechamaru_atk_n.webp",
       "kind": "dice_px_fighter",
-      "w": 82,
+      "w": 95,
       "h": 85,
       "kb": 7,
       "use": "像素格斗角色：与幸吉（究极机械丸）（atk 法线）"
@@ -2239,7 +2239,7 @@
       "id": "dice.px.fighters.mechamaru_hurt",
       "path": "dice/px/fighters/mechamaru_hurt.webp",
       "kind": "dice_px_fighter",
-      "w": 52,
+      "w": 63,
       "h": 84,
       "kb": 2,
       "use": "像素格斗角色：与幸吉（究极机械丸）（hurt）"
@@ -2248,7 +2248,7 @@
       "id": "dice.px.fighters.mechamaru_hurt_n",
       "path": "dice/px/fighters/mechamaru_hurt_n.webp",
       "kind": "dice_px_fighter",
-      "w": 52,
+      "w": 63,
       "h": 84,
       "kb": 6,
       "use": "像素格斗角色：与幸吉（究极机械丸）（hurt 法线）"
@@ -2257,7 +2257,7 @@
       "id": "dice.px.fighters.mechamaru_sig",
       "path": "dice/px/fighters/mechamaru_sig.webp",
       "kind": "dice_px_fighter",
-      "w": 80,
+      "w": 71,
       "h": 85,
       "kb": 3,
       "use": "像素格斗角色：与幸吉（究极机械丸）（sig）"
@@ -2266,9 +2266,9 @@
       "id": "dice.px.fighters.mechamaru_sig_n",
       "path": "dice/px/fighters/mechamaru_sig_n.webp",
       "kind": "dice_px_fighter",
-      "w": 80,
+      "w": 71,
       "h": 85,
-      "kb": 7,
+      "kb": 6,
       "use": "像素格斗角色：与幸吉（究极机械丸）（sig 法线）"
     },
     {
