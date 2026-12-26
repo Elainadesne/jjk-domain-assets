@@ -1,8 +1,8 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
-  "count": 218,
+  "count": 705,
   "items": [
     {
       "id": "clans.gojo",
@@ -164,6 +164,4389 @@
       "h": 320,
       "kb": 29,
       "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：击穿"
+    },
+    {
+      "id": "dice.px.fighters.choso_atk",
+      "path": "dice/px/fighters/choso_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：胀相（atk）"
+    },
+    {
+      "id": "dice.px.fighters.choso_atk_n",
+      "path": "dice/px/fighters/choso_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 81,
+      "kb": 7,
+      "use": "像素格斗角色法线：胀相（atk）"
+    },
+    {
+      "id": "dice.px.fighters.choso_hurt",
+      "path": "dice/px/fighters/choso_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：胀相（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.choso_hurt_n",
+      "path": "dice/px/fighters/choso_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色法线：胀相（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.choso_sig",
+      "path": "dice/px/fighters/choso_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：胀相（sig）"
+    },
+    {
+      "id": "dice.px.fighters.choso_sig_n",
+      "path": "dice/px/fighters/choso_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 51,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：胀相（sig）"
+    },
+    {
+      "id": "dice.px.fighters.dagon_atk",
+      "path": "dice/px/fighters/dagon_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 98,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：陀艮（atk）"
+    },
+    {
+      "id": "dice.px.fighters.dagon_atk_n",
+      "path": "dice/px/fighters/dagon_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 98,
+      "h": 86,
+      "kb": 7,
+      "use": "像素格斗角色法线：陀艮（atk）"
+    },
+    {
+      "id": "dice.px.fighters.dagon_hurt",
+      "path": "dice/px/fighters/dagon_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：陀艮（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.dagon_hurt_n",
+      "path": "dice/px/fighters/dagon_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 84,
+      "kb": 7,
+      "use": "像素格斗角色法线：陀艮（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.dagon_sig",
+      "path": "dice/px/fighters/dagon_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：陀艮（sig）"
+    },
+    {
+      "id": "dice.px.fighters.dagon_sig_n",
+      "path": "dice/px/fighters/dagon_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 86,
+      "kb": 7,
+      "use": "像素格斗角色法线：陀艮（sig）"
+    },
+    {
+      "id": "dice.px.fighters.fushiguro_atk",
+      "path": "dice/px/fighters/fushiguro_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：伏黑惠（atk）"
+    },
+    {
+      "id": "dice.px.fighters.fushiguro_atk_n",
+      "path": "dice/px/fighters/fushiguro_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色法线：伏黑惠（atk）"
+    },
+    {
+      "id": "dice.px.fighters.fushiguro_hurt",
+      "path": "dice/px/fighters/fushiguro_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 79,
+      "kb": 1,
+      "use": "像素格斗角色：伏黑惠（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.fushiguro_hurt_n",
+      "path": "dice/px/fighters/fushiguro_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 57,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色法线：伏黑惠（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.fushiguro_sig",
+      "path": "dice/px/fighters/fushiguro_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：伏黑惠（sig）"
+    },
+    {
+      "id": "dice.px.fighters.fushiguro_sig_n",
+      "path": "dice/px/fighters/fushiguro_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：伏黑惠（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gakuganji_atk",
+      "path": "dice/px/fighters/gakuganji_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 71,
+      "h": 77,
+      "kb": 2,
+      "use": "像素格斗角色：乐岩寺嘉伸（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gakuganji_atk_n",
+      "path": "dice/px/fighters/gakuganji_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 71,
+      "h": 77,
+      "kb": 5,
+      "use": "像素格斗角色法线：乐岩寺嘉伸（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gakuganji_hurt",
+      "path": "dice/px/fighters/gakuganji_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 76,
+      "kb": 2,
+      "use": "像素格斗角色：乐岩寺嘉伸（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gakuganji_hurt_n",
+      "path": "dice/px/fighters/gakuganji_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 50,
+      "h": 76,
+      "kb": 5,
+      "use": "像素格斗角色法线：乐岩寺嘉伸（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gakuganji_sig",
+      "path": "dice/px/fighters/gakuganji_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 89,
+      "h": 78,
+      "kb": 2,
+      "use": "像素格斗角色：乐岩寺嘉伸（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gakuganji_sig_n",
+      "path": "dice/px/fighters/gakuganji_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 89,
+      "h": 78,
+      "kb": 7,
+      "use": "像素格斗角色法线：乐岩寺嘉伸（sig）"
+    },
+    {
+      "id": "dice.px.fighters.geto_atk",
+      "path": "dice/px/fighters/geto_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 72,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：夏油杰（atk）"
+    },
+    {
+      "id": "dice.px.fighters.geto_atk_n",
+      "path": "dice/px/fighters/geto_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 72,
+      "h": 85,
+      "kb": 7,
+      "use": "像素格斗角色法线：夏油杰（atk）"
+    },
+    {
+      "id": "dice.px.fighters.geto_hurt",
+      "path": "dice/px/fighters/geto_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：夏油杰（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.geto_hurt_n",
+      "path": "dice/px/fighters/geto_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 62,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：夏油杰（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.geto_sig",
+      "path": "dice/px/fighters/geto_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：夏油杰（sig）"
+    },
+    {
+      "id": "dice.px.fighters.geto_sig_n",
+      "path": "dice/px/fighters/geto_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 84,
+      "kb": 7,
+      "use": "像素格斗角色法线：夏油杰（sig）"
+    },
+    {
+      "id": "dice.px.fighters.geto_young_atk",
+      "path": "dice/px/fighters/geto_young_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 74,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：夏油杰·怀玉青年（atk）"
+    },
+    {
+      "id": "dice.px.fighters.geto_young_atk_n",
+      "path": "dice/px/fighters/geto_young_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 74,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：夏油杰·怀玉青年（atk）"
+    },
+    {
+      "id": "dice.px.fighters.geto_young_hurt",
+      "path": "dice/px/fighters/geto_young_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 61,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：夏油杰·怀玉青年（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.geto_young_hurt_n",
+      "path": "dice/px/fighters/geto_young_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 61,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：夏油杰·怀玉青年（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.geto_young_sig",
+      "path": "dice/px/fighters/geto_young_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 46,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：夏油杰·怀玉青年（sig）"
+    },
+    {
+      "id": "dice.px.fighters.geto_young_sig_n",
+      "path": "dice/px/fighters/geto_young_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 46,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：夏油杰·怀玉青年（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_atk",
+      "path": "dice/px/fighters/gojo_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 92,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：五条悟（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_atk_n",
+      "path": "dice/px/fighters/gojo_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 92,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：五条悟（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_atk",
+      "path": "dice/px/fighters/gojo_blindfold_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 83,
+      "kb": 1,
+      "use": "像素格斗角色：五条悟·眼罩导师（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_atk_n",
+      "path": "dice/px/fighters/gojo_blindfold_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 67,
+      "h": 83,
+      "kb": 4,
+      "use": "像素格斗角色法线：五条悟·眼罩导师（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_hurt",
+      "path": "dice/px/fighters/gojo_blindfold_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 49,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：五条悟·眼罩导师（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_hurt_n",
+      "path": "dice/px/fighters/gojo_blindfold_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 49,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：五条悟·眼罩导师（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_sig",
+      "path": "dice/px/fighters/gojo_blindfold_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 34,
+      "h": 83,
+      "kb": 1,
+      "use": "像素格斗角色：五条悟·眼罩导师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_sig_n",
+      "path": "dice/px/fighters/gojo_blindfold_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 34,
+      "h": 83,
+      "kb": 3,
+      "use": "像素格斗角色法线：五条悟·眼罩导师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_hurt",
+      "path": "dice/px/fighters/gojo_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：五条悟（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_hurt_n",
+      "path": "dice/px/fighters/gojo_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 64,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：五条悟（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_sig",
+      "path": "dice/px/fighters/gojo_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：五条悟（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_sig_n",
+      "path": "dice/px/fighters/gojo_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 79,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：五条悟（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_atk",
+      "path": "dice/px/fighters/gojo_young_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：五条悟·怀玉青年（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_atk_n",
+      "path": "dice/px/fighters/gojo_young_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：五条悟·怀玉青年（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_hurt",
+      "path": "dice/px/fighters/gojo_young_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 43,
+      "h": 81,
+      "kb": 1,
+      "use": "像素格斗角色：五条悟·怀玉青年（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_hurt_n",
+      "path": "dice/px/fighters/gojo_young_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 43,
+      "h": 81,
+      "kb": 4,
+      "use": "像素格斗角色法线：五条悟·怀玉青年（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_sig",
+      "path": "dice/px/fighters/gojo_young_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 83,
+      "kb": 1,
+      "use": "像素格斗角色：五条悟·怀玉青年（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_sig_n",
+      "path": "dice/px/fighters/gojo_young_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 58,
+      "h": 83,
+      "kb": 4,
+      "use": "像素格斗角色法线：五条悟·怀玉青年（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hakari_atk",
+      "path": "dice/px/fighters/hakari_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 87,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：秤金次（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hakari_atk_n",
+      "path": "dice/px/fighters/hakari_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 87,
+      "h": 83,
+      "kb": 7,
+      "use": "像素格斗角色法线：秤金次（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hakari_hurt",
+      "path": "dice/px/fighters/hakari_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 47,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：秤金次（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hakari_hurt_n",
+      "path": "dice/px/fighters/hakari_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 47,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：秤金次（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hakari_sig",
+      "path": "dice/px/fighters/hakari_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 45,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：秤金次（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hakari_sig_n",
+      "path": "dice/px/fighters/hakari_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 45,
+      "h": 84,
+      "kb": 5,
+      "use": "像素格斗角色法线：秤金次（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hana_atk",
+      "path": "dice/px/fighters/hana_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：来栖华（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hana_atk_n",
+      "path": "dice/px/fighters/hana_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 52,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：来栖华（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hana_hurt",
+      "path": "dice/px/fighters/hana_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 53,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：来栖华（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hana_hurt_n",
+      "path": "dice/px/fighters/hana_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 53,
+      "h": 81,
+      "kb": 4,
+      "use": "像素格斗角色法线：来栖华（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hana_sig",
+      "path": "dice/px/fighters/hana_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：来栖华（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hana_sig_n",
+      "path": "dice/px/fighters/hana_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 79,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：来栖华（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hanami_atk",
+      "path": "dice/px/fighters/hanami_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 88,
+      "kb": 2,
+      "use": "像素格斗角色：花御（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hanami_atk_n",
+      "path": "dice/px/fighters/hanami_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 84,
+      "h": 88,
+      "kb": 7,
+      "use": "像素格斗角色法线：花御（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hanami_hurt",
+      "path": "dice/px/fighters/hanami_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 73,
+      "h": 88,
+      "kb": 2,
+      "use": "像素格斗角色：花御（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hanami_hurt_n",
+      "path": "dice/px/fighters/hanami_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 73,
+      "h": 88,
+      "kb": 7,
+      "use": "像素格斗角色法线：花御（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hanami_sig",
+      "path": "dice/px/fighters/hanami_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 95,
+      "kb": 3,
+      "use": "像素格斗角色：花御（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hanami_sig_n",
+      "path": "dice/px/fighters/hanami_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 79,
+      "h": 95,
+      "kb": 7,
+      "use": "像素格斗角色法线：花御（sig）"
+    },
+    {
+      "id": "dice.px.fighters.higuruma_atk",
+      "path": "dice/px/fighters/higuruma_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 80,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：日车宽见（atk）"
+    },
+    {
+      "id": "dice.px.fighters.higuruma_atk_n",
+      "path": "dice/px/fighters/higuruma_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 80,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：日车宽见（atk）"
+    },
+    {
+      "id": "dice.px.fighters.higuruma_hurt",
+      "path": "dice/px/fighters/higuruma_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：日车宽见（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.higuruma_hurt_n",
+      "path": "dice/px/fighters/higuruma_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：日车宽见（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.higuruma_sig",
+      "path": "dice/px/fighters/higuruma_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 85,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：日车宽见（sig）"
+    },
+    {
+      "id": "dice.px.fighters.higuruma_sig_n",
+      "path": "dice/px/fighters/higuruma_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 85,
+      "h": 84,
+      "kb": 5,
+      "use": "像素格斗角色法线：日车宽见（sig）"
+    },
+    {
+      "id": "dice.px.fighters.inumaki_atk",
+      "path": "dice/px/fighters/inumaki_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 79,
+      "kb": 1,
+      "use": "像素格斗角色：狗卷棘（atk）"
+    },
+    {
+      "id": "dice.px.fighters.inumaki_atk_n",
+      "path": "dice/px/fighters/inumaki_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 50,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：狗卷棘（atk）"
+    },
+    {
+      "id": "dice.px.fighters.inumaki_hurt",
+      "path": "dice/px/fighters/inumaki_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 78,
+      "kb": 1,
+      "use": "像素格斗角色：狗卷棘（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.inumaki_hurt_n",
+      "path": "dice/px/fighters/inumaki_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 57,
+      "h": 78,
+      "kb": 4,
+      "use": "像素格斗角色法线：狗卷棘（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.inumaki_sig",
+      "path": "dice/px/fighters/inumaki_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 66,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：狗卷棘（sig）"
+    },
+    {
+      "id": "dice.px.fighters.inumaki_sig_n",
+      "path": "dice/px/fighters/inumaki_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 66,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色法线：狗卷棘（sig）"
+    },
+    {
+      "id": "dice.px.fighters.itadori_atk",
+      "path": "dice/px/fighters/itadori_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：虎杖悠仁（atk）"
+    },
+    {
+      "id": "dice.px.fighters.itadori_atk_n",
+      "path": "dice/px/fighters/itadori_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 82,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色法线：虎杖悠仁（atk）"
+    },
+    {
+      "id": "dice.px.fighters.itadori_hurt",
+      "path": "dice/px/fighters/itadori_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 41,
+      "h": 79,
+      "kb": 1,
+      "use": "像素格斗角色：虎杖悠仁（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.itadori_hurt_n",
+      "path": "dice/px/fighters/itadori_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 41,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：虎杖悠仁（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.itadori_sig",
+      "path": "dice/px/fighters/itadori_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：虎杖悠仁（sig）"
+    },
+    {
+      "id": "dice.px.fighters.itadori_sig_n",
+      "path": "dice/px/fighters/itadori_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 64,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：虎杖悠仁（sig）"
+    },
+    {
+      "id": "dice.px.fighters.jogo_atk",
+      "path": "dice/px/fighters/jogo_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 76,
+      "kb": 2,
+      "use": "像素格斗角色：漏瑚（atk）"
+    },
+    {
+      "id": "dice.px.fighters.jogo_atk_n",
+      "path": "dice/px/fighters/jogo_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 84,
+      "h": 76,
+      "kb": 6,
+      "use": "像素格斗角色法线：漏瑚（atk）"
+    },
+    {
+      "id": "dice.px.fighters.jogo_hurt",
+      "path": "dice/px/fighters/jogo_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 54,
+      "h": 75,
+      "kb": 2,
+      "use": "像素格斗角色：漏瑚（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.jogo_hurt_n",
+      "path": "dice/px/fighters/jogo_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 54,
+      "h": 75,
+      "kb": 5,
+      "use": "像素格斗角色法线：漏瑚（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.jogo_sig",
+      "path": "dice/px/fighters/jogo_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 77,
+      "kb": 2,
+      "use": "像素格斗角色：漏瑚（sig）"
+    },
+    {
+      "id": "dice.px.fighters.jogo_sig_n",
+      "path": "dice/px/fighters/jogo_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 59,
+      "h": 77,
+      "kb": 6,
+      "use": "像素格斗角色法线：漏瑚（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kashimo_atk",
+      "path": "dice/px/fighters/kashimo_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 89,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：鹿紫云一（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kashimo_atk_n",
+      "path": "dice/px/fighters/kashimo_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 89,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：鹿紫云一（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kashimo_hurt",
+      "path": "dice/px/fighters/kashimo_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：鹿紫云一（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kashimo_hurt_n",
+      "path": "dice/px/fighters/kashimo_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 62,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：鹿紫云一（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kashimo_sig",
+      "path": "dice/px/fighters/kashimo_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：鹿紫云一（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kashimo_sig_n",
+      "path": "dice/px/fighters/kashimo_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 82,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：鹿紫云一（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kenjaku_atk",
+      "path": "dice/px/fighters/kenjaku_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 69,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：羂索（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kenjaku_atk_n",
+      "path": "dice/px/fighters/kenjaku_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 69,
+      "h": 83,
+      "kb": 7,
+      "use": "像素格斗角色法线：羂索（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kenjaku_hurt",
+      "path": "dice/px/fighters/kenjaku_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 54,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：羂索（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kenjaku_hurt_n",
+      "path": "dice/px/fighters/kenjaku_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 54,
+      "h": 81,
+      "kb": 6,
+      "use": "像素格斗角色法线：羂索（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kenjaku_sig",
+      "path": "dice/px/fighters/kenjaku_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：羂索（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kenjaku_sig_n",
+      "path": "dice/px/fighters/kenjaku_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 52,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：羂索（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kugisaki_atk",
+      "path": "dice/px/fighters/kugisaki_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：钉崎野蔷薇（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kugisaki_atk_n",
+      "path": "dice/px/fighters/kugisaki_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 63,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色法线：钉崎野蔷薇（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kugisaki_hurt",
+      "path": "dice/px/fighters/kugisaki_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 78,
+      "kb": 1,
+      "use": "像素格斗角色：钉崎野蔷薇（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kugisaki_hurt_n",
+      "path": "dice/px/fighters/kugisaki_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 51,
+      "h": 78,
+      "kb": 4,
+      "use": "像素格斗角色法线：钉崎野蔷薇（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kugisaki_sig",
+      "path": "dice/px/fighters/kugisaki_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 61,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：钉崎野蔷薇（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kugisaki_sig_n",
+      "path": "dice/px/fighters/kugisaki_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 61,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：钉崎野蔷薇（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kusakabe_atk",
+      "path": "dice/px/fighters/kusakabe_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 93,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：日下部笃也（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kusakabe_atk_n",
+      "path": "dice/px/fighters/kusakabe_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 93,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：日下部笃也（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kusakabe_hurt",
+      "path": "dice/px/fighters/kusakabe_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：日下部笃也（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kusakabe_hurt_n",
+      "path": "dice/px/fighters/kusakabe_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 79,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色法线：日下部笃也（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kusakabe_sig",
+      "path": "dice/px/fighters/kusakabe_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 74,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：日下部笃也（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kusakabe_sig_n",
+      "path": "dice/px/fighters/kusakabe_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 74,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：日下部笃也（sig）"
+    },
+    {
+      "id": "dice.px.fighters.larue_atk",
+      "path": "dice/px/fighters/larue_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：拉鲁（atk）"
+    },
+    {
+      "id": "dice.px.fighters.larue_atk_n",
+      "path": "dice/px/fighters/larue_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 79,
+      "h": 85,
+      "kb": 6,
+      "use": "像素格斗角色法线：拉鲁（atk）"
+    },
+    {
+      "id": "dice.px.fighters.larue_hurt",
+      "path": "dice/px/fighters/larue_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：拉鲁（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.larue_hurt_n",
+      "path": "dice/px/fighters/larue_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 51,
+      "h": 84,
+      "kb": 5,
+      "use": "像素格斗角色法线：拉鲁（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.larue_sig",
+      "path": "dice/px/fighters/larue_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 73,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：拉鲁（sig）"
+    },
+    {
+      "id": "dice.px.fighters.larue_sig_n",
+      "path": "dice/px/fighters/larue_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 73,
+      "h": 85,
+      "kb": 5,
+      "use": "像素格斗角色法线：拉鲁（sig）"
+    },
+    {
+      "id": "dice.px.fighters.mahito_atk",
+      "path": "dice/px/fighters/mahito_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 89,
+      "kb": 2,
+      "use": "像素格斗角色：真人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.mahito_atk_n",
+      "path": "dice/px/fighters/mahito_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 89,
+      "kb": 7,
+      "use": "像素格斗角色法线：真人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.mahito_hurt",
+      "path": "dice/px/fighters/mahito_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：真人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.mahito_hurt_n",
+      "path": "dice/px/fighters/mahito_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：真人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.mahito_sig",
+      "path": "dice/px/fighters/mahito_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：真人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.mahito_sig_n",
+      "path": "dice/px/fighters/mahito_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色法线：真人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.mai_atk",
+      "path": "dice/px/fighters/mai_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 79,
+      "kb": 1,
+      "use": "像素格斗角色：禅院真依（atk）"
+    },
+    {
+      "id": "dice.px.fighters.mai_atk_n",
+      "path": "dice/px/fighters/mai_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 51,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：禅院真依（atk）"
+    },
+    {
+      "id": "dice.px.fighters.mai_hurt",
+      "path": "dice/px/fighters/mai_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 78,
+      "kb": 1,
+      "use": "像素格斗角色：禅院真依（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.mai_hurt_n",
+      "path": "dice/px/fighters/mai_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 57,
+      "h": 78,
+      "kb": 4,
+      "use": "像素格斗角色法线：禅院真依（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.mai_sig",
+      "path": "dice/px/fighters/mai_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真依（sig）"
+    },
+    {
+      "id": "dice.px.fighters.mai_sig_n",
+      "path": "dice/px/fighters/mai_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 64,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：禅院真依（sig）"
+    },
+    {
+      "id": "dice.px.fighters.maki_atk",
+      "path": "dice/px/fighters/maki_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 97,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真希（atk）"
+    },
+    {
+      "id": "dice.px.fighters.maki_atk_n",
+      "path": "dice/px/fighters/maki_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 97,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：禅院真希（atk）"
+    },
+    {
+      "id": "dice.px.fighters.maki_awakened_atk",
+      "path": "dice/px/fighters/maki_awakened_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 133,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真希·完全觉醒（atk）"
+    },
+    {
+      "id": "dice.px.fighters.maki_awakened_atk_n",
+      "path": "dice/px/fighters/maki_awakened_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 133,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：禅院真希·完全觉醒（atk）"
+    },
+    {
+      "id": "dice.px.fighters.maki_awakened_hurt",
+      "path": "dice/px/fighters/maki_awakened_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 78,
+      "h": 89,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真希·完全觉醒（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.maki_awakened_hurt_n",
+      "path": "dice/px/fighters/maki_awakened_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 78,
+      "h": 89,
+      "kb": 6,
+      "use": "像素格斗角色法线：禅院真希·完全觉醒（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.maki_awakened_sig",
+      "path": "dice/px/fighters/maki_awakened_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真希·完全觉醒（sig）"
+    },
+    {
+      "id": "dice.px.fighters.maki_awakened_sig_n",
+      "path": "dice/px/fighters/maki_awakened_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：禅院真希·完全觉醒（sig）"
+    },
+    {
+      "id": "dice.px.fighters.maki_hurt",
+      "path": "dice/px/fighters/maki_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 91,
+      "h": 92,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真希（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.maki_hurt_n",
+      "path": "dice/px/fighters/maki_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 91,
+      "h": 92,
+      "kb": 5,
+      "use": "像素格斗角色法线：禅院真希（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.maki_sig",
+      "path": "dice/px/fighters/maki_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 95,
+      "kb": 2,
+      "use": "像素格斗角色：禅院真希（sig）"
+    },
+    {
+      "id": "dice.px.fighters.maki_sig_n",
+      "path": "dice/px/fighters/maki_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 95,
+      "kb": 5,
+      "use": "像素格斗角色法线：禅院真希（sig）"
+    },
+    {
+      "id": "dice.px.fighters.meimei_atk",
+      "path": "dice/px/fighters/meimei_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 118,
+      "h": 86,
+      "kb": 3,
+      "use": "像素格斗角色：冥冥（atk）"
+    },
+    {
+      "id": "dice.px.fighters.meimei_atk_n",
+      "path": "dice/px/fighters/meimei_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 118,
+      "h": 86,
+      "kb": 8,
+      "use": "像素格斗角色法线：冥冥（atk）"
+    },
+    {
+      "id": "dice.px.fighters.meimei_hurt",
+      "path": "dice/px/fighters/meimei_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 61,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：冥冥（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.meimei_hurt_n",
+      "path": "dice/px/fighters/meimei_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 61,
+      "h": 86,
+      "kb": 5,
+      "use": "像素格斗角色法线：冥冥（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.meimei_sig",
+      "path": "dice/px/fighters/meimei_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 101,
+      "h": 93,
+      "kb": 2,
+      "use": "像素格斗角色：冥冥（sig）"
+    },
+    {
+      "id": "dice.px.fighters.meimei_sig_n",
+      "path": "dice/px/fighters/meimei_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 101,
+      "h": 93,
+      "kb": 7,
+      "use": "像素格斗角色法线：冥冥（sig）"
+    },
+    {
+      "id": "dice.px.fighters.miguel_atk",
+      "path": "dice/px/fighters/miguel_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：米格尔（atk）"
+    },
+    {
+      "id": "dice.px.fighters.miguel_atk_n",
+      "path": "dice/px/fighters/miguel_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 84,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：米格尔（atk）"
+    },
+    {
+      "id": "dice.px.fighters.miguel_hurt",
+      "path": "dice/px/fighters/miguel_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：米格尔（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.miguel_hurt_n",
+      "path": "dice/px/fighters/miguel_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 57,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：米格尔（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.miguel_sig",
+      "path": "dice/px/fighters/miguel_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 66,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：米格尔（sig）"
+    },
+    {
+      "id": "dice.px.fighters.miguel_sig_n",
+      "path": "dice/px/fighters/miguel_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 66,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：米格尔（sig）"
+    },
+    {
+      "id": "dice.px.fighters.miwa_atk",
+      "path": "dice/px/fighters/miwa_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 94,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：三轮霞（atk）"
+    },
+    {
+      "id": "dice.px.fighters.miwa_atk_n",
+      "path": "dice/px/fighters/miwa_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 94,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：三轮霞（atk）"
+    },
+    {
+      "id": "dice.px.fighters.miwa_hurt",
+      "path": "dice/px/fighters/miwa_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：三轮霞（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.miwa_hurt_n",
+      "path": "dice/px/fighters/miwa_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：三轮霞（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.miwa_sig",
+      "path": "dice/px/fighters/miwa_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 74,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：三轮霞（sig）"
+    },
+    {
+      "id": "dice.px.fighters.miwa_sig_n",
+      "path": "dice/px/fighters/miwa_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 74,
+      "h": 79,
+      "kb": 6,
+      "use": "像素格斗角色法线：三轮霞（sig）"
+    },
+    {
+      "id": "dice.px.fighters.nanami_atk",
+      "path": "dice/px/fighters/nanami_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 89,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：七海建人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.nanami_atk_n",
+      "path": "dice/px/fighters/nanami_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 89,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色法线：七海建人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.nanami_hurt",
+      "path": "dice/px/fighters/nanami_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：七海建人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.nanami_hurt_n",
+      "path": "dice/px/fighters/nanami_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 52,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：七海建人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.nanami_sig",
+      "path": "dice/px/fighters/nanami_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 66,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：七海建人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.nanami_sig_n",
+      "path": "dice/px/fighters/nanami_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 66,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：七海建人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_atk",
+      "path": "dice/px/fighters/naoya_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 91,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：禅院直哉（atk）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_atk_n",
+      "path": "dice/px/fighters/naoya_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 91,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：禅院直哉（atk）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_hurt",
+      "path": "dice/px/fighters/naoya_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：禅院直哉（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_hurt_n",
+      "path": "dice/px/fighters/naoya_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 81,
+      "kb": 6,
+      "use": "像素格斗角色法线：禅院直哉（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_sig",
+      "path": "dice/px/fighters/naoya_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 74,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：禅院直哉（sig）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_sig_n",
+      "path": "dice/px/fighters/naoya_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 74,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色法线：禅院直哉（sig）"
+    },
+    {
+      "id": "dice.px.fighters.noritoshi_atk",
+      "path": "dice/px/fighters/noritoshi_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 70,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：加茂宪纪（atk）"
+    },
+    {
+      "id": "dice.px.fighters.noritoshi_atk_n",
+      "path": "dice/px/fighters/noritoshi_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 70,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：加茂宪纪（atk）"
+    },
+    {
+      "id": "dice.px.fighters.noritoshi_hurt",
+      "path": "dice/px/fighters/noritoshi_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：加茂宪纪（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.noritoshi_hurt_n",
+      "path": "dice/px/fighters/noritoshi_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 50,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：加茂宪纪（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.noritoshi_sig",
+      "path": "dice/px/fighters/noritoshi_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 47,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：加茂宪纪（sig）"
+    },
+    {
+      "id": "dice.px.fighters.noritoshi_sig_n",
+      "path": "dice/px/fighters/noritoshi_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 47,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：加茂宪纪（sig）"
+    },
+    {
+      "id": "dice.px.fighters.okkotsu_atk",
+      "path": "dice/px/fighters/okkotsu_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 92,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：乙骨忧太（atk）"
+    },
+    {
+      "id": "dice.px.fighters.okkotsu_atk_n",
+      "path": "dice/px/fighters/okkotsu_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 92,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：乙骨忧太（atk）"
+    },
+    {
+      "id": "dice.px.fighters.okkotsu_hurt",
+      "path": "dice/px/fighters/okkotsu_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 40,
+      "h": 94,
+      "kb": 1,
+      "use": "像素格斗角色：乙骨忧太（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.okkotsu_hurt_n",
+      "path": "dice/px/fighters/okkotsu_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 40,
+      "h": 94,
+      "kb": 4,
+      "use": "像素格斗角色法线：乙骨忧太（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.okkotsu_sig",
+      "path": "dice/px/fighters/okkotsu_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 46,
+      "h": 96,
+      "kb": 2,
+      "use": "像素格斗角色：乙骨忧太（sig）"
+    },
+    {
+      "id": "dice.px.fighters.okkotsu_sig_n",
+      "path": "dice/px/fighters/okkotsu_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 46,
+      "h": 96,
+      "kb": 4,
+      "use": "像素格斗角色法线：乙骨忧太（sig）"
+    },
+    {
+      "id": "dice.px.fighters.panda_atk",
+      "path": "dice/px/fighters/panda_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：熊猫（atk）"
+    },
+    {
+      "id": "dice.px.fighters.panda_atk_n",
+      "path": "dice/px/fighters/panda_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 86,
+      "kb": 7,
+      "use": "像素格斗角色法线：熊猫（atk）"
+    },
+    {
+      "id": "dice.px.fighters.panda_hurt",
+      "path": "dice/px/fighters/panda_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 69,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：熊猫（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.panda_hurt_n",
+      "path": "dice/px/fighters/panda_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 69,
+      "h": 85,
+      "kb": 6,
+      "use": "像素格斗角色法线：熊猫（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.panda_sig",
+      "path": "dice/px/fighters/panda_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 88,
+      "kb": 2,
+      "use": "像素格斗角色：熊猫（sig）"
+    },
+    {
+      "id": "dice.px.fighters.panda_sig_n",
+      "path": "dice/px/fighters/panda_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 84,
+      "h": 88,
+      "kb": 7,
+      "use": "像素格斗角色法线：熊猫（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ryu_atk",
+      "path": "dice/px/fighters/ryu_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 90,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：石流龙（atk）"
+    },
+    {
+      "id": "dice.px.fighters.ryu_atk_n",
+      "path": "dice/px/fighters/ryu_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 90,
+      "h": 85,
+      "kb": 7,
+      "use": "像素格斗角色法线：石流龙（atk）"
+    },
+    {
+      "id": "dice.px.fighters.ryu_hurt",
+      "path": "dice/px/fighters/ryu_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：石流龙（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.ryu_hurt_n",
+      "path": "dice/px/fighters/ryu_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 62,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：石流龙（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.ryu_sig",
+      "path": "dice/px/fighters/ryu_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 91,
+      "kb": 2,
+      "use": "像素格斗角色：石流龙（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ryu_sig_n",
+      "path": "dice/px/fighters/ryu_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 62,
+      "h": 91,
+      "kb": 6,
+      "use": "像素格斗角色法线：石流龙（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_clan_atk",
+      "path": "dice/px/fighters/sil_clan_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 81,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·御三家（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_clan_atk_n",
+      "path": "dice/px/fighters/sil_clan_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 81,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：玩家主角·御三家（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_clan_hurt",
+      "path": "dice/px/fighters/sil_clan_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·御三家（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_clan_hurt_n",
+      "path": "dice/px/fighters/sil_clan_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 58,
+      "h": 81,
+      "kb": 6,
+      "use": "像素格斗角色法线：玩家主角·御三家（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_clan_sig",
+      "path": "dice/px/fighters/sil_clan_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·御三家（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_clan_sig_n",
+      "path": "dice/px/fighters/sil_clan_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·御三家（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_curser_atk",
+      "path": "dice/px/fighters/sil_curser_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·诅咒师（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_curser_atk_n",
+      "path": "dice/px/fighters/sil_curser_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 84,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：玩家主角·诅咒师（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_curser_hurt",
+      "path": "dice/px/fighters/sil_curser_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·诅咒师（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_curser_hurt_n",
+      "path": "dice/px/fighters/sil_curser_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 59,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·诅咒师（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_curser_sig",
+      "path": "dice/px/fighters/sil_curser_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 48,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·诅咒师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_curser_sig_n",
+      "path": "dice/px/fighters/sil_curser_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 48,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·诅咒师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_edo_atk",
+      "path": "dice/px/fighters/sil_edo_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 95,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·江户浪人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_edo_atk_n",
+      "path": "dice/px/fighters/sil_edo_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 95,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色法线：玩家主角·江户浪人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_edo_hurt",
+      "path": "dice/px/fighters/sil_edo_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·江户浪人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_edo_hurt_n",
+      "path": "dice/px/fighters/sil_edo_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·江户浪人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_edo_sig",
+      "path": "dice/px/fighters/sil_edo_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·江户浪人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_edo_sig_n",
+      "path": "dice/px/fighters/sil_edo_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 52,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·江户浪人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_free_atk",
+      "path": "dice/px/fighters/sil_free_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 68,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·现代散修（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_free_atk_n",
+      "path": "dice/px/fighters/sil_free_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 68,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·现代散修（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_free_hurt",
+      "path": "dice/px/fighters/sil_free_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 53,
+      "h": 81,
+      "kb": 1,
+      "use": "像素格斗角色：玩家主角·现代散修（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_free_hurt_n",
+      "path": "dice/px/fighters/sil_free_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 53,
+      "h": 81,
+      "kb": 4,
+      "use": "像素格斗角色法线：玩家主角·现代散修（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_free_sig",
+      "path": "dice/px/fighters/sil_free_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 30,
+      "h": 82,
+      "kb": 1,
+      "use": "像素格斗角色：玩家主角·现代散修（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_free_sig_n",
+      "path": "dice/px/fighters/sil_free_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 30,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：玩家主角·现代散修（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_heian_atk",
+      "path": "dice/px/fighters/sil_heian_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·平安古术师（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_heian_atk_n",
+      "path": "dice/px/fighters/sil_heian_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 86,
+      "kb": 7,
+      "use": "像素格斗角色法线：玩家主角·平安古术师（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_heian_hurt",
+      "path": "dice/px/fighters/sil_heian_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·平安古术师（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_heian_hurt_n",
+      "path": "dice/px/fighters/sil_heian_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 64,
+      "h": 85,
+      "kb": 6,
+      "use": "像素格斗角色法线：玩家主角·平安古术师（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_heian_sig",
+      "path": "dice/px/fighters/sil_heian_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·平安古术师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_heian_sig_n",
+      "path": "dice/px/fighters/sil_heian_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 52,
+      "h": 86,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·平安古术师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_f_atk",
+      "path": "dice/px/fighters/sil_koshen_f_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 93,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·高专女（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_f_atk_n",
+      "path": "dice/px/fighters/sil_koshen_f_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 93,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·高专女（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_f_hurt",
+      "path": "dice/px/fighters/sil_koshen_f_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·高专女（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_f_hurt_n",
+      "path": "dice/px/fighters/sil_koshen_f_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 56,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色法线：玩家主角·高专女（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_f_sig",
+      "path": "dice/px/fighters/sil_koshen_f_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 43,
+      "h": 80,
+      "kb": 1,
+      "use": "像素格斗角色：玩家主角·高专女（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_f_sig_n",
+      "path": "dice/px/fighters/sil_koshen_f_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 43,
+      "h": 80,
+      "kb": 4,
+      "use": "像素格斗角色法线：玩家主角·高专女（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_m_atk",
+      "path": "dice/px/fighters/sil_koshen_m_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 70,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·高专男（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_m_atk_n",
+      "path": "dice/px/fighters/sil_koshen_m_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 70,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·高专男（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_m_hurt",
+      "path": "dice/px/fighters/sil_koshen_m_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 35,
+      "h": 80,
+      "kb": 1,
+      "use": "像素格斗角色：玩家主角·高专男（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_m_hurt_n",
+      "path": "dice/px/fighters/sil_koshen_m_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 35,
+      "h": 80,
+      "kb": 3,
+      "use": "像素格斗角色法线：玩家主角·高专男（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_m_sig",
+      "path": "dice/px/fighters/sil_koshen_m_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·高专男（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_koshen_m_sig_n",
+      "path": "dice/px/fighters/sil_koshen_m_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 50,
+      "h": 81,
+      "kb": 4,
+      "use": "像素格斗角色法线：玩家主角·高专男（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_swimmer_atk",
+      "path": "dice/px/fighters/sil_swimmer_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·死灭泳者（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_swimmer_atk_n",
+      "path": "dice/px/fighters/sil_swimmer_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·死灭泳者（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sil_swimmer_hurt",
+      "path": "dice/px/fighters/sil_swimmer_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 48,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：玩家主角·死灭泳者（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_swimmer_hurt_n",
+      "path": "dice/px/fighters/sil_swimmer_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 48,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：玩家主角·死灭泳者（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sil_swimmer_sig",
+      "path": "dice/px/fighters/sil_swimmer_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 41,
+      "h": 82,
+      "kb": 1,
+      "use": "像素格斗角色：玩家主角·死灭泳者（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sil_swimmer_sig_n",
+      "path": "dice/px/fighters/sil_swimmer_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 41,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：玩家主角·死灭泳者（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_atk",
+      "path": "dice/px/fighters/sukuna_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 73,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：两面宿傩（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_atk_n",
+      "path": "dice/px/fighters/sukuna_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 73,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：两面宿傩（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_heian_atk",
+      "path": "dice/px/fighters/sukuna_heian_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 90,
+      "kb": 3,
+      "use": "像素格斗角色：宿傩·平安四臂真身（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_heian_atk_n",
+      "path": "dice/px/fighters/sukuna_heian_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 90,
+      "kb": 8,
+      "use": "像素格斗角色法线：宿傩·平安四臂真身（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_heian_hurt",
+      "path": "dice/px/fighters/sukuna_heian_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 68,
+      "h": 88,
+      "kb": 2,
+      "use": "像素格斗角色：宿傩·平安四臂真身（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_heian_hurt_n",
+      "path": "dice/px/fighters/sukuna_heian_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 68,
+      "h": 88,
+      "kb": 7,
+      "use": "像素格斗角色法线：宿傩·平安四臂真身（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_heian_sig",
+      "path": "dice/px/fighters/sukuna_heian_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 90,
+      "kb": 2,
+      "use": "像素格斗角色：宿傩·平安四臂真身（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_heian_sig_n",
+      "path": "dice/px/fighters/sukuna_heian_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 57,
+      "h": 90,
+      "kb": 6,
+      "use": "像素格斗角色法线：宿傩·平安四臂真身（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_hurt",
+      "path": "dice/px/fighters/sukuna_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：两面宿傩（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_hurt_n",
+      "path": "dice/px/fighters/sukuna_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 67,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：两面宿傩（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_sig",
+      "path": "dice/px/fighters/sukuna_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 69,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：两面宿傩（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_sig_n",
+      "path": "dice/px/fighters/sukuna_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 69,
+      "h": 82,
+      "kb": 8,
+      "use": "像素格斗角色法线：两面宿傩（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_yuji_atk",
+      "path": "dice/px/fighters/sukuna_yuji_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 92,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：宿傩·涉谷受肉（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_yuji_atk_n",
+      "path": "dice/px/fighters/sukuna_yuji_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 92,
+      "h": 81,
+      "kb": 7,
+      "use": "像素格斗角色法线：宿傩·涉谷受肉（atk）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_yuji_hurt",
+      "path": "dice/px/fighters/sukuna_yuji_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 55,
+      "h": 80,
+      "kb": 1,
+      "use": "像素格斗角色：宿傩·涉谷受肉（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_yuji_hurt_n",
+      "path": "dice/px/fighters/sukuna_yuji_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 55,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：宿傩·涉谷受肉（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_yuji_sig",
+      "path": "dice/px/fighters/sukuna_yuji_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 66,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：宿傩·涉谷受肉（sig）"
+    },
+    {
+      "id": "dice.px.fighters.sukuna_yuji_sig_n",
+      "path": "dice/px/fighters/sukuna_yuji_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 66,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：宿傩·涉谷受肉（sig）"
+    },
+    {
+      "id": "dice.px.fighters.takaba_atk",
+      "path": "dice/px/fighters/takaba_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：高羽史彦（atk）"
+    },
+    {
+      "id": "dice.px.fighters.takaba_atk_n",
+      "path": "dice/px/fighters/takaba_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 82,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：高羽史彦（atk）"
+    },
+    {
+      "id": "dice.px.fighters.takaba_hurt",
+      "path": "dice/px/fighters/takaba_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 42,
+      "h": 82,
+      "kb": 1,
+      "use": "像素格斗角色：高羽史彦（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.takaba_hurt_n",
+      "path": "dice/px/fighters/takaba_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 42,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：高羽史彦（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.takaba_sig",
+      "path": "dice/px/fighters/takaba_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：高羽史彦（sig）"
+    },
+    {
+      "id": "dice.px.fighters.takaba_sig_n",
+      "path": "dice/px/fighters/takaba_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 76,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：高羽史彦（sig）"
+    },
+    {
+      "id": "dice.px.fighters.todo_atk",
+      "path": "dice/px/fighters/todo_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：东堂葵（atk）"
+    },
+    {
+      "id": "dice.px.fighters.todo_atk_n",
+      "path": "dice/px/fighters/todo_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 85,
+      "kb": 7,
+      "use": "像素格斗角色法线：东堂葵（atk）"
+    },
+    {
+      "id": "dice.px.fighters.todo_hurt",
+      "path": "dice/px/fighters/todo_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：东堂葵（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.todo_hurt_n",
+      "path": "dice/px/fighters/todo_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 58,
+      "h": 84,
+      "kb": 5,
+      "use": "像素格斗角色法线：东堂葵（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.todo_sig",
+      "path": "dice/px/fighters/todo_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：东堂葵（sig）"
+    },
+    {
+      "id": "dice.px.fighters.todo_sig_n",
+      "path": "dice/px/fighters/todo_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 60,
+      "h": 86,
+      "kb": 5,
+      "use": "像素格斗角色法线：东堂葵（sig）"
+    },
+    {
+      "id": "dice.px.fighters.toji_atk",
+      "path": "dice/px/fighters/toji_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：伏黑甚尔（atk）"
+    },
+    {
+      "id": "dice.px.fighters.toji_atk_n",
+      "path": "dice/px/fighters/toji_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 84,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色法线：伏黑甚尔（atk）"
+    },
+    {
+      "id": "dice.px.fighters.toji_hurt",
+      "path": "dice/px/fighters/toji_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 66,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：伏黑甚尔（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.toji_hurt_n",
+      "path": "dice/px/fighters/toji_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 66,
+      "h": 85,
+      "kb": 6,
+      "use": "像素格斗角色法线：伏黑甚尔（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.toji_sig",
+      "path": "dice/px/fighters/toji_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 103,
+      "h": 82,
+      "kb": 3,
+      "use": "像素格斗角色：伏黑甚尔（sig）"
+    },
+    {
+      "id": "dice.px.fighters.toji_sig_n",
+      "path": "dice/px/fighters/toji_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 103,
+      "h": 82,
+      "kb": 8,
+      "use": "像素格斗角色法线：伏黑甚尔（sig）"
+    },
+    {
+      "id": "dice.px.fighters.tsukumo_atk",
+      "path": "dice/px/fighters/tsukumo_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 66,
+      "h": 92,
+      "kb": 2,
+      "use": "像素格斗角色：九十九由基（atk）"
+    },
+    {
+      "id": "dice.px.fighters.tsukumo_atk_n",
+      "path": "dice/px/fighters/tsukumo_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 66,
+      "h": 92,
+      "kb": 5,
+      "use": "像素格斗角色法线：九十九由基（atk）"
+    },
+    {
+      "id": "dice.px.fighters.tsukumo_hurt",
+      "path": "dice/px/fighters/tsukumo_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：九十九由基（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.tsukumo_hurt_n",
+      "path": "dice/px/fighters/tsukumo_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 57,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：九十九由基（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.tsukumo_sig",
+      "path": "dice/px/fighters/tsukumo_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 74,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：九十九由基（sig）"
+    },
+    {
+      "id": "dice.px.fighters.tsukumo_sig_n",
+      "path": "dice/px/fighters/tsukumo_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 74,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色法线：九十九由基（sig）"
+    },
+    {
+      "id": "dice.px.fighters.uraume_atk",
+      "path": "dice/px/fighters/uraume_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 89,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：里梅（atk）"
+    },
+    {
+      "id": "dice.px.fighters.uraume_atk_n",
+      "path": "dice/px/fighters/uraume_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 89,
+      "h": 80,
+      "kb": 7,
+      "use": "像素格斗角色法线：里梅（atk）"
+    },
+    {
+      "id": "dice.px.fighters.uraume_hurt",
+      "path": "dice/px/fighters/uraume_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：里梅（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.uraume_hurt_n",
+      "path": "dice/px/fighters/uraume_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 59,
+      "h": 79,
+      "kb": 6,
+      "use": "像素格斗角色法线：里梅（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.uraume_sig",
+      "path": "dice/px/fighters/uraume_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：里梅（sig）"
+    },
+    {
+      "id": "dice.px.fighters.uraume_sig_n",
+      "path": "dice/px/fighters/uraume_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 63,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色法线：里梅（sig）"
+    },
+    {
+      "id": "dice.px.fighters.uro_atk",
+      "path": "dice/px/fighters/uro_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 74,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：乌鹭亨子（atk）"
+    },
+    {
+      "id": "dice.px.fighters.uro_atk_n",
+      "path": "dice/px/fighters/uro_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 74,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：乌鹭亨子（atk）"
+    },
+    {
+      "id": "dice.px.fighters.uro_hurt",
+      "path": "dice/px/fighters/uro_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 55,
+      "h": 80,
+      "kb": 1,
+      "use": "像素格斗角色：乌鹭亨子（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.uro_hurt_n",
+      "path": "dice/px/fighters/uro_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 55,
+      "h": 80,
+      "kb": 4,
+      "use": "像素格斗角色法线：乌鹭亨子（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.uro_sig",
+      "path": "dice/px/fighters/uro_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 47,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：乌鹭亨子（sig）"
+    },
+    {
+      "id": "dice.px.fighters.uro_sig_n",
+      "path": "dice/px/fighters/uro_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 47,
+      "h": 82,
+      "kb": 4,
+      "use": "像素格斗角色法线：乌鹭亨子（sig）"
+    },
+    {
+      "id": "dice.px.fighters.utahime_atk",
+      "path": "dice/px/fighters/utahime_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：庵歌姬（atk）"
+    },
+    {
+      "id": "dice.px.fighters.utahime_atk_n",
+      "path": "dice/px/fighters/utahime_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 59,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色法线：庵歌姬（atk）"
+    },
+    {
+      "id": "dice.px.fighters.utahime_hurt",
+      "path": "dice/px/fighters/utahime_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：庵歌姬（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.utahime_hurt_n",
+      "path": "dice/px/fighters/utahime_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 52,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色法线：庵歌姬（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.utahime_sig",
+      "path": "dice/px/fighters/utahime_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：庵歌姬（sig）"
+    },
+    {
+      "id": "dice.px.fighters.utahime_sig_n",
+      "path": "dice/px/fighters/utahime_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 50,
+      "h": 81,
+      "kb": 4,
+      "use": "像素格斗角色法线：庵歌姬（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yaga_atk",
+      "path": "dice/px/fighters/yaga_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：夜蛾正道（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yaga_atk_n",
+      "path": "dice/px/fighters/yaga_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 85,
+      "kb": 6,
+      "use": "像素格斗角色法线：夜蛾正道（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yaga_hurt",
+      "path": "dice/px/fighters/yaga_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 48,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：夜蛾正道（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yaga_hurt_n",
+      "path": "dice/px/fighters/yaga_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 48,
+      "h": 84,
+      "kb": 4,
+      "use": "像素格斗角色法线：夜蛾正道（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yaga_sig",
+      "path": "dice/px/fighters/yaga_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 38,
+      "h": 85,
+      "kb": 1,
+      "use": "像素格斗角色：夜蛾正道（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yaga_sig_n",
+      "path": "dice/px/fighters/yaga_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 38,
+      "h": 85,
+      "kb": 4,
+      "use": "像素格斗角色法线：夜蛾正道（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_atk",
+      "path": "dice/px/fighters/yorozu_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 83,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：万（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_atk_n",
+      "path": "dice/px/fighters/yorozu_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 83,
+      "h": 81,
+      "kb": 7,
+      "use": "像素格斗角色法线：万（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_bug_atk",
+      "path": "dice/px/fighters/yorozu_bug_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：万·虫之铠武装（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_bug_atk_n",
+      "path": "dice/px/fighters/yorozu_bug_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 79,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色法线：万·虫之铠武装（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_bug_hurt",
+      "path": "dice/px/fighters/yorozu_bug_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：万·虫之铠武装（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_bug_hurt_n",
+      "path": "dice/px/fighters/yorozu_bug_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 65,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色法线：万·虫之铠武装（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_bug_sig",
+      "path": "dice/px/fighters/yorozu_bug_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：万·虫之铠武装（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_bug_sig_n",
+      "path": "dice/px/fighters/yorozu_bug_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 67,
+      "h": 85,
+      "kb": 5,
+      "use": "像素格斗角色法线：万·虫之铠武装（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_hurt",
+      "path": "dice/px/fighters/yorozu_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 47,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：万（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_hurt_n",
+      "path": "dice/px/fighters/yorozu_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 47,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色法线：万（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_sig",
+      "path": "dice/px/fighters/yorozu_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：万（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yorozu_sig_n",
+      "path": "dice/px/fighters/yorozu_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 59,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色法线：万（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yuta_zero_atk",
+      "path": "dice/px/fighters/yuta_zero_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 91,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：乙骨忧太·百鬼0卷（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yuta_zero_atk_n",
+      "path": "dice/px/fighters/yuta_zero_atk_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 91,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：乙骨忧太·百鬼0卷（atk）"
+    },
+    {
+      "id": "dice.px.fighters.yuta_zero_hurt",
+      "path": "dice/px/fighters/yuta_zero_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 68,
+      "h": 88,
+      "kb": 2,
+      "use": "像素格斗角色：乙骨忧太·百鬼0卷（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yuta_zero_hurt_n",
+      "path": "dice/px/fighters/yuta_zero_hurt_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 68,
+      "h": 88,
+      "kb": 5,
+      "use": "像素格斗角色法线：乙骨忧太·百鬼0卷（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.yuta_zero_sig",
+      "path": "dice/px/fighters/yuta_zero_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：乙骨忧太·百鬼0卷（sig）"
+    },
+    {
+      "id": "dice.px.fighters.yuta_zero_sig_n",
+      "path": "dice/px/fighters/yuta_zero_sig_n.webp",
+      "kind": "dice_px_fighter_normal",
+      "w": 67,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色法线：乙骨忧太·百鬼0卷（sig）"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.clash_crossbeam",
+      "path": "dice/px/skins/s1_urban/clash_crossbeam.webp",
+      "kind": "dice_px_skin",
+      "w": 856,
+      "h": 114,
+      "kb": 6,
+      "use": "检定帖地点外壳 s1_urban：对冲算式横梁"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.cleaved_tag",
+      "path": "dice/px/skins/s1_urban/cleaved_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 212,
+      "h": 30,
+      "kb": 2,
+      "use": "检定帖地点外壳 s1_urban：地形损毁断签"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.corner_bl",
+      "path": "dice/px/skins/s1_urban/corner_bl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s1_urban：左下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.corner_br",
+      "path": "dice/px/skins/s1_urban/corner_br.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s1_urban：右下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.corner_tl",
+      "path": "dice/px/skins/s1_urban/corner_tl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s1_urban：左上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.corner_tr",
+      "path": "dice/px/skins/s1_urban/corner_tr.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s1_urban：右上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.crown_header",
+      "path": "dice/px/skins/s1_urban/crown_header.webp",
+      "kind": "dice_px_skin",
+      "w": 888,
+      "h": 104,
+      "kb": 9,
+      "use": "检定帖地点外壳 s1_urban：顶部镇纸冠头铭牌"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.crown_header_shadow",
+      "path": "dice/px/skins/s1_urban/crown_header_shadow.webp",
+      "kind": "dice_px_skin",
+      "w": 924,
+      "h": 140,
+      "kb": 3,
+      "use": "检定帖地点外壳 s1_urban：冠头独立环境阴影"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.mirror_socket",
+      "path": "dice/px/skins/s1_urban/mirror_socket.webp",
+      "kind": "dice_px_skin",
+      "w": 92,
+      "h": 92,
+      "kb": 3,
+      "use": "检定帖地点外壳 s1_urban：中央Δ镜座"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.mod_tag",
+      "path": "dice/px/skins/s1_urban/mod_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 126,
+      "h": 28,
+      "kb": 1,
+      "use": "检定帖地点外壳 s1_urban：修正挂签"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.round_badge",
+      "path": "dice/px/skins/s1_urban/round_badge.webp",
+      "kind": "dice_px_skin",
+      "w": 86,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s1_urban：轮次铭牌"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.stage_bezel",
+      "path": "dice/px/skins/s1_urban/stage_bezel.webp",
+      "kind": "dice_px_skin",
+      "w": 320,
+      "h": 220,
+      "kb": 2,
+      "use": "检定帖地点外壳 s1_urban：舞台九宫格内框"
+    },
+    {
+      "id": "dice.px.skins.s1_urban.tile",
+      "path": "dice/px/skins/s1_urban/tile.webp",
+      "kind": "dice_px_skin",
+      "w": 512,
+      "h": 512,
+      "kb": 7,
+      "use": "检定帖地点外壳 s1_urban：无缝底板纹"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.clash_crossbeam",
+      "path": "dice/px/skins/s2_shrine/clash_crossbeam.webp",
+      "kind": "dice_px_skin",
+      "w": 856,
+      "h": 114,
+      "kb": 4,
+      "use": "检定帖地点外壳 s2_shrine：对冲算式横梁"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.cleaved_tag",
+      "path": "dice/px/skins/s2_shrine/cleaved_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 212,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s2_shrine：地形损毁断签"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.corner_bl",
+      "path": "dice/px/skins/s2_shrine/corner_bl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s2_shrine：左下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.corner_br",
+      "path": "dice/px/skins/s2_shrine/corner_br.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s2_shrine：右下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.corner_tl",
+      "path": "dice/px/skins/s2_shrine/corner_tl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s2_shrine：左上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.corner_tr",
+      "path": "dice/px/skins/s2_shrine/corner_tr.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s2_shrine：右上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.crown_header",
+      "path": "dice/px/skins/s2_shrine/crown_header.webp",
+      "kind": "dice_px_skin",
+      "w": 888,
+      "h": 104,
+      "kb": 12,
+      "use": "检定帖地点外壳 s2_shrine：顶部镇纸冠头铭牌"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.crown_header_shadow",
+      "path": "dice/px/skins/s2_shrine/crown_header_shadow.webp",
+      "kind": "dice_px_skin",
+      "w": 924,
+      "h": 140,
+      "kb": 5,
+      "use": "检定帖地点外壳 s2_shrine：冠头独立环境阴影"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.mirror_socket",
+      "path": "dice/px/skins/s2_shrine/mirror_socket.webp",
+      "kind": "dice_px_skin",
+      "w": 92,
+      "h": 92,
+      "kb": 3,
+      "use": "检定帖地点外壳 s2_shrine：中央Δ镜座"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.mod_tag",
+      "path": "dice/px/skins/s2_shrine/mod_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 126,
+      "h": 28,
+      "kb": 1,
+      "use": "检定帖地点外壳 s2_shrine：修正挂签"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.round_badge",
+      "path": "dice/px/skins/s2_shrine/round_badge.webp",
+      "kind": "dice_px_skin",
+      "w": 86,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s2_shrine：轮次铭牌"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.stage_bezel",
+      "path": "dice/px/skins/s2_shrine/stage_bezel.webp",
+      "kind": "dice_px_skin",
+      "w": 320,
+      "h": 220,
+      "kb": 3,
+      "use": "检定帖地点外壳 s2_shrine：舞台九宫格内框"
+    },
+    {
+      "id": "dice.px.skins.s2_shrine.tile",
+      "path": "dice/px/skins/s2_shrine/tile.webp",
+      "kind": "dice_px_skin",
+      "w": 512,
+      "h": 512,
+      "kb": 3,
+      "use": "检定帖地点外壳 s2_shrine：无缝底板纹"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.clash_crossbeam",
+      "path": "dice/px/skins/s3_subway/clash_crossbeam.webp",
+      "kind": "dice_px_skin",
+      "w": 856,
+      "h": 114,
+      "kb": 4,
+      "use": "检定帖地点外壳 s3_subway：对冲算式横梁"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.cleaved_tag",
+      "path": "dice/px/skins/s3_subway/cleaved_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 212,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s3_subway：地形损毁断签"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.corner_bl",
+      "path": "dice/px/skins/s3_subway/corner_bl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s3_subway：左下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.corner_br",
+      "path": "dice/px/skins/s3_subway/corner_br.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s3_subway：右下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.corner_tl",
+      "path": "dice/px/skins/s3_subway/corner_tl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s3_subway：左上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.corner_tr",
+      "path": "dice/px/skins/s3_subway/corner_tr.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s3_subway：右上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.crown_header",
+      "path": "dice/px/skins/s3_subway/crown_header.webp",
+      "kind": "dice_px_skin",
+      "w": 888,
+      "h": 104,
+      "kb": 4,
+      "use": "检定帖地点外壳 s3_subway：顶部镇纸冠头铭牌"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.crown_header_shadow",
+      "path": "dice/px/skins/s3_subway/crown_header_shadow.webp",
+      "kind": "dice_px_skin",
+      "w": 924,
+      "h": 140,
+      "kb": 2,
+      "use": "检定帖地点外壳 s3_subway：冠头独立环境阴影"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.mirror_socket",
+      "path": "dice/px/skins/s3_subway/mirror_socket.webp",
+      "kind": "dice_px_skin",
+      "w": 92,
+      "h": 92,
+      "kb": 4,
+      "use": "检定帖地点外壳 s3_subway：中央Δ镜座"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.mod_tag",
+      "path": "dice/px/skins/s3_subway/mod_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 126,
+      "h": 28,
+      "kb": 1,
+      "use": "检定帖地点外壳 s3_subway：修正挂签"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.round_badge",
+      "path": "dice/px/skins/s3_subway/round_badge.webp",
+      "kind": "dice_px_skin",
+      "w": 86,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s3_subway：轮次铭牌"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.stage_bezel",
+      "path": "dice/px/skins/s3_subway/stage_bezel.webp",
+      "kind": "dice_px_skin",
+      "w": 320,
+      "h": 220,
+      "kb": 2,
+      "use": "检定帖地点外壳 s3_subway：舞台九宫格内框"
+    },
+    {
+      "id": "dice.px.skins.s3_subway.tile",
+      "path": "dice/px/skins/s3_subway/tile.webp",
+      "kind": "dice_px_skin",
+      "w": 512,
+      "h": 512,
+      "kb": 5,
+      "use": "检定帖地点外壳 s3_subway：无缝底板纹"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.clash_crossbeam",
+      "path": "dice/px/skins/s4_wild/clash_crossbeam.webp",
+      "kind": "dice_px_skin",
+      "w": 856,
+      "h": 114,
+      "kb": 14,
+      "use": "检定帖地点外壳 s4_wild：对冲算式横梁"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.cleaved_tag",
+      "path": "dice/px/skins/s4_wild/cleaved_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 212,
+      "h": 30,
+      "kb": 2,
+      "use": "检定帖地点外壳 s4_wild：地形损毁断签"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.corner_bl",
+      "path": "dice/px/skins/s4_wild/corner_bl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s4_wild：左下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.corner_br",
+      "path": "dice/px/skins/s4_wild/corner_br.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s4_wild：右下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.corner_tl",
+      "path": "dice/px/skins/s4_wild/corner_tl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s4_wild：左上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.corner_tr",
+      "path": "dice/px/skins/s4_wild/corner_tr.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 2,
+      "use": "检定帖地点外壳 s4_wild：右上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.crown_header",
+      "path": "dice/px/skins/s4_wild/crown_header.webp",
+      "kind": "dice_px_skin",
+      "w": 888,
+      "h": 104,
+      "kb": 11,
+      "use": "检定帖地点外壳 s4_wild：顶部镇纸冠头铭牌"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.crown_header_shadow",
+      "path": "dice/px/skins/s4_wild/crown_header_shadow.webp",
+      "kind": "dice_px_skin",
+      "w": 924,
+      "h": 140,
+      "kb": 5,
+      "use": "检定帖地点外壳 s4_wild：冠头独立环境阴影"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.mirror_socket",
+      "path": "dice/px/skins/s4_wild/mirror_socket.webp",
+      "kind": "dice_px_skin",
+      "w": 92,
+      "h": 92,
+      "kb": 4,
+      "use": "检定帖地点外壳 s4_wild：中央Δ镜座"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.mod_tag",
+      "path": "dice/px/skins/s4_wild/mod_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 126,
+      "h": 28,
+      "kb": 1,
+      "use": "检定帖地点外壳 s4_wild：修正挂签"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.round_badge",
+      "path": "dice/px/skins/s4_wild/round_badge.webp",
+      "kind": "dice_px_skin",
+      "w": 86,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s4_wild：轮次铭牌"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.stage_bezel",
+      "path": "dice/px/skins/s4_wild/stage_bezel.webp",
+      "kind": "dice_px_skin",
+      "w": 320,
+      "h": 220,
+      "kb": 4,
+      "use": "检定帖地点外壳 s4_wild：舞台九宫格内框"
+    },
+    {
+      "id": "dice.px.skins.s4_wild.tile",
+      "path": "dice/px/skins/s4_wild/tile.webp",
+      "kind": "dice_px_skin",
+      "w": 512,
+      "h": 512,
+      "kb": 71,
+      "use": "检定帖地点外壳 s4_wild：无缝底板纹"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.clash_crossbeam",
+      "path": "dice/px/skins/s5_tengen/clash_crossbeam.webp",
+      "kind": "dice_px_skin",
+      "w": 856,
+      "h": 114,
+      "kb": 4,
+      "use": "检定帖地点外壳 s5_tengen：对冲算式横梁"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.cleaved_tag",
+      "path": "dice/px/skins/s5_tengen/cleaved_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 212,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：地形损毁断签"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.corner_bl",
+      "path": "dice/px/skins/s5_tengen/corner_bl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：左下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.corner_br",
+      "path": "dice/px/skins/s5_tengen/corner_br.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：右下五金包角"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.corner_tl",
+      "path": "dice/px/skins/s5_tengen/corner_tl.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：左上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.corner_tr",
+      "path": "dice/px/skins/s5_tengen/corner_tr.webp",
+      "kind": "dice_px_skin",
+      "w": 76,
+      "h": 76,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：右上五金包角"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.crown_header",
+      "path": "dice/px/skins/s5_tengen/crown_header.webp",
+      "kind": "dice_px_skin",
+      "w": 888,
+      "h": 104,
+      "kb": 6,
+      "use": "检定帖地点外壳 s5_tengen：顶部镇纸冠头铭牌"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.crown_header_shadow",
+      "path": "dice/px/skins/s5_tengen/crown_header_shadow.webp",
+      "kind": "dice_px_skin",
+      "w": 924,
+      "h": 140,
+      "kb": 4,
+      "use": "检定帖地点外壳 s5_tengen：冠头独立环境阴影"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.mirror_socket",
+      "path": "dice/px/skins/s5_tengen/mirror_socket.webp",
+      "kind": "dice_px_skin",
+      "w": 92,
+      "h": 92,
+      "kb": 4,
+      "use": "检定帖地点外壳 s5_tengen：中央Δ镜座"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.mod_tag",
+      "path": "dice/px/skins/s5_tengen/mod_tag.webp",
+      "kind": "dice_px_skin",
+      "w": 126,
+      "h": 28,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：修正挂签"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.round_badge",
+      "path": "dice/px/skins/s5_tengen/round_badge.webp",
+      "kind": "dice_px_skin",
+      "w": 86,
+      "h": 30,
+      "kb": 1,
+      "use": "检定帖地点外壳 s5_tengen：轮次铭牌"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.stage_bezel",
+      "path": "dice/px/skins/s5_tengen/stage_bezel.webp",
+      "kind": "dice_px_skin",
+      "w": 320,
+      "h": 220,
+      "kb": 4,
+      "use": "检定帖地点外壳 s5_tengen：舞台九宫格内框"
+    },
+    {
+      "id": "dice.px.skins.s5_tengen.tile",
+      "path": "dice/px/skins/s5_tengen/tile.webp",
+      "kind": "dice_px_skin",
+      "w": 512,
+      "h": 512,
+      "kb": 5,
+      "use": "检定帖地点外壳 s5_tengen：无缝底板纹"
+    },
+    {
+      "id": "dice.px.stages.s1_urban_bg",
+      "path": "dice/px/stages/s1_urban_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 27,
+      "use": "像素格斗舞台 420×176：都市断桥废墟"
+    },
+    {
+      "id": "dice.px.stages.s1_urban_bg_n",
+      "path": "dice/px/stages/s1_urban_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 87,
+      "use": "像素格斗舞台法线 420×176：都市断桥废墟"
+    },
+    {
+      "id": "dice.px.stages.s1_urban_prop_ok",
+      "path": "dice/px/stages/s1_urban_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 30,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：自动贩卖机（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1_urban_prop_ok_n",
+      "path": "dice/px/stages/s1_urban_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 30,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：自动贩卖机（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1_urban_prop_sh",
+      "path": "dice/px/stages/s1_urban_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 50,
+      "kb": 1,
+      "use": "像素可破坏地形物：自动贩卖机（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s1_urban_prop_sh_n",
+      "path": "dice/px/stages/s1_urban_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 50,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：自动贩卖机（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s2_shrine_bg",
+      "path": "dice/px/stages/s2_shrine_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 14,
+      "use": "像素格斗舞台 420×176：高专老樱夜庭"
+    },
+    {
+      "id": "dice.px.stages.s2_shrine_bg_n",
+      "path": "dice/px/stages/s2_shrine_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 43,
+      "use": "像素格斗舞台法线 420×176：高专老樱夜庭"
+    },
+    {
+      "id": "dice.px.stages.s2_shrine_prop_ok",
+      "path": "dice/px/stages/s2_shrine_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 20,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：绑麻绳木桩（完好）"
+    },
+    {
+      "id": "dice.px.stages.s2_shrine_prop_ok_n",
+      "path": "dice/px/stages/s2_shrine_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 20,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：绑麻绳木桩（完好）"
+    },
+    {
+      "id": "dice.px.stages.s2_shrine_prop_sh",
+      "path": "dice/px/stages/s2_shrine_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：绑麻绳木桩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s2_shrine_prop_sh_n",
+      "path": "dice/px/stages/s2_shrine_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：绑麻绳木桩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s3_subway_bg",
+      "path": "dice/px/stages/s3_subway_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 17,
+      "use": "像素格斗舞台 420×176：涩谷地下铁站台"
+    },
+    {
+      "id": "dice.px.stages.s3_subway_bg_n",
+      "path": "dice/px/stages/s3_subway_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 56,
+      "use": "像素格斗舞台法线 420×176：涩谷地下铁站台"
+    },
+    {
+      "id": "dice.px.stages.s3_subway_prop_ok",
+      "path": "dice/px/stages/s3_subway_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 22,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：站台釉面立柱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s3_subway_prop_ok_n",
+      "path": "dice/px/stages/s3_subway_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 22,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：站台釉面立柱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s3_subway_prop_sh",
+      "path": "dice/px/stages/s3_subway_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 36,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：站台釉面立柱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s3_subway_prop_sh_n",
+      "path": "dice/px/stages/s3_subway_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 36,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：站台釉面立柱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4_wild_bg",
+      "path": "dice/px/stages/s4_wild_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 23,
+      "use": "像素格斗舞台 420×176：幽雾巨杉古林"
+    },
+    {
+      "id": "dice.px.stages.s4_wild_bg_n",
+      "path": "dice/px/stages/s4_wild_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 68,
+      "use": "像素格斗舞台法线 420×176：幽雾巨杉古林"
+    },
+    {
+      "id": "dice.px.stages.s4_wild_prop_ok",
+      "path": "dice/px/stages/s4_wild_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 26,
+      "h": 40,
+      "kb": 1,
+      "use": "像素可破坏地形物：古杉苔岩（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4_wild_prop_ok_n",
+      "path": "dice/px/stages/s4_wild_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 26,
+      "h": 40,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：古杉苔岩（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4_wild_prop_sh",
+      "path": "dice/px/stages/s4_wild_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 36,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物：古杉苔岩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4_wild_prop_sh_n",
+      "path": "dice/px/stages/s4_wild_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 36,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：古杉苔岩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s5_tengen_bg",
+      "path": "dice/px/stages/s5_tengen_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 16,
+      "use": "像素格斗舞台 420×176：薨星宫白玉结界"
+    },
+    {
+      "id": "dice.px.stages.s5_tengen_bg_n",
+      "path": "dice/px/stages/s5_tengen_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 47,
+      "use": "像素格斗舞台法线 420×176：薨星宫白玉结界"
+    },
+    {
+      "id": "dice.px.stages.s5_tengen_prop_ok",
+      "path": "dice/px/stages/s5_tengen_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 22,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：白玉结界石碑（完好）"
+    },
+    {
+      "id": "dice.px.stages.s5_tengen_prop_ok_n",
+      "path": "dice/px/stages/s5_tengen_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 22,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：白玉结界石碑（完好）"
+    },
+    {
+      "id": "dice.px.stages.s5_tengen_prop_sh",
+      "path": "dice/px/stages/s5_tengen_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 36,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：白玉结界石碑（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s5_tengen_prop_sh_n",
+      "path": "dice/px/stages/s5_tengen_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 36,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：白玉结界石碑（损毁）"
+    },
+    {
+      "id": "dice.px.vfx.01_gojo_purple_fg",
+      "path": "dice/px/vfx/01_gojo_purple_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 214,
+      "h": 124,
+      "kb": 6,
+      "use": "像素本命术式特效：01_gojo_purple_fg"
+    },
+    {
+      "id": "dice.px.vfx.02_sukuna_cleave_fg",
+      "path": "dice/px/vfx/02_sukuna_cleave_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 137,
+      "h": 126,
+      "kb": 4,
+      "use": "像素本命术式特效：02_sukuna_cleave_fg"
+    },
+    {
+      "id": "dice.px.vfx.02_sukuna_shrine_totem",
+      "path": "dice/px/vfx/02_sukuna_shrine_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 130,
+      "h": 136,
+      "kb": 5,
+      "use": "像素本命术式特效：02_sukuna_shrine_totem"
+    },
+    {
+      "id": "dice.px.vfx.03_yuta_rika_full",
+      "path": "dice/px/vfx/03_yuta_rika_full.webp",
+      "kind": "dice_px_vfx",
+      "w": 265,
+      "h": 130,
+      "kb": 7,
+      "use": "像素本命术式特效：03_yuta_rika_full"
+    },
+    {
+      "id": "dice.px.vfx.04_megumi_totality_full",
+      "path": "dice/px/vfx/04_megumi_totality_full.webp",
+      "kind": "dice_px_vfx",
+      "w": 201,
+      "h": 100,
+      "kb": 5,
+      "use": "像素本命术式特效：04_megumi_totality_full"
+    },
+    {
+      "id": "dice.px.vfx.04_megumi_wheel_totem",
+      "path": "dice/px/vfx/04_megumi_wheel_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 64,
+      "h": 37,
+      "kb": 1,
+      "use": "像素本命术式特效：04_megumi_wheel_totem"
+    },
+    {
+      "id": "dice.px.vfx.05_black_flash_fg",
+      "path": "dice/px/vfx/05_black_flash_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 242,
+      "h": 136,
+      "kb": 7,
+      "use": "像素本命术式特效：05_black_flash_fg"
+    },
+    {
+      "id": "dice.px.vfx.06_hakari_777_totem",
+      "path": "dice/px/vfx/06_hakari_777_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 109,
+      "h": 106,
+      "kb": 4,
+      "use": "像素本命术式特效：06_hakari_777_totem"
+    },
+    {
+      "id": "dice.px.vfx.06_hakari_burst_fg",
+      "path": "dice/px/vfx/06_hakari_burst_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 88,
+      "h": 126,
+      "kb": 2,
+      "use": "像素本命术式特效：06_hakari_burst_fg"
+    },
+    {
+      "id": "dice.px.vfx.06_hakari_doors_totem",
+      "path": "dice/px/vfx/06_hakari_doors_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 88,
+      "h": 126,
+      "kb": 3,
+      "use": "像素本命术式特效：06_hakari_doors_totem"
+    },
+    {
+      "id": "dice.px.vfx.07_maki_playful_cloud_fg",
+      "path": "dice/px/vfx/07_maki_playful_cloud_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 184,
+      "h": 112,
+      "kb": 5,
+      "use": "像素本命术式特效：07_maki_playful_cloud_fg"
+    },
+    {
+      "id": "dice.px.vfx.08_toji_inverted_spear_fg",
+      "path": "dice/px/vfx/08_toji_inverted_spear_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 209,
+      "h": 108,
+      "kb": 4,
+      "use": "像素本命术式特效：08_toji_inverted_spear_fg"
+    },
+    {
+      "id": "dice.px.vfx.09_choso_piercing_blood_fg",
+      "path": "dice/px/vfx/09_choso_piercing_blood_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 169,
+      "h": 88,
+      "kb": 3,
+      "use": "像素本命术式特效：09_choso_piercing_blood_fg"
+    },
+    {
+      "id": "dice.px.vfx.10_tsukumo_garuda_fg",
+      "path": "dice/px/vfx/10_tsukumo_garuda_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 186,
+      "h": 110,
+      "kb": 4,
+      "use": "像素本命术式特效：10_tsukumo_garuda_fg"
+    },
+    {
+      "id": "dice.px.vfx.11_kenjaku_totem",
+      "path": "dice/px/vfx/11_kenjaku_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 80,
+      "h": 130,
+      "kb": 3,
+      "use": "像素本命术式特效：11_kenjaku_totem"
+    },
+    {
+      "id": "dice.px.vfx.11_kenjaku_uzumaki_fg",
+      "path": "dice/px/vfx/11_kenjaku_uzumaki_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 129,
+      "h": 120,
+      "kb": 6,
+      "use": "像素本命术式特效：11_kenjaku_uzumaki_fg"
+    },
+    {
+      "id": "dice.px.vfx.12_mahito_hands_totem",
+      "path": "dice/px/vfx/12_mahito_hands_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 105,
+      "h": 124,
+      "kb": 5,
+      "use": "像素本命术式特效：12_mahito_hands_totem"
+    },
+    {
+      "id": "dice.px.vfx.12_mahito_slash_fg",
+      "path": "dice/px/vfx/12_mahito_slash_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 95,
+      "h": 106,
+      "kb": 3,
+      "use": "像素本命术式特效：12_mahito_slash_fg"
+    },
+    {
+      "id": "dice.px.vfx.13_nanami_ratio_fg",
+      "path": "dice/px/vfx/13_nanami_ratio_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 215,
+      "h": 102,
+      "kb": 2,
+      "use": "像素本命术式特效：13_nanami_ratio_fg"
+    },
+    {
+      "id": "dice.px.vfx.14_todo_clap_totem",
+      "path": "dice/px/vfx/14_todo_clap_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 47,
+      "h": 46,
+      "kb": 1,
+      "use": "像素本命术式特效：14_todo_clap_totem"
+    },
+    {
+      "id": "dice.px.vfx.14_todo_punch_fg",
+      "path": "dice/px/vfx/14_todo_punch_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 98,
+      "h": 88,
+      "kb": 1,
+      "use": "像素本命术式特效：14_todo_punch_fg"
+    },
+    {
+      "id": "dice.px.vfx.15_kugisaki_doll_totem",
+      "path": "dice/px/vfx/15_kugisaki_doll_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 92,
+      "h": 96,
+      "kb": 3,
+      "use": "像素本命术式特效：15_kugisaki_doll_totem"
+    },
+    {
+      "id": "dice.px.vfx.15_kugisaki_nails_fg",
+      "path": "dice/px/vfx/15_kugisaki_nails_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 119,
+      "h": 116,
+      "kb": 4,
+      "use": "像素本命术式特效：15_kugisaki_nails_fg"
+    },
+    {
+      "id": "dice.px.vfx.16_kashimo_lightning_fg",
+      "path": "dice/px/vfx/16_kashimo_lightning_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 241,
+      "h": 116,
+      "kb": 5,
+      "use": "像素本命术式特效：16_kashimo_lightning_fg"
+    },
+    {
+      "id": "dice.px.vfx.17_higuruma_sword_fg",
+      "path": "dice/px/vfx/17_higuruma_sword_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 113,
+      "h": 112,
+      "kb": 3,
+      "use": "像素本命术式特效：17_higuruma_sword_fg"
+    },
+    {
+      "id": "dice.px.vfx.17_higuruma_tribunal_totem",
+      "path": "dice/px/vfx/17_higuruma_tribunal_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 98,
+      "h": 120,
+      "kb": 3,
+      "use": "像素本命术式特效：17_higuruma_tribunal_totem"
+    },
+    {
+      "id": "dice.px.vfx.18_jogo_meteor_fg",
+      "path": "dice/px/vfx/18_jogo_meteor_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 192,
+      "h": 126,
+      "kb": 6,
+      "use": "像素本命术式特效：18_jogo_meteor_fg"
+    },
+    {
+      "id": "dice.px.vfx.19_hanami_roots_fg",
+      "path": "dice/px/vfx/19_hanami_roots_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 290,
+      "h": 152,
+      "kb": 16,
+      "use": "像素本命术式特效：19_hanami_roots_fg"
+    },
+    {
+      "id": "dice.px.vfx.20_dagon_swarm_fg",
+      "path": "dice/px/vfx/20_dagon_swarm_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 232,
+      "h": 114,
+      "kb": 10,
+      "use": "像素本命术式特效：20_dagon_swarm_fg"
+    },
+    {
+      "id": "dice.px.vfx.21_uraume_frost_fg",
+      "path": "dice/px/vfx/21_uraume_frost_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 241,
+      "h": 110,
+      "kb": 7,
+      "use": "像素本命术式特效：21_uraume_frost_fg"
+    },
+    {
+      "id": "dice.px.vfx.22_evening_moon_slashes_fg",
+      "path": "dice/px/vfx/22_evening_moon_slashes_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 117,
+      "h": 114,
+      "kb": 3,
+      "use": "像素本命术式特效：22_evening_moon_slashes_fg"
+    },
+    {
+      "id": "dice.px.vfx.22_simple_domain_ring_totem",
+      "path": "dice/px/vfx/22_simple_domain_ring_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 114,
+      "h": 49,
+      "kb": 2,
+      "use": "像素本命术式特效：22_simple_domain_ring_totem"
+    },
+    {
+      "id": "dice.px.vfx.23_meimei_bird_strike_fg",
+      "path": "dice/px/vfx/23_meimei_bird_strike_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 168,
+      "h": 108,
+      "kb": 4,
+      "use": "像素本命术式特效：23_meimei_bird_strike_fg"
+    },
+    {
+      "id": "dice.px.vfx.25_yorozu_brain_totem",
+      "path": "dice/px/vfx/25_yorozu_brain_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 138,
+      "h": 128,
+      "kb": 6,
+      "use": "像素本命术式特效：25_yorozu_brain_totem"
+    },
+    {
+      "id": "dice.px.vfx.25_yorozu_sphere_fg",
+      "path": "dice/px/vfx/25_yorozu_sphere_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 113,
+      "h": 112,
+      "kb": 4,
+      "use": "像素本命术式特效：25_yorozu_sphere_fg"
+    },
+    {
+      "id": "dice.px.vfx.26_ryu_granite_blast_fg",
+      "path": "dice/px/vfx/26_ryu_granite_blast_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 179,
+      "h": 108,
+      "kb": 4,
+      "use": "像素本命术式特效：26_ryu_granite_blast_fg"
+    },
+    {
+      "id": "dice.px.vfx.27_uro_thin_ice_fg",
+      "path": "dice/px/vfx/27_uro_thin_ice_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 203,
+      "h": 118,
+      "kb": 6,
+      "use": "像素本命术式特效：27_uro_thin_ice_fg"
+    },
+    {
+      "id": "dice.px.vfx.28_hana_ladder_fg",
+      "path": "dice/px/vfx/28_hana_ladder_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 117,
+      "h": 154,
+      "kb": 5,
+      "use": "像素本命术式特效：28_hana_ladder_fg"
+    },
+    {
+      "id": "dice.px.vfx.28_hana_trumpet_totem",
+      "path": "dice/px/vfx/28_hana_trumpet_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 119,
+      "h": 88,
+      "kb": 3,
+      "use": "像素本命术式特效：28_hana_trumpet_totem"
+    },
+    {
+      "id": "dice.px.vfx.29_takaba_gag_fg",
+      "path": "dice/px/vfx/29_takaba_gag_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 116,
+      "h": 116,
+      "kb": 4,
+      "use": "像素本命术式特效：29_takaba_gag_fg"
+    },
+    {
+      "id": "dice.px.vfx.29_takaba_mic_totem",
+      "path": "dice/px/vfx/29_takaba_mic_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 76,
+      "h": 124,
+      "kb": 3,
+      "use": "像素本命术式特效：29_takaba_mic_totem"
+    },
+    {
+      "id": "dice.px.vfx.30_inumaki_seal_totem",
+      "path": "dice/px/vfx/30_inumaki_seal_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 77,
+      "h": 78,
+      "kb": 3,
+      "use": "像素本命术式特效：30_inumaki_seal_totem"
+    },
+    {
+      "id": "dice.px.vfx.30_inumaki_sonic_fg",
+      "path": "dice/px/vfx/30_inumaki_sonic_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 109,
+      "h": 114,
+      "kb": 4,
+      "use": "像素本命术式特效：30_inumaki_sonic_fg"
+    },
+    {
+      "id": "dice.px.vfx.31_panda_drum_fg",
+      "path": "dice/px/vfx/31_panda_drum_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 99,
+      "h": 114,
+      "kb": 3,
+      "use": "像素本命术式特效：31_panda_drum_fg"
+    },
+    {
+      "id": "dice.px.vfx.31_panda_gorilla_totem",
+      "path": "dice/px/vfx/31_panda_gorilla_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 135,
+      "h": 122,
+      "kb": 6,
+      "use": "像素本命术式特效：31_panda_gorilla_totem"
+    },
+    {
+      "id": "dice.px.vfx.32_noritoshi_arrows_fg",
+      "path": "dice/px/vfx/32_noritoshi_arrows_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 232,
+      "h": 106,
+      "kb": 5,
+      "use": "像素本命术式特效：32_noritoshi_arrows_fg"
+    },
+    {
+      "id": "dice.px.vfx.33_mai_bullet_fg",
+      "path": "dice/px/vfx/33_mai_bullet_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 128,
+      "h": 78,
+      "kb": 2,
+      "use": "像素本命术式特效：33_mai_bullet_fg"
+    },
+    {
+      "id": "dice.px.vfx.34_geto_dragon_full",
+      "path": "dice/px/vfx/34_geto_dragon_full.webp",
+      "kind": "dice_px_vfx",
+      "w": 260,
+      "h": 118,
+      "kb": 8,
+      "use": "像素本命术式特效：34_geto_dragon_full"
+    },
+    {
+      "id": "dice.px.vfx.35_miguel_rope_fg",
+      "path": "dice/px/vfx/35_miguel_rope_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 210,
+      "h": 104,
+      "kb": 4,
+      "use": "像素本命术式特效：35_miguel_rope_fg"
+    },
+    {
+      "id": "dice.px.vfx.36_larue_hand_fg",
+      "path": "dice/px/vfx/36_larue_hand_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 219,
+      "h": 114,
+      "kb": 6,
+      "use": "像素本命术式特效：36_larue_hand_fg"
+    },
+    {
+      "id": "dice.px.vfx.37_gakuganji_guitar_fg",
+      "path": "dice/px/vfx/37_gakuganji_guitar_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 176,
+      "h": 116,
+      "kb": 6,
+      "use": "像素本命术式特效：37_gakuganji_guitar_fg"
+    },
+    {
+      "id": "dice.px.vfx.38_yaga_corpses_fg",
+      "path": "dice/px/vfx/38_yaga_corpses_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 206,
+      "h": 108,
+      "kb": 5,
+      "use": "像素本命术式特效：38_yaga_corpses_fg"
+    },
+    {
+      "id": "dice.px.vfx.39_utahime_mandala_totem",
+      "path": "dice/px/vfx/39_utahime_mandala_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 129,
+      "h": 114,
+      "kb": 5,
+      "use": "像素本命术式特效：39_utahime_mandala_totem"
+    },
+    {
+      "id": "dice.px.vfx.39_utahime_wave_fg",
+      "path": "dice/px/vfx/39_utahime_wave_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 131,
+      "h": 110,
+      "kb": 4,
+      "use": "像素本命术式特效：39_utahime_wave_fg"
+    },
+    {
+      "id": "dice.px.vfx.40_sukuna_fuga_bow_fg",
+      "path": "dice/px/vfx/40_sukuna_fuga_bow_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 122,
+      "h": 118,
+      "kb": 3,
+      "use": "像素本命术式特效：40_sukuna_fuga_bow_fg"
+    },
+    {
+      "id": "dice.px.vfx.41_maki_split_soul_fg",
+      "path": "dice/px/vfx/41_maki_split_soul_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 117,
+      "h": 116,
+      "kb": 3,
+      "use": "像素本命术式特效：41_maki_split_soul_fg"
     },
     {
       "id": "dice.stage.blackflash",
