@@ -1,6 +1,6 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
   "count": 848,
   "items": [
@@ -169,18 +169,18 @@
       "id": "dice.px.fighters.awasaka_atk",
       "path": "dice/px/fighters/awasaka_atk.webp",
       "kind": "dice_px_fighter",
-      "w": 78,
+      "w": 74,
       "h": 81,
-      "kb": 3,
+      "kb": 2,
       "use": "像素格斗角色：栗坂二良（atk）"
     },
     {
       "id": "dice.px.fighters.awasaka_atk_n",
       "path": "dice/px/fighters/awasaka_atk_n.webp",
       "kind": "dice_px_fighter",
-      "w": 78,
+      "w": 74,
       "h": 81,
-      "kb": 9,
+      "kb": 6,
       "use": "像素格斗角色：栗坂二良（atk 法线）"
     },
     {
@@ -2977,7 +2977,7 @@
       "id": "dice.px.fighters.regi_atk",
       "path": "dice/px/fighters/regi_atk.webp",
       "kind": "dice_px_fighter",
-      "w": 77,
+      "w": 72,
       "h": 83,
       "kb": 3,
       "use": "像素格斗角色：雷吉·斯塔（atk）"
@@ -2986,16 +2986,16 @@
       "id": "dice.px.fighters.regi_atk_n",
       "path": "dice/px/fighters/regi_atk_n.webp",
       "kind": "dice_px_fighter",
-      "w": 77,
+      "w": 72,
       "h": 83,
-      "kb": 7,
+      "kb": 6,
       "use": "像素格斗角色：雷吉·斯塔（atk 法线）"
     },
     {
       "id": "dice.px.fighters.regi_hurt",
       "path": "dice/px/fighters/regi_hurt.webp",
       "kind": "dice_px_fighter",
-      "w": 46,
+      "w": 49,
       "h": 82,
       "kb": 2,
       "use": "像素格斗角色：雷吉·斯塔（hurt）"
@@ -3004,7 +3004,7 @@
       "id": "dice.px.fighters.regi_hurt_n",
       "path": "dice/px/fighters/regi_hurt_n.webp",
       "kind": "dice_px_fighter",
-      "w": 46,
+      "w": 49,
       "h": 82,
       "kb": 5,
       "use": "像素格斗角色：雷吉·斯塔（hurt 法线）"
@@ -3013,18 +3013,18 @@
       "id": "dice.px.fighters.regi_sig",
       "path": "dice/px/fighters/regi_sig.webp",
       "kind": "dice_px_fighter",
-      "w": 63,
+      "w": 55,
       "h": 83,
-      "kb": 3,
+      "kb": 2,
       "use": "像素格斗角色：雷吉·斯塔（sig）"
     },
     {
       "id": "dice.px.fighters.regi_sig_n",
       "path": "dice/px/fighters/regi_sig_n.webp",
       "kind": "dice_px_fighter",
-      "w": 63,
+      "w": 55,
       "h": 83,
-      "kb": 7,
+      "kb": 6,
       "use": "像素格斗角色：雷吉·斯塔（sig 法线）"
     },
     {
