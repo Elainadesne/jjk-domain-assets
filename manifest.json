@@ -1,8 +1,8 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
-  "count": 705,
+  "count": 848,
   "items": [
     {
       "id": "clans.gojo",
@@ -166,6 +166,114 @@
       "use": "战斗检定帖 Δ 圆章 1:1 透明通道，中央留给前端压字：击穿"
     },
     {
+      "id": "dice.px.fighters.awasaka_atk",
+      "path": "dice/px/fighters/awasaka_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 78,
+      "h": 81,
+      "kb": 3,
+      "use": "像素格斗角色：栗坂二良（atk）"
+    },
+    {
+      "id": "dice.px.fighters.awasaka_atk_n",
+      "path": "dice/px/fighters/awasaka_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 78,
+      "h": 81,
+      "kb": 9,
+      "use": "像素格斗角色：栗坂二良（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.awasaka_hurt",
+      "path": "dice/px/fighters/awasaka_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：栗坂二良（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.awasaka_hurt_n",
+      "path": "dice/px/fighters/awasaka_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色：栗坂二良（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.awasaka_sig",
+      "path": "dice/px/fighters/awasaka_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 81,
+      "kb": 3,
+      "use": "像素格斗角色：栗坂二良（sig）"
+    },
+    {
+      "id": "dice.px.fighters.awasaka_sig_n",
+      "path": "dice/px/fighters/awasaka_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 64,
+      "h": 81,
+      "kb": 8,
+      "use": "像素格斗角色：栗坂二良（sig 法线）"
+    },
+    {
+      "id": "dice.px.fighters.charles_atk",
+      "path": "dice/px/fighters/charles_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 127,
+      "h": 84,
+      "kb": 3,
+      "use": "像素格斗角色：查尔斯·贝尔纳（atk）"
+    },
+    {
+      "id": "dice.px.fighters.charles_atk_n",
+      "path": "dice/px/fighters/charles_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 127,
+      "h": 84,
+      "kb": 9,
+      "use": "像素格斗角色：查尔斯·贝尔纳（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.charles_hurt",
+      "path": "dice/px/fighters/charles_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 112,
+      "h": 86,
+      "kb": 3,
+      "use": "像素格斗角色：查尔斯·贝尔纳（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.charles_hurt_n",
+      "path": "dice/px/fighters/charles_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 112,
+      "h": 86,
+      "kb": 8,
+      "use": "像素格斗角色：查尔斯·贝尔纳（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.charles_sig",
+      "path": "dice/px/fighters/charles_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 84,
+      "kb": 3,
+      "use": "像素格斗角色：查尔斯·贝尔纳（sig）"
+    },
+    {
+      "id": "dice.px.fighters.charles_sig_n",
+      "path": "dice/px/fighters/charles_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 84,
+      "kb": 7,
+      "use": "像素格斗角色：查尔斯·贝尔纳（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.choso_atk",
       "path": "dice/px/fighters/choso_atk.webp",
       "kind": "dice_px_fighter",
@@ -272,6 +380,114 @@
       "h": 86,
       "kb": 7,
       "use": "像素格斗角色法线：陀艮（sig）"
+    },
+    {
+      "id": "dice.px.fighters.dhruv_atk",
+      "path": "dice/px/fighters/dhruv_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 82,
+      "kb": 3,
+      "use": "像素格斗角色：杜鲁夫（atk）"
+    },
+    {
+      "id": "dice.px.fighters.dhruv_atk_n",
+      "path": "dice/px/fighters/dhruv_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色：杜鲁夫（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.dhruv_hurt",
+      "path": "dice/px/fighters/dhruv_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 55,
+      "h": 80,
+      "kb": 3,
+      "use": "像素格斗角色：杜鲁夫（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.dhruv_hurt_n",
+      "path": "dice/px/fighters/dhruv_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 55,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色：杜鲁夫（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.dhruv_sig",
+      "path": "dice/px/fighters/dhruv_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 41,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：杜鲁夫（sig）"
+    },
+    {
+      "id": "dice.px.fighters.dhruv_sig_n",
+      "path": "dice/px/fighters/dhruv_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 41,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：杜鲁夫（sig 法线）"
+    },
+    {
+      "id": "dice.px.fighters.eso_atk",
+      "path": "dice/px/fighters/eso_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：坏相（atk）"
+    },
+    {
+      "id": "dice.px.fighters.eso_atk_n",
+      "path": "dice/px/fighters/eso_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色：坏相（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.eso_hurt",
+      "path": "dice/px/fighters/eso_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：坏相（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.eso_hurt_n",
+      "path": "dice/px/fighters/eso_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色：坏相（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.eso_sig",
+      "path": "dice/px/fighters/eso_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：坏相（sig）"
+    },
+    {
+      "id": "dice.px.fighters.eso_sig_n",
+      "path": "dice/px/fighters/eso_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 84,
+      "kb": 5,
+      "use": "像素格斗角色：坏相（sig 法线）"
     },
     {
       "id": "dice.px.fighters.fushiguro_atk",
@@ -652,6 +868,60 @@
       "use": "像素格斗角色法线：五条悟·怀玉青年（sig）"
     },
     {
+      "id": "dice.px.fighters.haibara_atk",
+      "path": "dice/px/fighters/haibara_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 77,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：灰原雄（atk）"
+    },
+    {
+      "id": "dice.px.fighters.haibara_atk_n",
+      "path": "dice/px/fighters/haibara_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 77,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色：灰原雄（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.haibara_hurt",
+      "path": "dice/px/fighters/haibara_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：灰原雄（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.haibara_hurt_n",
+      "path": "dice/px/fighters/haibara_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 79,
+      "kb": 6,
+      "use": "像素格斗角色：灰原雄（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.haibara_sig",
+      "path": "dice/px/fighters/haibara_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：灰原雄（sig）"
+    },
+    {
+      "id": "dice.px.fighters.haibara_sig_n",
+      "path": "dice/px/fighters/haibara_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色：灰原雄（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.hakari_atk",
       "path": "dice/px/fighters/hakari_atk.webp",
       "kind": "dice_px_fighter",
@@ -814,6 +1084,114 @@
       "use": "像素格斗角色法线：花御（sig）"
     },
     {
+      "id": "dice.px.fighters.haruta_atk",
+      "path": "dice/px/fighters/haruta_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 93,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：重面春太（atk）"
+    },
+    {
+      "id": "dice.px.fighters.haruta_atk_n",
+      "path": "dice/px/fighters/haruta_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 93,
+      "h": 81,
+      "kb": 6,
+      "use": "像素格斗角色：重面春太（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.haruta_hurt",
+      "path": "dice/px/fighters/haruta_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：重面春太（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.haruta_hurt_n",
+      "path": "dice/px/fighters/haruta_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色：重面春太（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.haruta_sig",
+      "path": "dice/px/fighters/haruta_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 98,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：重面春太（sig）"
+    },
+    {
+      "id": "dice.px.fighters.haruta_sig_n",
+      "path": "dice/px/fighters/haruta_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 98,
+      "h": 81,
+      "kb": 6,
+      "use": "像素格斗角色：重面春太（sig 法线）"
+    },
+    {
+      "id": "dice.px.fighters.hazenoki_atk",
+      "path": "dice/px/fighters/hazenoki_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 71,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：黄栌折（atk）"
+    },
+    {
+      "id": "dice.px.fighters.hazenoki_atk_n",
+      "path": "dice/px/fighters/hazenoki_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 71,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：黄栌折（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.hazenoki_hurt",
+      "path": "dice/px/fighters/hazenoki_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 40,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：黄栌折（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.hazenoki_hurt_n",
+      "path": "dice/px/fighters/hazenoki_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 40,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色：黄栌折（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.hazenoki_sig",
+      "path": "dice/px/fighters/hazenoki_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：黄栌折（sig）"
+    },
+    {
+      "id": "dice.px.fighters.hazenoki_sig_n",
+      "path": "dice/px/fighters/hazenoki_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：黄栌折（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.higuruma_atk",
       "path": "dice/px/fighters/higuruma_atk.webp",
       "kind": "dice_px_fighter",
@@ -866,6 +1244,60 @@
       "h": 84,
       "kb": 5,
       "use": "像素格斗角色法线：日车宽见（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ino_atk",
+      "path": "dice/px/fighters/ino_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：猪野琢真（atk）"
+    },
+    {
+      "id": "dice.px.fighters.ino_atk_n",
+      "path": "dice/px/fighters/ino_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色：猪野琢真（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.ino_hurt",
+      "path": "dice/px/fighters/ino_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 39,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：猪野琢真（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.ino_hurt_n",
+      "path": "dice/px/fighters/ino_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 39,
+      "h": 80,
+      "kb": 4,
+      "use": "像素格斗角色：猪野琢真（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.ino_sig",
+      "path": "dice/px/fighters/ino_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：猪野琢真（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ino_sig_n",
+      "path": "dice/px/fighters/ino_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色：猪野琢真（sig 法线）"
     },
     {
       "id": "dice.px.fighters.inumaki_atk",
@@ -976,6 +1408,60 @@
       "use": "像素格斗角色法线：虎杖悠仁（sig）"
     },
     {
+      "id": "dice.px.fighters.jinichi_atk",
+      "path": "dice/px/fighters/jinichi_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 75,
+      "h": 86,
+      "kb": 3,
+      "use": "像素格斗角色：禅院甚壹（atk）"
+    },
+    {
+      "id": "dice.px.fighters.jinichi_atk_n",
+      "path": "dice/px/fighters/jinichi_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 75,
+      "h": 86,
+      "kb": 7,
+      "use": "像素格斗角色：禅院甚壹（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.jinichi_hurt",
+      "path": "dice/px/fighters/jinichi_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 53,
+      "h": 85,
+      "kb": 2,
+      "use": "像素格斗角色：禅院甚壹（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.jinichi_hurt_n",
+      "path": "dice/px/fighters/jinichi_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 53,
+      "h": 85,
+      "kb": 6,
+      "use": "像素格斗角色：禅院甚壹（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.jinichi_sig",
+      "path": "dice/px/fighters/jinichi_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 87,
+      "kb": 3,
+      "use": "像素格斗角色：禅院甚壹（sig）"
+    },
+    {
+      "id": "dice.px.fighters.jinichi_sig_n",
+      "path": "dice/px/fighters/jinichi_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 87,
+      "kb": 8,
+      "use": "像素格斗角色：禅院甚壹（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.jogo_atk",
       "path": "dice/px/fighters/jogo_atk.webp",
       "kind": "dice_px_fighter",
@@ -1028,6 +1514,60 @@
       "h": 77,
       "kb": 6,
       "use": "像素格斗角色法线：漏瑚（sig）"
+    },
+    {
+      "id": "dice.px.fighters.junpei_atk",
+      "path": "dice/px/fighters/junpei_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 53,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：吉野顺平（atk）"
+    },
+    {
+      "id": "dice.px.fighters.junpei_atk_n",
+      "path": "dice/px/fighters/junpei_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 53,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色：吉野顺平（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.junpei_hurt",
+      "path": "dice/px/fighters/junpei_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 49,
+      "h": 78,
+      "kb": 2,
+      "use": "像素格斗角色：吉野顺平（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.junpei_hurt_n",
+      "path": "dice/px/fighters/junpei_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 49,
+      "h": 78,
+      "kb": 5,
+      "use": "像素格斗角色：吉野顺平（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.junpei_sig",
+      "path": "dice/px/fighters/junpei_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：吉野顺平（sig）"
+    },
+    {
+      "id": "dice.px.fighters.junpei_sig_n",
+      "path": "dice/px/fighters/junpei_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 50,
+      "h": 79,
+      "kb": 4,
+      "use": "像素格斗角色：吉野顺平（sig 法线）"
     },
     {
       "id": "dice.px.fighters.kashimo_atk",
@@ -1084,6 +1624,60 @@
       "use": "像素格斗角色法线：鹿紫云一（sig）"
     },
     {
+      "id": "dice.px.fighters.kechizu_atk",
+      "path": "dice/px/fighters/kechizu_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 93,
+      "h": 76,
+      "kb": 3,
+      "use": "像素格斗角色：血涂（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kechizu_atk_n",
+      "path": "dice/px/fighters/kechizu_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 93,
+      "h": 76,
+      "kb": 9,
+      "use": "像素格斗角色：血涂（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.kechizu_hurt",
+      "path": "dice/px/fighters/kechizu_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 75,
+      "kb": 2,
+      "use": "像素格斗角色：血涂（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kechizu_hurt_n",
+      "path": "dice/px/fighters/kechizu_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 75,
+      "kb": 6,
+      "use": "像素格斗角色：血涂（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.kechizu_sig",
+      "path": "dice/px/fighters/kechizu_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 81,
+      "h": 76,
+      "kb": 3,
+      "use": "像素格斗角色：血涂（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kechizu_sig_n",
+      "path": "dice/px/fighters/kechizu_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 81,
+      "h": 76,
+      "kb": 8,
+      "use": "像素格斗角色：血涂（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.kenjaku_atk",
       "path": "dice/px/fighters/kenjaku_atk.webp",
       "kind": "dice_px_fighter",
@@ -1138,6 +1732,60 @@
       "use": "像素格斗角色法线：羂索（sig）"
     },
     {
+      "id": "dice.px.fighters.kirara_atk",
+      "path": "dice/px/fighters/kirara_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：星绮罗罗（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kirara_atk_n",
+      "path": "dice/px/fighters/kirara_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色：星绮罗罗（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.kirara_hurt",
+      "path": "dice/px/fighters/kirara_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 45,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：星绮罗罗（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kirara_hurt_n",
+      "path": "dice/px/fighters/kirara_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 45,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色：星绮罗罗（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.kirara_sig",
+      "path": "dice/px/fighters/kirara_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：星绮罗罗（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kirara_sig_n",
+      "path": "dice/px/fighters/kirara_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 51,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色：星绮罗罗（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.kugisaki_atk",
       "path": "dice/px/fighters/kugisaki_atk.webp",
       "kind": "dice_px_fighter",
@@ -1190,6 +1838,60 @@
       "h": 79,
       "kb": 4,
       "use": "像素格斗角色法线：钉崎野蔷薇（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kurourushi_atk",
+      "path": "dice/px/fighters/kurourushi_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 92,
+      "kb": 3,
+      "use": "像素格斗角色：黑沐死（atk）"
+    },
+    {
+      "id": "dice.px.fighters.kurourushi_atk_n",
+      "path": "dice/px/fighters/kurourushi_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 92,
+      "kb": 6,
+      "use": "像素格斗角色：黑沐死（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.kurourushi_hurt",
+      "path": "dice/px/fighters/kurourushi_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：黑沐死（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.kurourushi_hurt_n",
+      "path": "dice/px/fighters/kurourushi_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 76,
+      "h": 86,
+      "kb": 6,
+      "use": "像素格斗角色：黑沐死（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.kurourushi_sig",
+      "path": "dice/px/fighters/kurourushi_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 106,
+      "h": 88,
+      "kb": 3,
+      "use": "像素格斗角色：黑沐死（sig）"
+    },
+    {
+      "id": "dice.px.fighters.kurourushi_sig_n",
+      "path": "dice/px/fighters/kurourushi_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 106,
+      "h": 88,
+      "kb": 6,
+      "use": "像素格斗角色：黑沐死（sig 法线）"
     },
     {
       "id": "dice.px.fighters.kusakabe_atk",
@@ -1516,6 +2218,60 @@
       "use": "像素格斗角色法线：禅院真希（sig）"
     },
     {
+      "id": "dice.px.fighters.mechamaru_atk",
+      "path": "dice/px/fighters/mechamaru_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 85,
+      "kb": 3,
+      "use": "像素格斗角色：与幸吉（究极机械丸）（atk）"
+    },
+    {
+      "id": "dice.px.fighters.mechamaru_atk_n",
+      "path": "dice/px/fighters/mechamaru_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 82,
+      "h": 85,
+      "kb": 7,
+      "use": "像素格斗角色：与幸吉（究极机械丸）（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.mechamaru_hurt",
+      "path": "dice/px/fighters/mechamaru_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 84,
+      "kb": 2,
+      "use": "像素格斗角色：与幸吉（究极机械丸）（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.mechamaru_hurt_n",
+      "path": "dice/px/fighters/mechamaru_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 52,
+      "h": 84,
+      "kb": 6,
+      "use": "像素格斗角色：与幸吉（究极机械丸）（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.mechamaru_sig",
+      "path": "dice/px/fighters/mechamaru_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 80,
+      "h": 85,
+      "kb": 3,
+      "use": "像素格斗角色：与幸吉（究极机械丸）（sig）"
+    },
+    {
+      "id": "dice.px.fighters.mechamaru_sig_n",
+      "path": "dice/px/fighters/mechamaru_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 80,
+      "h": 85,
+      "kb": 7,
+      "use": "像素格斗角色：与幸吉（究极机械丸）（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.meimei_atk",
       "path": "dice/px/fighters/meimei_atk.webp",
       "kind": "dice_px_fighter",
@@ -1732,6 +2488,60 @@
       "use": "像素格斗角色法线：七海建人（sig）"
     },
     {
+      "id": "dice.px.fighters.naobito_atk",
+      "path": "dice/px/fighters/naobito_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 82,
+      "kb": 3,
+      "use": "像素格斗角色：禅院直毘人（atk）"
+    },
+    {
+      "id": "dice.px.fighters.naobito_atk_n",
+      "path": "dice/px/fighters/naobito_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 79,
+      "h": 82,
+      "kb": 7,
+      "use": "像素格斗角色：禅院直毘人（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.naobito_hurt",
+      "path": "dice/px/fighters/naobito_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 46,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：禅院直毘人（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.naobito_hurt_n",
+      "path": "dice/px/fighters/naobito_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 46,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色：禅院直毘人（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.naobito_sig",
+      "path": "dice/px/fighters/naobito_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：禅院直毘人（sig）"
+    },
+    {
+      "id": "dice.px.fighters.naobito_sig_n",
+      "path": "dice/px/fighters/naobito_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：禅院直毘人（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.naoya_atk",
       "path": "dice/px/fighters/naoya_atk.webp",
       "kind": "dice_px_fighter",
@@ -1748,6 +2558,60 @@
       "h": 82,
       "kb": 7,
       "use": "像素格斗角色法线：禅院直哉（atk）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_curse_atk",
+      "path": "dice/px/fighters/naoya_curse_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 130,
+      "h": 55,
+      "kb": 3,
+      "use": "像素格斗角色：咒灵化禅院直哉（atk）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_curse_atk_n",
+      "path": "dice/px/fighters/naoya_curse_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 130,
+      "h": 55,
+      "kb": 9,
+      "use": "像素格斗角色：咒灵化禅院直哉（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_curse_hurt",
+      "path": "dice/px/fighters/naoya_curse_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 78,
+      "kb": 3,
+      "use": "像素格斗角色：咒灵化禅院直哉（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_curse_hurt_n",
+      "path": "dice/px/fighters/naoya_curse_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 58,
+      "h": 78,
+      "kb": 7,
+      "use": "像素格斗角色：咒灵化禅院直哉（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_curse_sig",
+      "path": "dice/px/fighters/naoya_curse_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 103,
+      "h": 86,
+      "kb": 4,
+      "use": "像素格斗角色：咒灵化禅院直哉（sig）"
+    },
+    {
+      "id": "dice.px.fighters.naoya_curse_sig_n",
+      "path": "dice/px/fighters/naoya_curse_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 103,
+      "h": 86,
+      "kb": 10,
+      "use": "像素格斗角色：咒灵化禅院直哉（sig 法线）"
     },
     {
       "id": "dice.px.fighters.naoya_hurt",
@@ -1784,6 +2648,60 @@
       "h": 82,
       "kb": 6,
       "use": "像素格斗角色法线：禅院直哉（sig）"
+    },
+    {
+      "id": "dice.px.fighters.nishimiya_atk",
+      "path": "dice/px/fighters/nishimiya_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 90,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：西宫桃（atk）"
+    },
+    {
+      "id": "dice.px.fighters.nishimiya_atk_n",
+      "path": "dice/px/fighters/nishimiya_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 90,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色：西宫桃（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.nishimiya_hurt",
+      "path": "dice/px/fighters/nishimiya_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 78,
+      "kb": 2,
+      "use": "像素格斗角色：西宫桃（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.nishimiya_hurt_n",
+      "path": "dice/px/fighters/nishimiya_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 59,
+      "h": 78,
+      "kb": 5,
+      "use": "像素格斗角色：西宫桃（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.nishimiya_sig",
+      "path": "dice/px/fighters/nishimiya_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 92,
+      "h": 82,
+      "kb": 3,
+      "use": "像素格斗角色：西宫桃（sig）"
+    },
+    {
+      "id": "dice.px.fighters.nishimiya_sig_n",
+      "path": "dice/px/fighters/nishimiya_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 92,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：西宫桃（sig 法线）"
     },
     {
       "id": "dice.px.fighters.noritoshi_atk",
@@ -1838,6 +2756,60 @@
       "h": 81,
       "kb": 5,
       "use": "像素格斗角色法线：加茂宪纪（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ogi_atk",
+      "path": "dice/px/fighters/ogi_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 91,
+      "h": 88,
+      "kb": 3,
+      "use": "像素格斗角色：禅院扇（atk）"
+    },
+    {
+      "id": "dice.px.fighters.ogi_atk_n",
+      "path": "dice/px/fighters/ogi_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 91,
+      "h": 88,
+      "kb": 7,
+      "use": "像素格斗角色：禅院扇（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.ogi_hurt",
+      "path": "dice/px/fighters/ogi_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 86,
+      "kb": 2,
+      "use": "像素格斗角色：禅院扇（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.ogi_hurt_n",
+      "path": "dice/px/fighters/ogi_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 57,
+      "h": 86,
+      "kb": 6,
+      "use": "像素格斗角色：禅院扇（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.ogi_sig",
+      "path": "dice/px/fighters/ogi_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：禅院扇（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ogi_sig_n",
+      "path": "dice/px/fighters/ogi_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 60,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：禅院扇（sig 法线）"
     },
     {
       "id": "dice.px.fighters.okkotsu_atk",
@@ -1946,6 +2918,114 @@
       "h": 88,
       "kb": 7,
       "use": "像素格斗角色法线：熊猫（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ranta_atk",
+      "path": "dice/px/fighters/ranta_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：禅院兰太（atk）"
+    },
+    {
+      "id": "dice.px.fighters.ranta_atk_n",
+      "path": "dice/px/fighters/ranta_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 67,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色：禅院兰太（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.ranta_hurt",
+      "path": "dice/px/fighters/ranta_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 54,
+      "h": 79,
+      "kb": 2,
+      "use": "像素格斗角色：禅院兰太（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.ranta_hurt_n",
+      "path": "dice/px/fighters/ranta_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 54,
+      "h": 79,
+      "kb": 5,
+      "use": "像素格斗角色：禅院兰太（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.ranta_sig",
+      "path": "dice/px/fighters/ranta_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：禅院兰太（sig）"
+    },
+    {
+      "id": "dice.px.fighters.ranta_sig_n",
+      "path": "dice/px/fighters/ranta_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 62,
+      "h": 80,
+      "kb": 6,
+      "use": "像素格斗角色：禅院兰太（sig 法线）"
+    },
+    {
+      "id": "dice.px.fighters.regi_atk",
+      "path": "dice/px/fighters/regi_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 77,
+      "h": 83,
+      "kb": 3,
+      "use": "像素格斗角色：雷吉·斯塔（atk）"
+    },
+    {
+      "id": "dice.px.fighters.regi_atk_n",
+      "path": "dice/px/fighters/regi_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 77,
+      "h": 83,
+      "kb": 7,
+      "use": "像素格斗角色：雷吉·斯塔（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.regi_hurt",
+      "path": "dice/px/fighters/regi_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 46,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：雷吉·斯塔（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.regi_hurt_n",
+      "path": "dice/px/fighters/regi_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 46,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色：雷吉·斯塔（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.regi_sig",
+      "path": "dice/px/fighters/regi_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 83,
+      "kb": 3,
+      "use": "像素格斗角色：雷吉·斯塔（sig）"
+    },
+    {
+      "id": "dice.px.fighters.regi_sig_n",
+      "path": "dice/px/fighters/regi_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 83,
+      "kb": 7,
+      "use": "像素格斗角色：雷吉·斯塔（sig 法线）"
     },
     {
       "id": "dice.px.fighters.ryu_atk",
@@ -4547,6 +5627,213 @@
       "h": 116,
       "kb": 3,
       "use": "像素本命术式特效：41_maki_split_soul_fg"
+    },
+    {
+      "id": "dice.px.vfx.42_kirara_stars_totem",
+      "path": "dice/px/vfx/42_kirara_stars_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 59,
+      "h": 64,
+      "kb": 1,
+      "use": "像素本命术式特效：星绮罗罗·南十字星图"
+    },
+    {
+      "id": "dice.px.vfx.42_kirara_waves_fg",
+      "path": "dice/px/vfx/42_kirara_waves_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 42,
+      "h": 72,
+      "kb": 1,
+      "use": "像素本命术式特效：星绮罗罗·星间磁斥波"
+    },
+    {
+      "id": "dice.px.vfx.43_eso_wing_king_full",
+      "path": "dice/px/vfx/43_eso_wing_king_full.webp",
+      "kind": "dice_px_vfx",
+      "w": 165,
+      "h": 82,
+      "kb": 3,
+      "use": "像素本命术式特效：坏相·极之番翅王"
+    },
+    {
+      "id": "dice.px.vfx.44_kechizu_rot_fg",
+      "path": "dice/px/vfx/44_kechizu_rot_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 111,
+      "h": 62,
+      "kb": 2,
+      "use": "像素本命术式特效：血涂·蚀烂腐血"
+    },
+    {
+      "id": "dice.px.vfx.45_haruta_sword_fg",
+      "path": "dice/px/vfx/45_haruta_sword_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 123,
+      "h": 58,
+      "kb": 2,
+      "use": "像素本命术式特效：重面春太·奇迹握柄剑"
+    },
+    {
+      "id": "dice.px.vfx.46_mechamaru_cannon_fg",
+      "path": "dice/px/vfx/46_mechamaru_cannon_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 150,
+      "h": 68,
+      "kb": 3,
+      "use": "像素本命术式特效：究极机械丸·大祓炮"
+    },
+    {
+      "id": "dice.px.vfx.47_nishimiya_wind_fg",
+      "path": "dice/px/vfx/47_nishimiya_wind_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 122,
+      "h": 74,
+      "kb": 2,
+      "use": "像素本命术式特效：西宫桃·付丧镰鼬"
+    },
+    {
+      "id": "dice.px.vfx.48_ino_ryu_fg",
+      "path": "dice/px/vfx/48_ino_ryu_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 139,
+      "h": 76,
+      "kb": 3,
+      "use": "像素本命术式特效：猪野琢真·来访瑞兽龙与獬豸"
+    },
+    {
+      "id": "dice.px.vfx.49_junpei_jellyfish_full",
+      "path": "dice/px/vfx/49_junpei_jellyfish_full.webp",
+      "kind": "dice_px_vfx",
+      "w": 158,
+      "h": 79,
+      "kb": 4,
+      "use": "像素本命术式特效：吉野顺平·淀月水母"
+    },
+    {
+      "id": "dice.px.vfx.50_awasaka_inverse_fg",
+      "path": "dice/px/vfx/50_awasaka_inverse_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 73,
+      "h": 72,
+      "kb": 2,
+      "use": "像素本命术式特效：栗坂二良·强弱颠倒"
+    },
+    {
+      "id": "dice.px.vfx.51_kurourushi_swarm_fg",
+      "path": "dice/px/vfx/51_kurourushi_swarm_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 114,
+      "h": 70,
+      "kb": 2,
+      "use": "像素本命术式特效：黑沐死·蟑螂黑潮与殖卵斩"
+    },
+    {
+      "id": "dice.px.vfx.52_regi_contracts_fg",
+      "path": "dice/px/vfx/52_regi_contracts_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 124,
+      "h": 68,
+      "kb": 2,
+      "use": "像素本命术式特效：雷吉·再契象燃契飞刀"
+    },
+    {
+      "id": "dice.px.vfx.53_hazenoki_bombs_fg",
+      "path": "dice/px/vfx/53_hazenoki_bombs_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 109,
+      "h": 68,
+      "kb": 3,
+      "use": "像素本命术式特效：黄栌折·肉体爆弹"
+    },
+    {
+      "id": "dice.px.vfx.54_charles_gpen_fg",
+      "path": "dice/px/vfx/54_charles_gpen_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 114,
+      "h": 38,
+      "kb": 1,
+      "use": "像素本命术式特效：查尔斯·G战杖突刺"
+    },
+    {
+      "id": "dice.px.vfx.54_charles_panels_totem",
+      "path": "dice/px/vfx/54_charles_panels_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 38,
+      "h": 68,
+      "kb": 1,
+      "use": "像素本命术式特效：查尔斯·未来分镜原稿"
+    },
+    {
+      "id": "dice.px.vfx.55_jinichi_fists_fg",
+      "path": "dice/px/vfx/55_jinichi_fists_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 101,
+      "h": 74,
+      "kb": 3,
+      "use": "像素本命术式特效：禅院甚壹·巨拳暴雨"
+    },
+    {
+      "id": "dice.px.vfx.56_ranta_eyes_fg",
+      "path": "dice/px/vfx/56_ranta_eyes_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 127,
+      "h": 76,
+      "kb": 2,
+      "use": "像素本命术式特效：禅院兰太·巨眼定身"
+    },
+    {
+      "id": "dice.px.vfx.57_haibara_fist_fg",
+      "path": "dice/px/vfx/57_haibara_fist_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 114,
+      "h": 58,
+      "kb": 2,
+      "use": "像素本命术式特效：灰原雄·豪腕咒力冲拳"
+    },
+    {
+      "id": "dice.px.vfx.58_dhruv_orbit_fg",
+      "path": "dice/px/vfx/58_dhruv_orbit_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 84,
+      "h": 68,
+      "kb": 2,
+      "use": "像素本命术式特效：杜鲁夫·轨迹领域切割网"
+    },
+    {
+      "id": "dice.px.vfx.58_dhruv_pterosaur_totem",
+      "path": "dice/px/vfx/58_dhruv_pterosaur_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 73,
+      "h": 64,
+      "kb": 2,
+      "use": "像素本命术式特效：杜鲁夫·翼龙自立式神"
+    },
+    {
+      "id": "dice.px.vfx.59_ogi_flame_slash_fg",
+      "path": "dice/px/vfx/59_ogi_flame_slash_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 108,
+      "h": 72,
+      "kb": 2,
+      "use": "像素本命术式特效：禅院扇·焦灼之翼"
+    },
+    {
+      "id": "dice.px.vfx.60_curse_naoya_mach3_fg",
+      "path": "dice/px/vfx/60_curse_naoya_mach3_fg.webp",
+      "kind": "dice_px_vfx",
+      "w": 137,
+      "h": 60,
+      "kb": 2,
+      "use": "像素本命术式特效：咒灵直哉·三马赫音爆冲撞"
+    },
+    {
+      "id": "dice.px.vfx.60_curse_naoya_womb_totem",
+      "path": "dice/px/vfx/60_curse_naoya_womb_totem.webp",
+      "kind": "dice_px_vfx",
+      "w": 71,
+      "h": 68,
+      "kb": 2,
+      "use": "像素本命术式特效：咒灵直哉·时胞月宫殿法眼"
     },
     {
       "id": "dice.stage.blackflash",

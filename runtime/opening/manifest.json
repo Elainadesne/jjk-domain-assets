@@ -1,5 +1,5 @@
 {
-  "tag": "v0.6.2",
+  "tag": "v0.8.0",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -8,25 +8,25 @@
       "gzip": 2779,
       "sha256": "0e23a071152fb451"
     },
-    "201.706bc01b.js": {
-      "bytes": 14228,
-      "gzip": 5316,
-      "sha256": "2e508b6ff4547b64"
+    "201.b851da94.js": {
+      "bytes": 16989,
+      "gzip": 6147,
+      "sha256": "a4162f7f0e5e3f61"
     },
     "745.ae9e5c01.js": {
       "bytes": 2699,
       "gzip": 1066,
       "sha256": "1bc48cf4b796717d"
     },
-    "canon-presets.2f8ecc93.js": {
-      "bytes": 83559,
-      "gzip": 28326,
-      "sha256": "7f7b3c26c4f894ab"
+    "canon-presets.d55fe0cc.js": {
+      "bytes": 117728,
+      "gzip": 39677,
+      "sha256": "157f04e4e220e6cb"
     },
     "entry.js": {
-      "bytes": 412051,
-      "gzip": 148364,
-      "sha256": "16918362a1100f0e"
+      "bytes": 460638,
+      "gzip": 154128,
+      "sha256": "12eef266106f8f0f"
     },
     "modal-presets.a0227a3a.js": {
       "bytes": 5384,
@@ -69,5 +69,5 @@
       "sha256": "e867522f7ada20a1"
     }
   },
-  "version": "06f874047b8b6053"
+  "version": "59ca99d677f1cbbf"
 }
