@@ -1,5 +1,5 @@
 {
-  "tag": "v0.9.1",
+  "tag": "v0.9.2",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -7,6 +7,11 @@
       "bytes": 10446,
       "gzip": 2779,
       "sha256": "0e23a071152fb451"
+    },
+    "196.b866301c.js": {
+      "bytes": 19133,
+      "gzip": 5167,
+      "sha256": "02875e312ed7a1d2"
     },
     "745.ae9e5c01.js": {
       "bytes": 2699,
@@ -24,9 +29,9 @@
       "sha256": "fe566dd0f886bc0b"
     },
     "entry.js": {
-      "bytes": 720370,
-      "gzip": 267690,
-      "sha256": "f460a1102481d294"
+      "bytes": 744405,
+      "gzip": 274118,
+      "sha256": "726b9fc2e7321e11"
     },
     "modal-presets.edffcad7.js": {
       "bytes": 5384,
@@ -34,19 +39,19 @@
       "sha256": "7b92e9368ba3d268"
     },
     "opening.css": {
-      "bytes": 205011,
-      "gzip": 39361,
-      "sha256": "0071e1f2f97cfd5c"
+      "bytes": 208998,
+      "gzip": 39980,
+      "sha256": "afad76e0a8bf8907"
     },
-    "step-build.760d2910.js": {
-      "bytes": 46097,
-      "gzip": 12111,
-      "sha256": "c077d319cc1d182e"
+    "step-build.fb163d16.js": {
+      "bytes": 47353,
+      "gzip": 12502,
+      "sha256": "c1dc56f34ba93c2e"
     },
-    "step-confirm.1dc559c7.js": {
-      "bytes": 25671,
-      "gzip": 7236,
-      "sha256": "9a7ddc25cf840dbc"
+    "step-confirm.3d21277c.js": {
+      "bytes": 26424,
+      "gzip": 7444,
+      "sha256": "4b641cc769a72931"
     },
     "step-loadout.96e57aa1.js": {
       "bytes": 69797,
@@ -73,16 +78,16 @@
       "gzip": 326,
       "sha256": "6f45e8141ae173db"
     },
-    "step-scenario.5ee59fe5.js": {
-      "bytes": 78775,
-      "gzip": 18804,
-      "sha256": "2eda2520bebeb0ec"
+    "step-scenario.5708d3e3.js": {
+      "bytes": 80245,
+      "gzip": 19128,
+      "sha256": "317574ad5724100a"
     },
-    "step-scenario.ab5001b5.css": {
+    "step-scenario.62ba183f.css": {
       "bytes": 3008,
       "gzip": 866,
-      "sha256": "be0ef1e3e57df301"
+      "sha256": "d772b70573f1d15d"
     }
   },
-  "version": "802c3003327ced1f"
+  "version": "e8de7b7cfe1e4be1"
 }
