@@ -1,5 +1,5 @@
 {
-  "tag": "v0.8.9",
+  "tag": "v0.9.0",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -24,9 +24,9 @@
       "sha256": "fe566dd0f886bc0b"
     },
     "entry.js": {
-      "bytes": 713041,
-      "gzip": 264842,
-      "sha256": "945cc465260acd64"
+      "bytes": 719803,
+      "gzip": 267500,
+      "sha256": "ae583b887621e0d4"
     },
     "modal-presets.edffcad7.js": {
       "bytes": 5384,
@@ -34,9 +34,9 @@
       "sha256": "7b92e9368ba3d268"
     },
     "opening.css": {
-      "bytes": 191542,
-      "gzip": 36834,
-      "sha256": "c5dc36ffb5218d31"
+      "bytes": 205011,
+      "gzip": 39361,
+      "sha256": "0071e1f2f97cfd5c"
     },
     "step-build.760d2910.js": {
       "bytes": 46097,
@@ -73,16 +73,16 @@
       "gzip": 326,
       "sha256": "6f45e8141ae173db"
     },
-    "step-scenario.bb08739c.css": {
+    "step-scenario.5ee59fe5.js": {
+      "bytes": 78775,
+      "gzip": 18804,
+      "sha256": "2eda2520bebeb0ec"
+    },
+    "step-scenario.ab5001b5.css": {
       "bytes": 3008,
       "gzip": 866,
-      "sha256": "66e56610d52b0a60"
-    },
-    "step-scenario.c93cbda2.js": {
-      "bytes": 62136,
-      "gzip": 15456,
-      "sha256": "6c5b4fcfe8a89f68"
+      "sha256": "be0ef1e3e57df301"
     }
   },
-  "version": "348fe3b9a71bbcea"
+  "version": "bddc9845819391c7"
 }
