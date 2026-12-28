@@ -1,8 +1,8 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.8.5",
+  "version": "0.8.6",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
-  "count": 848,
+  "count": 866,
   "items": [
     {
       "id": "clans.gojo",
@@ -742,6 +742,60 @@
       "use": "像素格斗角色法线：五条悟·眼罩导师（atk）"
     },
     {
+      "id": "dice.px.fighters.gojo_blindfold_fem_atk",
+      "path": "dice/px/fighters/gojo_blindfold_fem_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 72,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 现世黑眼罩（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_fem_atk_n",
+      "path": "dice/px/fighters/gojo_blindfold_fem_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 72,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色：娘化五条悟 · 现世黑眼罩（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_fem_hurt",
+      "path": "dice/px/fighters/gojo_blindfold_fem_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 现世黑眼罩（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_fem_hurt_n",
+      "path": "dice/px/fighters/gojo_blindfold_fem_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 56,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色：娘化五条悟 · 现世黑眼罩（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_fem_sig",
+      "path": "dice/px/fighters/gojo_blindfold_fem_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 现世黑眼罩（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_blindfold_fem_sig_n",
+      "path": "dice/px/fighters/gojo_blindfold_fem_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 65,
+      "h": 83,
+      "kb": 6,
+      "use": "像素格斗角色：娘化五条悟 · 现世黑眼罩（sig 法线）"
+    },
+    {
       "id": "dice.px.fighters.gojo_blindfold_hurt",
       "path": "dice/px/fighters/gojo_blindfold_hurt.webp",
       "kind": "dice_px_fighter",
@@ -776,6 +830,60 @@
       "h": 83,
       "kb": 3,
       "use": "像素格斗角色法线：五条悟·眼罩导师（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_fem_atk",
+      "path": "dice/px/fighters/gojo_fem_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 现世墨镜（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_fem_atk_n",
+      "path": "dice/px/fighters/gojo_fem_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 84,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色：娘化五条悟 · 现世墨镜（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_fem_hurt",
+      "path": "dice/px/fighters/gojo_fem_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 55,
+      "h": 80,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 现世墨镜（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_fem_hurt_n",
+      "path": "dice/px/fighters/gojo_fem_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 55,
+      "h": 80,
+      "kb": 5,
+      "use": "像素格斗角色：娘化五条悟 · 现世墨镜（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_fem_sig",
+      "path": "dice/px/fighters/gojo_fem_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 现世墨镜（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_fem_sig_n",
+      "path": "dice/px/fighters/gojo_fem_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 82,
+      "kb": 5,
+      "use": "像素格斗角色：娘化五条悟 · 现世墨镜（sig 法线）"
     },
     {
       "id": "dice.px.fighters.gojo_hurt",
@@ -830,6 +938,60 @@
       "h": 82,
       "kb": 4,
       "use": "像素格斗角色法线：五条悟·怀玉青年（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_fem_atk",
+      "path": "dice/px/fighters/gojo_young_fem_atk.webp",
+      "kind": "dice_px_fighter",
+      "w": 68,
+      "h": 82,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 怀玉青年蓝镜（atk）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_fem_atk_n",
+      "path": "dice/px/fighters/gojo_young_fem_atk_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 68,
+      "h": 82,
+      "kb": 6,
+      "use": "像素格斗角色：娘化五条悟 · 怀玉青年蓝镜（atk 法线）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_fem_hurt",
+      "path": "dice/px/fighters/gojo_young_fem_hurt.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 81,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 怀玉青年蓝镜（hurt）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_fem_hurt_n",
+      "path": "dice/px/fighters/gojo_young_fem_hurt_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 81,
+      "kb": 5,
+      "use": "像素格斗角色：娘化五条悟 · 怀玉青年蓝镜（hurt 法线）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_fem_sig",
+      "path": "dice/px/fighters/gojo_young_fem_sig.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 83,
+      "kb": 2,
+      "use": "像素格斗角色：娘化五条悟 · 怀玉青年蓝镜（sig）"
+    },
+    {
+      "id": "dice.px.fighters.gojo_young_fem_sig_n",
+      "path": "dice/px/fighters/gojo_young_fem_sig_n.webp",
+      "kind": "dice_px_fighter",
+      "w": 63,
+      "h": 83,
+      "kb": 5,
+      "use": "像素格斗角色：娘化五条悟 · 怀玉青年蓝镜（sig 法线）"
     },
     {
       "id": "dice.px.fighters.gojo_young_hurt",
