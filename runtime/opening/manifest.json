@@ -1,5 +1,5 @@
 {
-  "tag": "v0.9.0",
+  "tag": "v0.9.1",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -24,9 +24,9 @@
       "sha256": "fe566dd0f886bc0b"
     },
     "entry.js": {
-      "bytes": 719803,
-      "gzip": 267500,
-      "sha256": "ae583b887621e0d4"
+      "bytes": 720370,
+      "gzip": 267690,
+      "sha256": "f460a1102481d294"
     },
     "modal-presets.edffcad7.js": {
       "bytes": 5384,
@@ -84,5 +84,5 @@
       "sha256": "be0ef1e3e57df301"
     }
   },
-  "version": "bddc9845819391c7"
+  "version": "802c3003327ced1f"
 }
