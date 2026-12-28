@@ -1,5 +1,5 @@
 {
-  "tag": "v0.8.7",
+  "tag": "v0.8.8",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -18,71 +18,71 @@
       "gzip": 6285,
       "sha256": "9febd0dcac7cef52"
     },
-    "canon-presets.17e19595.js": {
-      "bytes": 118577,
-      "gzip": 39873,
-      "sha256": "fa6b7ab59f7df3f9"
+    "canon-presets.06a8defe.js": {
+      "bytes": 127276,
+      "gzip": 43244,
+      "sha256": "fe566dd0f886bc0b"
     },
     "entry.js": {
-      "bytes": 696608,
-      "gzip": 257529,
-      "sha256": "64d780c92604555a"
+      "bytes": 712318,
+      "gzip": 264538,
+      "sha256": "a1e922cbe3348a83"
     },
-    "modal-presets.af06ca64.js": {
+    "modal-presets.edffcad7.js": {
       "bytes": 5384,
-      "gzip": 2207,
-      "sha256": "91473e85006fd9e0"
+      "gzip": 2210,
+      "sha256": "7b92e9368ba3d268"
     },
     "opening.css": {
-      "bytes": 186312,
-      "gzip": 35950,
-      "sha256": "80d08a14abc10b89"
+      "bytes": 191542,
+      "gzip": 36834,
+      "sha256": "c5dc36ffb5218d31"
     },
-    "step-build.df0fc1cd.js": {
+    "step-build.760d2910.js": {
       "bytes": 46097,
       "gzip": 12111,
-      "sha256": "7a9bd2c58475db1e"
+      "sha256": "c077d319cc1d182e"
     },
-    "step-confirm.57e27cb7.js": {
+    "step-confirm.1dc559c7.js": {
       "bytes": 25671,
-      "gzip": 7235,
-      "sha256": "e231019583d3d382"
+      "gzip": 7236,
+      "sha256": "9a7ddc25cf840dbc"
     },
-    "step-loadout.94bb5dfe.js": {
+    "step-loadout.96e57aa1.js": {
       "bytes": 69797,
-      "gzip": 15424,
-      "sha256": "ab72d520d6be1a28"
+      "gzip": 15425,
+      "sha256": "bbd525111f02030b"
     },
-    "step-profile.5577bfe0.js": {
+    "step-profile.919dc0ce.js": {
       "bytes": 39107,
-      "gzip": 11013,
-      "sha256": "96f9b5941b04a750"
+      "gzip": 11014,
+      "sha256": "be38b7a01e7dc881"
     },
     "step-profile.f17da143.css": {
       "bytes": 5857,
       "gzip": 1329,
       "sha256": "cf353cbd41603cb8"
     },
+    "step-relations.0420534a.js": {
+      "bytes": 37228,
+      "gzip": 10767,
+      "sha256": "fba39ec901040914"
+    },
     "step-relations.3877dbc1.css": {
       "bytes": 602,
       "gzip": 326,
       "sha256": "6f45e8141ae173db"
     },
-    "step-relations.b8857701.js": {
-      "bytes": 37228,
-      "gzip": 10767,
-      "sha256": "82f7ca98f84b4d04"
+    "step-scenario.0ee8be73.js": {
+      "bytes": 62118,
+      "gzip": 15449,
+      "sha256": "f440f15f63ea86c3"
     },
-    "step-scenario.b928be80.js": {
-      "bytes": 53878,
-      "gzip": 13689,
-      "sha256": "c5ad58fed15d4e7c"
-    },
-    "step-scenario.dcaaa4cf.css": {
+    "step-scenario.294496a7.css": {
       "bytes": 3008,
       "gzip": 867,
-      "sha256": "ed254b6b6859d340"
+      "sha256": "108821dc9a1e2b68"
     }
   },
-  "version": "6d317c00543d141a"
+  "version": "28d0d32af4f49284"
 }
