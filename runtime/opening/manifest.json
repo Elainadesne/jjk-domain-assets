@@ -1,5 +1,5 @@
 {
-  "tag": "v0.8.8",
+  "tag": "v0.8.9",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -24,9 +24,9 @@
       "sha256": "fe566dd0f886bc0b"
     },
     "entry.js": {
-      "bytes": 712318,
-      "gzip": 264538,
-      "sha256": "a1e922cbe3348a83"
+      "bytes": 713041,
+      "gzip": 264842,
+      "sha256": "945cc465260acd64"
     },
     "modal-presets.edffcad7.js": {
       "bytes": 5384,
@@ -73,16 +73,16 @@
       "gzip": 326,
       "sha256": "6f45e8141ae173db"
     },
-    "step-scenario.0ee8be73.js": {
-      "bytes": 62118,
-      "gzip": 15449,
-      "sha256": "f440f15f63ea86c3"
-    },
-    "step-scenario.294496a7.css": {
+    "step-scenario.bb08739c.css": {
       "bytes": 3008,
-      "gzip": 867,
-      "sha256": "108821dc9a1e2b68"
+      "gzip": 866,
+      "sha256": "66e56610d52b0a60"
+    },
+    "step-scenario.c93cbda2.js": {
+      "bytes": 62136,
+      "gzip": 15456,
+      "sha256": "6c5b4fcfe8a89f68"
     }
   },
-  "version": "28d0d32af4f49284"
+  "version": "348fe3b9a71bbcea"
 }
