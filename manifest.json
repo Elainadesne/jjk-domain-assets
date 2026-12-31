@@ -1,8 +1,8 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.8.6",
+  "version": "0.9.6",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
-  "count": 866,
+  "count": 908,
   "items": [
     {
       "id": "clans.gojo",
@@ -5071,6 +5071,168 @@
       "use": "像素可破坏地形物法线：自动贩卖机（损毁）"
     },
     {
+      "id": "dice.px.stages.s1b_kyoto_bg",
+      "path": "dice/px/stages/s1b_kyoto_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 28,
+      "use": "像素格斗舞台 420×176：京都古街·町家鸭川夜"
+    },
+    {
+      "id": "dice.px.stages.s1b_kyoto_bg_n",
+      "path": "dice/px/stages/s1b_kyoto_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 80,
+      "use": "像素格斗舞台法线 420×176：京都古街·町家鸭川夜"
+    },
+    {
+      "id": "dice.px.stages.s1b_kyoto_prop_ok",
+      "path": "dice/px/stages/s1b_kyoto_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 24,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：朱漆町家行灯（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1b_kyoto_prop_ok_n",
+      "path": "dice/px/stages/s1b_kyoto_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 24,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：朱漆町家行灯（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1b_kyoto_prop_sh",
+      "path": "dice/px/stages/s1b_kyoto_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 36,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：朱漆町家行灯（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s1b_kyoto_prop_sh_n",
+      "path": "dice/px/stages/s1b_kyoto_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 36,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：朱漆町家行灯（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s1c_ruin_bg",
+      "path": "dice/px/stages/s1c_ruin_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 36,
+      "use": "像素格斗舞台 420×176：新宿魔境·黄昏断壁天台"
+    },
+    {
+      "id": "dice.px.stages.s1c_ruin_bg_n",
+      "path": "dice/px/stages/s1c_ruin_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 107,
+      "use": "像素格斗舞台法线 420×176：新宿魔境·黄昏断壁天台"
+    },
+    {
+      "id": "dice.px.stages.s1c_ruin_prop_ok",
+      "path": "dice/px/stages/s1c_ruin_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 26,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：断筋水泥柱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1c_ruin_prop_ok_n",
+      "path": "dice/px/stages/s1c_ruin_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 26,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：断筋水泥柱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1c_ruin_prop_sh",
+      "path": "dice/px/stages/s1c_ruin_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物：断筋水泥柱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s1c_ruin_prop_sh_n",
+      "path": "dice/px/stages/s1c_ruin_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 48,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：断筋水泥柱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s1d_shibuya_bg",
+      "path": "dice/px/stages/s1d_shibuya_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 31,
+      "use": "像素格斗舞台 420×176：涉谷十字路口霓虹大街"
+    },
+    {
+      "id": "dice.px.stages.s1d_shibuya_bg_n",
+      "path": "dice/px/stages/s1d_shibuya_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 104,
+      "use": "像素格斗舞台法线 420×176：涉谷十字路口霓虹大街"
+    },
+    {
+      "id": "dice.px.stages.s1d_shibuya_prop_ok",
+      "path": "dice/px/stages/s1d_shibuya_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 28,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：街头配电箱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1d_shibuya_prop_ok_n",
+      "path": "dice/px/stages/s1d_shibuya_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 28,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：街头配电箱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s1d_shibuya_prop_sh",
+      "path": "dice/px/stages/s1d_shibuya_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：街头配电箱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s1d_shibuya_prop_sh_n",
+      "path": "dice/px/stages/s1d_shibuya_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：街头配电箱（损毁）"
+    },
+    {
       "id": "dice.px.stages.s2_shrine_bg",
       "path": "dice/px/stages/s2_shrine_bg.webp",
       "kind": "dice_px_stage",
@@ -5123,6 +5285,60 @@
       "h": 48,
       "kb": 1,
       "use": "像素可破坏地形物法线：绑麻绳木桩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s2b_mansion_bg",
+      "path": "dice/px/stages/s2b_mansion_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 24,
+      "use": "像素格斗舞台 420×176：御三家古宅·枯山水月夜"
+    },
+    {
+      "id": "dice.px.stages.s2b_mansion_bg_n",
+      "path": "dice/px/stages/s2b_mansion_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 85,
+      "use": "像素格斗舞台法线 420×176：御三家古宅·枯山水月夜"
+    },
+    {
+      "id": "dice.px.stages.s2b_mansion_prop_ok",
+      "path": "dice/px/stages/s2b_mansion_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 24,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：庭院石灯笼（完好）"
+    },
+    {
+      "id": "dice.px.stages.s2b_mansion_prop_ok_n",
+      "path": "dice/px/stages/s2b_mansion_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 24,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：庭院石灯笼（完好）"
+    },
+    {
+      "id": "dice.px.stages.s2b_mansion_prop_sh",
+      "path": "dice/px/stages/s2b_mansion_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 36,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：庭院石灯笼（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s2b_mansion_prop_sh_n",
+      "path": "dice/px/stages/s2b_mansion_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 36,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：庭院石灯笼（损毁）"
     },
     {
       "id": "dice.px.stages.s3_subway_bg",
@@ -5179,6 +5395,60 @@
       "use": "像素可破坏地形物法线：站台釉面立柱（损毁）"
     },
     {
+      "id": "dice.px.stages.s3b_school_bg",
+      "path": "dice/px/stages/s3b_school_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 31,
+      "use": "像素格斗舞台 420×176：现代校舍·夕阳教学楼天台"
+    },
+    {
+      "id": "dice.px.stages.s3b_school_bg_n",
+      "path": "dice/px/stages/s3b_school_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 87,
+      "use": "像素格斗舞台法线 420×176：现代校舍·夕阳教学楼天台"
+    },
+    {
+      "id": "dice.px.stages.s3b_school_prop_ok",
+      "path": "dice/px/stages/s3b_school_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 26,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：校园储物柜（完好）"
+    },
+    {
+      "id": "dice.px.stages.s3b_school_prop_ok_n",
+      "path": "dice/px/stages/s3b_school_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 26,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：校园储物柜（完好）"
+    },
+    {
+      "id": "dice.px.stages.s3b_school_prop_sh",
+      "path": "dice/px/stages/s3b_school_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：校园储物柜（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s3b_school_prop_sh_n",
+      "path": "dice/px/stages/s3b_school_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：校园储物柜（损毁）"
+    },
+    {
       "id": "dice.px.stages.s4_wild_bg",
       "path": "dice/px/stages/s4_wild_bg.webp",
       "kind": "dice_px_stage",
@@ -5231,6 +5501,114 @@
       "h": 42,
       "kb": 1,
       "use": "像素可破坏地形物法线：古杉苔岩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4b_coast_bg",
+      "path": "dice/px/stages/s4b_coast_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 24,
+      "use": "像素格斗舞台 420×176：冲绳海滨·碧海防波堤"
+    },
+    {
+      "id": "dice.px.stages.s4b_coast_bg_n",
+      "path": "dice/px/stages/s4b_coast_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 89,
+      "use": "像素格斗舞台法线 420×176：冲绳海滨·碧海防波堤"
+    },
+    {
+      "id": "dice.px.stages.s4b_coast_prop_ok",
+      "path": "dice/px/stages/s4b_coast_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 28,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物：海港系缆木箱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4b_coast_prop_ok_n",
+      "path": "dice/px/stages/s4b_coast_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 28,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：海港系缆木箱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4b_coast_prop_sh",
+      "path": "dice/px/stages/s4b_coast_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物：海港系缆木箱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4b_coast_prop_sh_n",
+      "path": "dice/px/stages/s4b_coast_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：海港系缆木箱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4c_volcano_bg",
+      "path": "dice/px/stages/s4c_volcano_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 35,
+      "use": "像素格斗舞台 420×176：樱岛赤岩·火山灰荒原"
+    },
+    {
+      "id": "dice.px.stages.s4c_volcano_bg_n",
+      "path": "dice/px/stages/s4c_volcano_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 83,
+      "use": "像素格斗舞台法线 420×176：樱岛赤岩·火山灰荒原"
+    },
+    {
+      "id": "dice.px.stages.s4c_volcano_prop_ok",
+      "path": "dice/px/stages/s4c_volcano_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 26,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物：玄武岩柱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4c_volcano_prop_ok_n",
+      "path": "dice/px/stages/s4c_volcano_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 26,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：玄武岩柱（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4c_volcano_prop_sh",
+      "path": "dice/px/stages/s4c_volcano_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物：玄武岩柱（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4c_volcano_prop_sh_n",
+      "path": "dice/px/stages/s4c_volcano_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：玄武岩柱（损毁）"
     },
     {
       "id": "dice.px.stages.s5_tengen_bg",
