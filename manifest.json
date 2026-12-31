@@ -1,6 +1,6 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
   "count": 908,
   "items": [
@@ -5292,8 +5292,8 @@
       "kind": "dice_px_stage",
       "w": 420,
       "h": 176,
-      "kb": 24,
-      "use": "像素格斗舞台 420×176：御三家古宅·枯山水月夜"
+      "kb": 29,
+      "use": "像素格斗舞台 420×176：御三家古宅·庭院月夜"
     },
     {
       "id": "dice.px.stages.s2b_mansion_bg_n",
@@ -5301,8 +5301,8 @@
       "kind": "dice_px_stage_normal",
       "w": 420,
       "h": 176,
-      "kb": 85,
-      "use": "像素格斗舞台法线 420×176：御三家古宅·枯山水月夜"
+      "kb": 81,
+      "use": "像素格斗舞台法线 420×176：御三家古宅·庭院月夜"
     },
     {
       "id": "dice.px.stages.s2b_mansion_prop_ok",
