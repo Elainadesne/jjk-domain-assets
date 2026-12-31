@@ -1,5 +1,5 @@
 {
-  "tag": "v0.9.5",
+  "tag": "v0.9.9",
   "entry": "entry.js",
   "css": "opening.css",
   "files": {
@@ -23,15 +23,15 @@
       "gzip": 6285,
       "sha256": "9febd0dcac7cef52"
     },
-    "canon-presets.f9f9307d.js": {
-      "bytes": 129130,
-      "gzip": 43844,
-      "sha256": "460809e1f3ce3914"
+    "canon-presets.e98c9ea1.js": {
+      "bytes": 120451,
+      "gzip": 40475,
+      "sha256": "bba9f4ec093ca8cb"
     },
     "entry.js": {
-      "bytes": 794973,
-      "gzip": 291842,
-      "sha256": "bc9a7240b49851f0"
+      "bytes": 809732,
+      "gzip": 297522,
+      "sha256": "1bb51fcb3b3019fb"
     },
     "modal-presets.edffcad7.js": {
       "bytes": 5384,
@@ -39,9 +39,9 @@
       "sha256": "7b92e9368ba3d268"
     },
     "opening.css": {
-      "bytes": 210430,
-      "gzip": 40239,
-      "sha256": "bb9223fa93f2e346"
+      "bytes": 215072,
+      "gzip": 41084,
+      "sha256": "425048aaa83860c3"
     },
     "step-build.fb163d16.js": {
       "bytes": 47353,
@@ -53,10 +53,10 @@
       "gzip": 7444,
       "sha256": "4b641cc769a72931"
     },
-    "step-loadout.4fcdd55e.js": {
-      "bytes": 90150,
-      "gzip": 18632,
-      "sha256": "7ce925a854e1631c"
+    "step-loadout.d842746a.js": {
+      "bytes": 100503,
+      "gzip": 21181,
+      "sha256": "da0555a065233e56"
     },
     "step-profile.919dc0ce.js": {
       "bytes": 39107,
@@ -89,5 +89,5 @@
       "sha256": "d772b70573f1d15d"
     }
   },
-  "version": "3d01825fc987a8ac"
+  "version": "2ecd7f2819ecefdd"
 }
