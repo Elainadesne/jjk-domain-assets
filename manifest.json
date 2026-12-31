@@ -1,8 +1,8 @@
 {
   "name": "jjk-domain-assets",
-  "version": "0.9.7",
+  "version": "0.9.8",
   "base": "https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-assets@<tag>/",
-  "count": 908,
+  "count": 926,
   "items": [
     {
       "id": "clans.gojo",
@@ -5611,6 +5611,60 @@
       "use": "像素可破坏地形物法线：玄武岩柱（损毁）"
     },
     {
+      "id": "dice.px.stages.s4d_snow_bg",
+      "path": "dice/px/stages/s4d_snow_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 32,
+      "use": "像素格斗舞台 420×176：Hokkaido Frozen Birch Lake"
+    },
+    {
+      "id": "dice.px.stages.s4d_snow_bg_n",
+      "path": "dice/px/stages/s4d_snow_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 94,
+      "use": "像素格斗舞台法线 420×176：Hokkaido Frozen Birch Lake"
+    },
+    {
+      "id": "dice.px.stages.s4d_snow_prop_ok",
+      "path": "dice/px/stages/s4d_snow_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 26,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物：积雪木界桩（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4d_snow_prop_ok_n",
+      "path": "dice/px/stages/s4d_snow_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 26,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：积雪木界桩（完好）"
+    },
+    {
+      "id": "dice.px.stages.s4d_snow_prop_sh",
+      "path": "dice/px/stages/s4d_snow_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物：积雪木界桩（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s4d_snow_prop_sh_n",
+      "path": "dice/px/stages/s4d_snow_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 44,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：积雪木界桩（损毁）"
+    },
+    {
       "id": "dice.px.stages.s5_tengen_bg",
       "path": "dice/px/stages/s5_tengen_bg.webp",
       "kind": "dice_px_stage",
@@ -5663,6 +5717,114 @@
       "h": 48,
       "kb": 1,
       "use": "像素可破坏地形物法线：白玉结界石碑（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s6_heian_bg",
+      "path": "dice/px/stages/s6_heian_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 26,
+      "use": "像素格斗舞台 420×176：Heian-kyo Suzaku Avenue"
+    },
+    {
+      "id": "dice.px.stages.s6_heian_bg_n",
+      "path": "dice/px/stages/s6_heian_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 81,
+      "use": "像素格斗舞台法线 420×176：Heian-kyo Suzaku Avenue"
+    },
+    {
+      "id": "dice.px.stages.s6_heian_prop_ok",
+      "path": "dice/px/stages/s6_heian_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 26,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：庭燎铁火盆（完好）"
+    },
+    {
+      "id": "dice.px.stages.s6_heian_prop_ok_n",
+      "path": "dice/px/stages/s6_heian_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 26,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：庭燎铁火盆（完好）"
+    },
+    {
+      "id": "dice.px.stages.s6_heian_prop_sh",
+      "path": "dice/px/stages/s6_heian_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物：庭燎铁火盆（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s6_heian_prop_sh_n",
+      "path": "dice/px/stages/s6_heian_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 46,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：庭燎铁火盆（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s7_edo_bg",
+      "path": "dice/px/stages/s7_edo_bg.webp",
+      "kind": "dice_px_stage",
+      "w": 420,
+      "h": 176,
+      "kb": 31,
+      "use": "像素格斗舞台 420×176：Edo Castle Town Night"
+    },
+    {
+      "id": "dice.px.stages.s7_edo_bg_n",
+      "path": "dice/px/stages/s7_edo_bg_n.webp",
+      "kind": "dice_px_stage_normal",
+      "w": 420,
+      "h": 176,
+      "kb": 91,
+      "use": "像素格斗舞台法线 420×176：Edo Castle Town Night"
+    },
+    {
+      "id": "dice.px.stages.s7_edo_prop_ok",
+      "path": "dice/px/stages/s7_edo_prop_ok.webp",
+      "kind": "dice_px_prop",
+      "w": 28,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物：江户清酒樽（完好）"
+    },
+    {
+      "id": "dice.px.stages.s7_edo_prop_ok_n",
+      "path": "dice/px/stages/s7_edo_prop_ok_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 28,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：江户清酒樽（完好）"
+    },
+    {
+      "id": "dice.px.stages.s7_edo_prop_sh",
+      "path": "dice/px/stages/s7_edo_prop_sh.webp",
+      "kind": "dice_px_prop",
+      "w": 38,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物：江户清酒樽（损毁）"
+    },
+    {
+      "id": "dice.px.stages.s7_edo_prop_sh_n",
+      "path": "dice/px/stages/s7_edo_prop_sh_n.webp",
+      "kind": "dice_px_prop_normal",
+      "w": 38,
+      "h": 42,
+      "kb": 1,
+      "use": "像素可破坏地形物法线：江户清酒樽（损毁）"
     },
     {
       "id": "dice.px.vfx.01_gojo_purple_fg",
